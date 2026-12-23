@@ -6,13 +6,18 @@
     "description": "<p>When you succeed on a melee attack, you can spend a Hope to chill the target to the bone. They have disadvantage on their next action roll.</p>",
     "resource": null,
     "actions": {},
-    "originItemType": null,
-    "multiclassOrigin": false,
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
-    }
+      "artist": "",
+      "srd": false
+    },
+    "gmNotes": "",
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "folder": "DqGfWyZ6bkVLOqcw",
@@ -25,12 +30,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1758309024375,
-    "modifiedTime": 1772710896931,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035675712,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "zQWxBPoX52z3JamT",
   "sort": 3800000,

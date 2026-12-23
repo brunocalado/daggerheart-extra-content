@@ -18,8 +18,11 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
-    }
+      "artist": "",
+      "srd": false
+    },
+    "gmNotes": "",
+    "loreReference": null
   },
   "effects": [],
   "ownership": {
@@ -31,12 +34,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1758242002281,
-    "modifiedTime": 1772710896931,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035675703,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "nIHyVPx0QH7gJImi",
   "sort": 1500000,

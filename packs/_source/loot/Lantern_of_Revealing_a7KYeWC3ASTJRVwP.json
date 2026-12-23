@@ -4,7 +4,7 @@
   "type": "loot",
   "img": "icons/sundries/lights/lantern-bullseye-signal-copper.webp",
   "system": {
-    "description": "<p>Lantern of Revealing: (Held) This lantern must be held in one hand to function. Spend 3 Hope to light it; while lit, its flame casts a silvery light that reveals all magical illusions and invisible creatures within Close range. The effect ends immediately if you are no longer holding the lantern or if you set it down.</p><p><br /> </p>",
+    "description": "<p>Lantern of Revealing: (Held) This lantern must be held in one hand to function. Spend 3 Hope to light it; while lit, its flame casts a silvery light that reveals all magical illusions and invisible creatures within Close range. The effect ends immediately if you are no longer holding the lantern or if you set it down.</p><p><br> </p>",
     "quantity": 1,
     "actions": {
       "kBuiiZf8dSIinUJW": {
@@ -26,7 +26,8 @@
             "value": 3,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -41,14 +42,19 @@
           "amount": null
         },
         "name": "Spend 3 Hope",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
-    }
+      "artist": "",
+      "srd": false
+    },
+    "gmNotes": "",
+    "category": null,
+    "categoryData": {}
   },
   "effects": [],
   "sort": 0,
@@ -67,12 +73,12 @@
     "compendiumSource": null,
     "duplicateSource": "Item.KLbfpYKDihTius9p",
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827701479,
-    "modifiedTime": 1773426489038,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035668983,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "a7KYeWC3ASTJRVwP",
   "_key": "!items!a7KYeWC3ASTJRVwP"

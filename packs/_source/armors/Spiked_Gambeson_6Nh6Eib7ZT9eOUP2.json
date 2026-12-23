@@ -3,7 +3,6 @@
   "type": "armor",
   "system": {
     "tier": 1,
-    "baseScore": 3,
     "baseThresholds": {
       "major": 5,
       "severe": 11
@@ -29,7 +28,8 @@
             "value": 1,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -44,7 +44,8 @@
           "amount": null
         },
         "name": "Mark Stress",
-        "range": ""
+        "range": "",
+        "areas": []
       },
       "jvEgVI44NMHZuiTp": {
         "type": "damage",
@@ -66,38 +67,30 @@
           "consumeOnSuccess": false
         },
         "damage": {
-          "parts": [
-            {
-              "value": {
-                "custom": {
-                  "enabled": true,
-                  "formula": "1"
-                },
-                "multiplier": "prof",
-                "flatMultiplier": 1,
-                "dice": "d6",
-                "bonus": null
+          "main": {
+            "value": {
+              "custom": {
+                "enabled": true,
+                "formula": "1"
               },
-              "applyTo": "hitPoints",
-              "type": [
-                "physical"
-              ],
-              "base": false,
-              "resultBased": false,
-              "valueAlt": {
-                "multiplier": "prof",
-                "flatMultiplier": 1,
-                "dice": "d6",
-                "bonus": null,
-                "custom": {
-                  "enabled": false,
-                  "formula": ""
-                }
-              }
-            }
-          ],
-          "includeBase": false,
-          "direct": false
+              "multiplier": "prof",
+              "flatMultiplier": 1,
+              "dice": "d6",
+              "bonus": null
+            },
+            "applyTo": "hitPoints",
+            "type": [
+              "physical"
+            ],
+            "base": false,
+            "resultBased": false,
+            "valueAlt": null,
+            "includeBase": false,
+            "direct": false,
+            "itemId": null,
+            "fullRestore": false
+          },
+          "resources": {}
         },
         "target": {
           "type": "any",
@@ -105,20 +98,25 @@
         },
         "effects": [],
         "name": "Damage",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
-    "attached": [],
     "equipped": false,
-    "armorFeatures": [],
-    "marks": {
-      "value": 0
-    }
+    "armor": {
+      "current": 0,
+      "max": 3
+    },
+    "itemFeatures": {},
+    "gmNotes": "",
+    "resource": null,
+    "quantity": 1
   },
   "img": "icons/equipment/chest/breastplate-rivited-red.webp",
   "folder": "ddoEi4VSPEbbeHMw",
@@ -139,12 +137,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827690122,
-    "modifiedTime": 1773426488496,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035664750,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!6Nh6Eib7ZT9eOUP2"
 }

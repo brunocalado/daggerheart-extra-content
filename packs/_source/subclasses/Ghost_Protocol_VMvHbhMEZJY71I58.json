@@ -6,7 +6,8 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "description": "<p>You gain Advantage on all action rolls made to hide or move stealthily. </p><p>Additionally, when you are targeted by an attack, you can spend 1 Stress to immediately move up to Close range. If this movement takes you out of the attack's range, the attack misses and the attacker's action is lost. However, if the attacker has not moved this turn, they may immediately move to bring you back within range and resolve the attack.</p>",
     "resource": null,
@@ -30,7 +31,8 @@
             "value": 1,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -46,12 +48,16 @@
         },
         "name": "Mark 1 Stress",
         "range": "",
-        "img": "modules/daggerheart-extra-content/assets/classes/soldier/soldier-recon.webp"
+        "img": "modules/daggerheart-extra-content/assets/classes/soldier/soldier-recon.webp",
+        "areas": []
       }
     },
-    "originItemType": null,
-    "multiclassOrigin": false,
-    "featureForm": "passive"
+    "featureForm": "passive",
+    "gmNotes": "",
+    "granter": null,
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "folder": "7KSTJMIOhLorih2p",
@@ -66,12 +72,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1771867664777,
-    "modifiedTime": 1772710915031,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035681165,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "VMvHbhMEZJY71I58",
   "sort": 400000,

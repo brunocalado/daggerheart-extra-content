@@ -6,13 +6,18 @@
     "description": "<p>You have advantage on any roll made to avoid or clear the Restrained condition.</p>",
     "resource": null,
     "actions": {},
-    "originItemType": null,
-    "multiclassOrigin": false,
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
-    }
+      "artist": "",
+      "srd": false
+    },
+    "gmNotes": "",
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "folder": "DqGfWyZ6bkVLOqcw",
@@ -25,12 +30,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1758240250060,
-    "modifiedTime": 1772710896931,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035675697,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "NFSKPiyZdhcS2WJd",
   "sort": 1800000,

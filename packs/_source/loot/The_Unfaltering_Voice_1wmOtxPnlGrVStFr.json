@@ -5,7 +5,7 @@
   "_id": "1wmOtxPnlGrVStFr",
   "img": "icons/equipment/neck/amulet-simple-rough-teal.webp",
   "system": {
-    "description": "<p>The Unfaltering Voice is a teardrop of polished turquoise encased in gold that pulses with a faint, rhythmic glow when its wearer speaks words of conviction. It acts as an anchor in the chaos of battle, allowing you to seize a moment of impending failure and rewrite it with a single, resonant command that forces fate itself to yield to your ally’s second chance.<br /><br />You must have: @UUID[Compendium.daggerheart.domains.Item.iYNVTB7uAD1FTCZu]{Reassurance}<br /><br />Feature: After using your Reassurance ability, you may spend 2 Hope to refresh its use.<br /><br /> </p>",
+    "description": "<p>The Unfaltering Voice is a teardrop of polished turquoise encased in gold that pulses with a faint, rhythmic glow when its wearer speaks words of conviction. It acts as an anchor in the chaos of battle, allowing you to seize a moment of impending failure and rewrite it with a single, resonant command that forces fate itself to yield to your ally’s second chance.<br><br>You must have: @UUID[Compendium.daggerheart.domains.Item.iYNVTB7uAD1FTCZu]{Reassurance}<br><br>Feature: After using your Reassurance ability, you may spend 2 Hope to refresh its use.<br><br> </p>",
     "quantity": 1,
     "actions": {
       "lj6POZheGzjD6m9M": {
@@ -27,7 +27,8 @@
             "value": 2,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -42,14 +43,19 @@
           "amount": null
         },
         "name": "Spend 2 Hope",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
-    }
+      "artist": "",
+      "srd": false
+    },
+    "gmNotes": "",
+    "category": null,
+    "categoryData": {}
   },
   "effects": [],
   "sort": 100000,
@@ -69,12 +75,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "14.364",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827700238,
-    "modifiedTime": 1781292225170,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035668979,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!1wmOtxPnlGrVStFr"
 }

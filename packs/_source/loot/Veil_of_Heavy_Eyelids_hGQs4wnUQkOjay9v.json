@@ -3,7 +3,9 @@
   "type": "loot",
   "img": "icons/equipment/head/crown-thorns-gold.webp",
   "system": {
-    "attribution": {},
+    "attribution": {
+      "srd": false
+    },
     "description": "<p>Appearance: Headwear</p><p>Description: A translucent, midnight-blue silk veil embroidered with silver thread that forms the intricate pattern of closed, sleeping eyes. A faint, soothing mist constantly clings to the fabric, carrying the subtle scent of lavender and ancient parchment.</p><p>You must have: @UUID[Compendium.daggerheart.domains.Item.df4iRqQzRntrF6Qw]{Book of Illiat}</p><p>When you cast the Slumber spell, the GM must spend 2 Fear at once, instead of the standard 1 Fear, to clear the Asleep condition from the target.</p>",
     "quantity": 1,
     "actions": {
@@ -28,7 +30,8 @@
           "consumeOnSuccess": false
         },
         "damage": {
-          "parts": {
+          "main": null,
+          "resources": {
             "fear": {
               "applyTo": "fear",
               "resultBased": false,
@@ -42,22 +45,12 @@
                   "formula": "2"
                 }
               },
-              "valueAlt": {
-                "multiplier": "flat",
-                "flatMultiplier": 1,
-                "dice": "d6",
-                "bonus": null,
-                "custom": {
-                  "enabled": false,
-                  "formula": ""
-                }
-              },
+              "valueAlt": null,
               "base": false,
-              "type": []
+              "itemId": null,
+              "fullRestore": false
             }
-          },
-          "includeBase": false,
-          "direct": false
+          }
         },
         "target": {
           "type": "any",
@@ -67,7 +60,10 @@
         "name": "Damage 2 Fear",
         "range": ""
       }
-    }
+    },
+    "gmNotes": "",
+    "category": null,
+    "categoryData": {}
   },
   "effects": [],
   "folder": "2qa6v43RYt02DJyK",
@@ -86,12 +82,12 @@
     }
   },
   "_stats": {
-    "coreVersion": "14.364",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "2.3.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1781293117542,
-    "modifiedTime": 1781293117542,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs",
+    "modifiedTime": 1798035668985,
+    "lastModifiedBy": "hf70GuynyltazAFd",
     "exportSource": null,
     "compendiumSource": null,
     "duplicateSource": null

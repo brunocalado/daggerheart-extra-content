@@ -3,7 +3,9 @@
   "type": "subclass",
   "img": "modules/daggerheart-extra-content/assets/classes/mundane/burnout.webp",
   "system": {
-    "attribution": {},
+    "attribution": {
+      "srd": false
+    },
     "description": "<p>You didn't choose to be fearless — you just ran out of things to be afraid of. At some point, the deadlines, the debt, the expectations, and the small daily humiliations added up to something that looked a lot like not caring anymore. And the strange thing is, it works. While everyone else hesitates, you move. While others calculate the risk, you've already accepted the worst outcome and acted anyway. You're not brave. You're just done.</p><p></p>",
     "spellcastingTrait": null,
     "features": [
@@ -22,7 +24,8 @@
     ],
     "featureState": 1,
     "isMulticlass": false,
-    "linkedClass": "Compendium.daggerheart-extra-content.classes.Item.qpl6vRA4pDeiqepk"
+    "linkedClass": "Compendium.daggerheart-extra-content.classes.Item.qpl6vRA4pDeiqepk",
+    "gmNotes": ""
   },
   "effects": [],
   "folder": "Khc1rDFbS9gXpba4",
@@ -35,12 +38,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.6",
+    "systemVersion": "2.14.1",
     "createdTime": 1777320460310,
-    "modifiedTime": 1777323044246,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035681172,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "q0ZZDg7JeP4O19Mg",
   "sort": 200000,

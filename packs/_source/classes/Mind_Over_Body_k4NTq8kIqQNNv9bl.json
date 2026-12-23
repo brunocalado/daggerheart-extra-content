@@ -6,7 +6,8 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "description": "<p>When you would be required to mark one or more Stress to use a feature, you may choose to mark 1 Hit Point instead.</p><p></p>",
     "resource": null,
@@ -25,7 +26,8 @@
             "value": 1,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -41,11 +43,21 @@
         },
         "name": "Mark HP",
         "img": "modules/daggerheart-extra-content/assets/classes/psychic-logo.webp",
-        "range": ""
+        "range": "",
+        "baseAction": false,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "triggers": [],
+        "areas": []
       }
     },
-    "originItemType": null,
-    "multiclassOrigin": false
+    "gmNotes": "",
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "folder": "56tlZYGhjZgBTjsS",
@@ -58,12 +70,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1762953461189,
-    "modifiedTime": 1772710877844,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035678852,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "k4NTq8kIqQNNv9bl",
   "sort": 100000,

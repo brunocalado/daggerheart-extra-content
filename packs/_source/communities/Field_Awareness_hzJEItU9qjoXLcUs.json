@@ -8,14 +8,18 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "description": "<p>You have Advantage on Instinct rolls made to detect ambushes or hidden enemies.</p>",
     "resource": null,
     "actions": {},
-    "originItemType": null,
-    "multiclassOrigin": false,
-    "featureForm": "passive"
+    "featureForm": "passive",
+    "gmNotes": "",
+    "granter": null,
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "sort": 0,
@@ -28,12 +32,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1771959220125,
-    "modifiedTime": 1772710923465,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035676697,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!hzJEItU9qjoXLcUs"
 }

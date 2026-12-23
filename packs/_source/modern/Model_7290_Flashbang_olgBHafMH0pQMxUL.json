@@ -23,7 +23,8 @@
             "value": 1,
             "itemId": "olgBHafMH0pQMxUL",
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -38,7 +39,8 @@
           "amount": null
         },
         "name": "Spend Item",
-        "range": ""
+        "range": "",
+        "areas": []
       },
       "CBYanJYSEVlWWzcS": {
         "type": "attack",
@@ -60,9 +62,8 @@
           "consumeOnSuccess": false
         },
         "damage": {
-          "parts": [],
-          "includeBase": false,
-          "direct": false
+          "main": null,
+          "resources": {}
         },
         "target": {
           "type": "any",
@@ -90,17 +91,19 @@
           "damageMod": "none"
         },
         "name": "Throw",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "quantity": 1,
     "consumeOnUse": true,
-    "destroyOnEmpty": true
+    "gmNotes": ""
   },
   "img": "modules/daggerheart-extra-content/assets/modern/Model7290Flashbang.webp",
   "folder": "PYWdizjaeirrxs3t",
@@ -121,12 +124,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1771859305565,
-    "modifiedTime": 1773426490265,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035672335,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!olgBHafMH0pQMxUL"
 }

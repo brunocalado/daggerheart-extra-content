@@ -5,14 +5,18 @@
   "_id": "oGXvIok2C8xUFsNu",
   "img": "icons/equipment/feet/boots-layered-blue.webp",
   "system": {
-    "description": "<p>Description: These lightweight leather boots seem to have a life of their own, making your feet feel impossibly light. They hum with a faint energy, leaving a soft, ethereal trail as you move.</p><p><br />You must have: @UUID[Compendium.daggerheart.domains.Item.dc4rAXlv95srZUct]{Deft Maneuvers}</p><p><br />Feature: You may use your Deft Maneuvers ability a number of times equal to your Agility by paying the Stress cost as normal. You regain all uses after a rest.<br /><br /> </p>",
+    "description": "<p>Description: These lightweight leather boots seem to have a life of their own, making your feet feel impossibly light. They hum with a faint energy, leaving a soft, ethereal trail as you move.</p><p><br>You must have: @UUID[Compendium.daggerheart.domains.Item.dc4rAXlv95srZUct]{Deft Maneuvers}</p><p><br>Feature: You may use your Deft Maneuvers ability a number of times equal to your Agility by paying the Stress cost as normal. You regain all uses after a rest.<br><br> </p>",
     "quantity": 1,
     "actions": {},
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
-    }
+      "artist": "",
+      "srd": false
+    },
+    "gmNotes": "",
+    "category": null,
+    "categoryData": {}
   },
   "effects": [],
   "sort": 100000,
@@ -32,12 +36,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827700238,
-    "modifiedTime": 1773599750731,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035668987,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!oGXvIok2C8xUFsNu"
 }

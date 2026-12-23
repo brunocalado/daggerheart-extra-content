@@ -6,7 +6,8 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "description": "<p>When you make a successful attack roll with a Ranged Weapon, you can spend 1 Stress to target a second enemy within Close range of the original target. Use your original attack roll result against the second target.</p><p>If it hits, you deal the exact same damage rolled against the first target to the second target.</p>",
     "resource": null,
@@ -30,7 +31,8 @@
             "value": 1,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -45,12 +47,16 @@
           "amount": null
         },
         "name": "Mark 1 Stress",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
-    "originItemType": null,
-    "multiclassOrigin": false,
-    "featureForm": "passive"
+    "featureForm": "passive",
+    "gmNotes": "",
+    "granter": null,
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "folder": "7KSTJMIOhLorih2p",
@@ -65,12 +71,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1771866616904,
-    "modifiedTime": 1772710915031,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035681162,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "QtRIhaHhxjUfvwRG",
   "sort": 200000,

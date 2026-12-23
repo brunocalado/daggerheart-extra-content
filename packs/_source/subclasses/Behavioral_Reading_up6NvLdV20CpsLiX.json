@@ -3,7 +3,9 @@
   "type": "feature",
   "img": "icons/skills/social/diplomacy-handshake.webp",
   "system": {
-    "attribution": {},
+    "attribution": {
+      "srd": false
+    },
     "description": "<p>You have been conditioned by modern life to notice microexpressions, speech patterns, and behavior. Once per session, you may ask the GM one of the following questions about an NPC in front of you, and the GM must answer honestly:</p><ul><li><p>\"Is this person lying right now?\"</p></li><li><p>\"What does this person want most in this moment?\"</p></li><li><p>\"What would make this person trust me?\"</p></li></ul>",
     "resource": null,
     "actions": {
@@ -32,12 +34,16 @@
           "amount": null
         },
         "name": "Spend Use",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
-    "originItemType": null,
-    "multiclassOrigin": false,
-    "featureForm": "passive"
+    "featureForm": "passive",
+    "gmNotes": "",
+    "granter": null,
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "folder": "DyVEpxXifRaxZGXU",
@@ -50,12 +56,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.6",
+    "systemVersion": "2.14.1",
     "createdTime": 1777318870911,
-    "modifiedTime": 1777383296668,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035681173,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "up6NvLdV20CpsLiX",
   "sort": 0,

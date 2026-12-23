@@ -8,7 +8,8 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "description": "<p>When you use a <strong>Spell</strong> and it causes an adversary to <strong>mark 1 or more HP</strong>, you can <strong>mark 1 Stress</strong> to force that adversary to mark <strong>1 additional HP</strong>.</p><p></p>",
     "resource": null,
@@ -27,7 +28,8 @@
             "value": 1,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -43,11 +45,21 @@
         },
         "name": "Mark Stress",
         "img": "modules/daggerheart-extra-content/assets/classes/psychic-psion.webp",
-        "range": ""
+        "range": "",
+        "baseAction": false,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "triggers": [],
+        "areas": []
       }
     },
-    "originItemType": null,
-    "multiclassOrigin": false
+    "gmNotes": "",
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "sort": 0,
@@ -60,12 +72,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1762970734343,
-    "modifiedTime": 1772710915031,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035681167,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!aKNaVPnQeDzCZl6w"
 }

@@ -4,7 +4,7 @@
   "type": "weapon",
   "img": "icons/weapons/guns/gun-pistol-brass.webp",
   "system": {
-    "description": "<p>Reload: After you make an attack, roll a [[/r 1d10]]. On a result of 1, you must mark a Stress to reload this weapon before you can fire it again.</p><p><br /></p><p>Advanced Piercing Shot: The shot continues in a straight line, targeting any other adversaries behind the initial within your weapon's range. The initial target takes full damage. Provided your attack roll also beats other targets' Difficulties, they are hit as well, also taking full damage.</p><p><br /></p><p>Devastation Shot: On a successful attack with this weapon, mark 1 Stress to change the damage type to magical and roll its damage with a +1 bonus to Proficiency.</p>",
+    "description": "<p>Reload: After you make an attack, roll a [[/r 1d10]]. On a result of 1, you must mark a Stress to reload this weapon before you can fire it again.</p><p><br></p><p>Advanced Piercing Shot: The shot continues in a straight line, targeting any other adversaries behind the initial within your weapon's range. The initial target takes full damage. Provided your attack roll also beats other targets' Difficulties, they are hit as well, also taking full damage.</p><p><br></p><p>Devastation Shot: On a successful attack with this weapon, mark 1 Stress to change the damage type to magical and roll its damage with a +1 bonus to Proficiency.</p>",
     "actions": {
       "NeA9Dv5lfcGlSIXM": {
         "type": "effect",
@@ -20,7 +20,8 @@
             "value": 1,
             "step": null,
             "consumeOnSuccess": false,
-            "itemId": null
+            "itemId": null,
+            "isTag": false
           }
         ],
         "uses": {
@@ -41,7 +42,8 @@
         "originItem": {
           "type": "itemCollection"
         },
-        "triggers": []
+        "triggers": [],
+        "areas": []
       },
       "82uMbyP9Ci2L5zkP": {
         "type": "effect",
@@ -57,7 +59,8 @@
             "scalable": false,
             "step": null,
             "consumeOnSuccess": false,
-            "itemId": null
+            "itemId": null,
+            "isTag": false
           }
         ],
         "uses": {
@@ -78,71 +81,34 @@
         "originItem": {
           "type": "itemCollection"
         },
-        "triggers": []
+        "triggers": [],
+        "areas": []
       },
       "48rgGBrD7slBbHUI": {
         "type": "attack",
         "damage": {
-          "includeBase": false,
-          "parts": [
-            {
-              "resultBased": false,
-              "value": {
-                "custom": {
-                  "enabled": false,
-                  "formula": ""
-                },
-                "multiplier": "prof",
-                "dice": "d6",
-                "bonus": 12,
-                "flatMultiplier": 1
+          "main": {
+            "value": {
+              "custom": {
+                "enabled": true,
+                "formula": "@profd6 + 12 + 1d6"
               },
-              "applyTo": "hitPoints",
-              "type": [
-                "magical"
-              ],
-              "base": false,
-              "valueAlt": {
-                "multiplier": "prof",
-                "flatMultiplier": 1,
-                "dice": "d6",
-                "bonus": null,
-                "custom": {
-                  "enabled": false,
-                  "formula": ""
-                }
-              }
+              "multiplier": "flat",
+              "flatMultiplier": 1,
+              "dice": "d6",
+              "bonus": null
             },
-            {
-              "resultBased": false,
-              "value": {
-                "custom": {
-                  "enabled": false,
-                  "formula": ""
-                },
-                "multiplier": "flat",
-                "flatMultiplier": 1,
-                "dice": "d6",
-                "bonus": null
-              },
-              "applyTo": "hitPoints",
-              "type": [
-                "magical"
-              ],
-              "base": false,
-              "valueAlt": {
-                "multiplier": "prof",
-                "flatMultiplier": 1,
-                "dice": "d6",
-                "bonus": null,
-                "custom": {
-                  "enabled": false,
-                  "formula": ""
-                }
-              }
-            }
-          ],
-          "direct": false
+            "valueAlt": null,
+            "base": false,
+            "itemId": null,
+            "applyTo": "hitPoints",
+            "resultBased": false,
+            "fullRestore": false,
+            "includeBase": false,
+            "direct": false,
+            "type": []
+          },
+          "resources": {}
         },
         "range": "far",
         "roll": {
@@ -172,7 +138,8 @@
             "key": "stress",
             "value": 1,
             "step": null,
-            "itemId": null
+            "itemId": null,
+            "isTag": false
           }
         ],
         "uses": {
@@ -197,15 +164,14 @@
         "originItem": {
           "type": "itemCollection"
         },
-        "triggers": []
+        "triggers": [],
+        "areas": []
       }
     },
-    "attached": [],
     "tier": 4,
     "equipped": false,
     "secondary": false,
     "burden": "oneHanded",
-    "weaponFeatures": [],
     "attack": {
       "name": "Attack",
       "img": "icons/skills/melee/blood-slash-foam-red.webp",
@@ -233,38 +199,39 @@
         "useDefault": false
       },
       "damage": {
-        "parts": [
-          {
-            "value": {
-              "dice": "d6",
-              "bonus": 12,
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "type": [
-              "physical"
-            ],
-            "applyTo": "hitPoints",
-            "resultBased": false,
-            "valueAlt": {
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "dice": "d6",
-              "bonus": null,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "base": false
-          }
-        ],
-        "includeBase": false,
-        "direct": false
+        "main": {
+          "value": {
+            "dice": "d6",
+            "bonus": 12,
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "type": [
+            "physical"
+          ],
+          "applyTo": "hitPoints",
+          "resultBased": false,
+          "valueAlt": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "bonus": null,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "base": false,
+          "includeBase": false,
+          "direct": false,
+          "itemId": null,
+          "fullRestore": false
+        },
+        "resources": {}
       },
       "description": "",
       "chatDisplay": true,
@@ -286,7 +253,8 @@
       "originItem": {
         "type": "itemCollection"
       },
-      "triggers": []
+      "triggers": [],
+      "areas": []
     },
     "rules": {
       "attack": {
@@ -298,8 +266,13 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
-    }
+      "artist": "",
+      "srd": false
+    },
+    "itemFeatures": {},
+    "gmNotes": "",
+    "resource": null,
+    "quantity": 1
   },
   "effects": [],
   "sort": 100000,
@@ -313,12 +286,12 @@
     "compendiumSource": "Item.HcTVSKfAkE8ZSQOo",
     "duplicateSource": "Item.L2fr51LdzO0bWaln",
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827712435,
-    "modifiedTime": 1772827712435,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035662602,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "mxtDRrrCjX6sdk9B",
   "_key": "!items!mxtDRrrCjX6sdk9B"

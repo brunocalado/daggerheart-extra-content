@@ -6,13 +6,18 @@
     "description": "<p>When you must make a death move, if you choose 'Avoid Death,' you gain a +1 bonus to the roll you make to determine whether you gain a scar. The intense cold preserves you from the brink.</p>",
     "resource": null,
     "actions": {},
-    "originItemType": null,
-    "multiclassOrigin": false,
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
-    }
+      "artist": "",
+      "srd": false
+    },
+    "gmNotes": "",
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "folder": "DqGfWyZ6bkVLOqcw",
@@ -25,12 +30,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1758309175992,
-    "modifiedTime": 1772710896931,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035675699,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "TvxtzBUUdmLP8eM2",
   "sort": 125000,

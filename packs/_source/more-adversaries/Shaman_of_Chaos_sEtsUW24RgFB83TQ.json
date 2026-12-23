@@ -22,7 +22,6 @@
     "type": "leader",
     "notes": "",
     "difficulty": 14,
-    "hordeHp": 1,
     "damageThresholds": {
       "major": 7,
       "severe": 13
@@ -30,13 +29,11 @@
     "resources": {
       "hitPoints": {
         "value": 0,
-        "max": 6,
-        "isReversed": true
+        "max": 6
       },
       "stress": {
         "value": 0,
-        "max": 4,
-        "isReversed": true
+        "max": 4
       }
     },
     "attack": {
@@ -55,7 +52,7 @@
         "type": "attack",
         "trait": null,
         "difficulty": null,
-        "bonus": 3,
+        "bonus": "3",
         "advState": "neutral",
         "diceRolling": {
           "multiplier": "prof",
@@ -67,38 +64,39 @@
         "useDefault": false
       },
       "damage": {
-        "parts": [
-          {
-            "value": {
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              },
-              "flatMultiplier": 1,
-              "dice": "d10",
-              "bonus": 2,
-              "multiplier": "flat"
+        "main": {
+          "value": {
+            "custom": {
+              "enabled": false,
+              "formula": ""
             },
-            "applyTo": "hitPoints",
-            "type": [
-              "magical"
-            ],
-            "resultBased": false,
-            "valueAlt": {
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "dice": "d6",
-              "bonus": null,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "base": false
-          }
-        ],
-        "includeBase": false,
-        "direct": false
+            "flatMultiplier": 1,
+            "dice": "d10",
+            "bonus": 2,
+            "multiplier": "flat"
+          },
+          "applyTo": "hitPoints",
+          "type": [
+            "magical"
+          ],
+          "resultBased": false,
+          "valueAlt": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "bonus": null,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "base": false,
+          "includeBase": false,
+          "direct": false,
+          "itemId": null,
+          "fullRestore": false
+        },
+        "resources": {}
       },
       "description": "",
       "actionType": "action",
@@ -119,7 +117,8 @@
       "originItem": {
         "type": "itemCollection"
       },
-      "triggers": []
+      "triggers": [],
+      "areas": []
     },
     "experiences": {
       "ArWqucdzx96mrNPK": {
@@ -133,52 +132,17 @@
         "value": 2
       }
     },
-    "bonuses": {
-      "roll": {
-        "attack": {
-          "bonus": 0,
-          "dice": []
-        },
-        "action": {
-          "bonus": 0,
-          "dice": []
-        },
-        "reaction": {
-          "bonus": 0,
-          "dice": []
-        }
-      },
-      "damage": {
-        "physical": {
-          "bonus": 0,
-          "dice": []
-        },
-        "magical": {
-          "bonus": 0,
-          "dice": []
-        }
-      }
-    },
     "motivesAndTactics": "Bewilder, corrupt, command, spread chaos",
-    "attribution": {},
+    "attribution": {
+      "srd": false
+    },
     "size": "medium",
     "criticalThreshold": 20,
-    "rules": {
-      "conditionImmunities": {
-        "hidden": false,
-        "restrained": false,
-        "vulnerable": false
-      },
-      "damageReduction": {
-        "thresholdImmunities": {
-          "minor": false
-        },
-        "reduceSeverity": {
-          "magical": 0,
-          "physical": 0
-        }
-      }
-    }
+    "advantageSources": [],
+    "disadvantageSources": [],
+    "subTypes": {},
+    "typeData": null,
+    "tags": {}
   },
   "prototypeToken": {
     "name": "Shaman of Chaos",
@@ -280,10 +244,15 @@
         "description": "<p>Chaotic Surge</p><p></p><p>When the Shaman marks Stress, roll [[/r 1d4]] and apply the effect:</p><ul><li><p>The Shaman or an ally gain Advantage to the next attack.</p></li><li><p>The Shaman or an ally within Close range recovers 1 HP.</p></li><li><p>Summon a flicker of chaos — a minor elemental or spirit (1 HP, disappears after acting once). @UUID[Compendium.daggerheart.adversaries.Actor.sRn4bqerfARvhgSV]{Minor Chaos Elemental}</p></li><li><p>A random PC within Close range must mark a Stress.</p></li></ul>",
         "resource": null,
         "actions": {},
-        "originItemType": null,
-        "multiclassOrigin": false,
         "featureForm": "reaction",
-        "attribution": {}
+        "attribution": {
+          "srd": false
+        },
+        "gmNotes": "",
+        "granter": null,
+        "actorResources": [],
+        "pools": [],
+        "variables": []
       },
       "_id": "ue6c5WQr1opuAvhc",
       "img": "icons/magic/symbols/squares-3d-green.webp",
@@ -299,12 +268,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.371",
         "systemId": "daggerheart",
-        "systemVersion": "1.5.4",
-        "lastModifiedBy": null,
-        "createdTime": null,
-        "modifiedTime": null
+        "systemVersion": "2.14.1",
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "createdTime": 1798035653031,
+        "modifiedTime": 1798035653031
       },
       "_key": "!actors.items!sEtsUW24RgFB83TQ.ue6c5WQr1opuAvhc"
     },
@@ -329,7 +298,8 @@
                 "value": 1,
                 "step": null,
                 "consumeOnSuccess": false,
-                "itemId": null
+                "itemId": null,
+                "isTag": false
               }
             ],
             "uses": {
@@ -339,38 +309,30 @@
               "consumeOnSuccess": false
             },
             "damage": {
-              "parts": [
-                {
-                  "value": {
-                    "custom": {
-                      "enabled": false,
-                      "formula": ""
-                    },
-                    "flatMultiplier": 1,
-                    "dice": "d8",
-                    "bonus": 2,
-                    "multiplier": "flat"
+              "main": {
+                "value": {
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
                   },
-                  "applyTo": "hitPoints",
-                  "type": [
-                    "magical"
-                  ],
-                  "base": false,
-                  "resultBased": false,
-                  "valueAlt": {
-                    "multiplier": "prof",
-                    "flatMultiplier": 1,
-                    "dice": "d6",
-                    "bonus": null,
-                    "custom": {
-                      "enabled": false,
-                      "formula": ""
-                    }
-                  }
-                }
-              ],
-              "includeBase": false,
-              "direct": false
+                  "flatMultiplier": 1,
+                  "dice": "d8",
+                  "bonus": 2,
+                  "multiplier": "flat"
+                },
+                "applyTo": "hitPoints",
+                "type": [
+                  "magical"
+                ],
+                "base": false,
+                "resultBased": false,
+                "valueAlt": null,
+                "includeBase": false,
+                "direct": false,
+                "itemId": null,
+                "fullRestore": false
+              },
+              "resources": {}
             },
             "target": {
               "type": "any",
@@ -404,13 +366,19 @@
             "originItem": {
               "type": "itemCollection"
             },
-            "triggers": []
+            "triggers": [],
+            "areas": []
           }
         },
-        "originItemType": null,
-        "multiclassOrigin": false,
         "featureForm": "action",
-        "attribution": {}
+        "attribution": {
+          "srd": false
+        },
+        "gmNotes": "",
+        "granter": null,
+        "actorResources": [],
+        "pools": [],
+        "variables": []
       },
       "_id": "RdFAxmOXZNgnLSLD",
       "img": "icons/magic/death/projectile-skull-fire-green.webp",
@@ -426,12 +394,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.371",
         "systemId": "daggerheart",
-        "systemVersion": "1.5.4",
-        "lastModifiedBy": null,
-        "createdTime": null,
-        "modifiedTime": null
+        "systemVersion": "2.14.1",
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "createdTime": 1798035653031,
+        "modifiedTime": 1798035653031
       },
       "_key": "!actors.items!sEtsUW24RgFB83TQ.RdFAxmOXZNgnLSLD"
     },
@@ -456,7 +424,8 @@
                 "value": 1,
                 "step": null,
                 "consumeOnSuccess": false,
-                "itemId": null
+                "itemId": null,
+                "isTag": false
               }
             ],
             "uses": {
@@ -477,13 +446,19 @@
             "originItem": {
               "type": "itemCollection"
             },
-            "triggers": []
+            "triggers": [],
+            "areas": []
           }
         },
-        "originItemType": null,
-        "multiclassOrigin": false,
         "featureForm": "action",
-        "attribution": {}
+        "attribution": {
+          "srd": false
+        },
+        "gmNotes": "",
+        "granter": null,
+        "actorResources": [],
+        "pools": [],
+        "variables": []
       },
       "_id": "42gO0KC62CpfaP3r",
       "img": "icons/magic/death/skull-flames-white-blue.webp",
@@ -499,12 +474,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.371",
         "systemId": "daggerheart",
-        "systemVersion": "1.5.4",
-        "lastModifiedBy": null,
-        "createdTime": null,
-        "modifiedTime": null
+        "systemVersion": "2.14.1",
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "createdTime": 1798035653032,
+        "modifiedTime": 1798035653032
       },
       "_key": "!actors.items!sEtsUW24RgFB83TQ.42gO0KC62CpfaP3r"
     },
@@ -515,10 +490,15 @@
         "description": "<p>When the Elemental makes a successful attack against a PC, you gain a Fear.</p>",
         "resource": null,
         "actions": {},
-        "originItemType": null,
-        "multiclassOrigin": false,
-        "attribution": {},
-        "featureForm": "passive"
+        "attribution": {
+          "srd": false
+        },
+        "featureForm": "passive",
+        "gmNotes": "",
+        "granter": null,
+        "actorResources": [],
+        "pools": [],
+        "variables": []
       },
       "img": "icons/skills/melee/strike-weapons-orange.webp",
       "flags": {},
@@ -528,12 +508,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.371",
         "systemId": "daggerheart",
-        "systemVersion": "1.5.4",
-        "lastModifiedBy": null,
-        "createdTime": null,
-        "modifiedTime": null
+        "systemVersion": "2.14.1",
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "createdTime": 1798035653033,
+        "modifiedTime": 1798035653033
       },
       "sort": 0,
       "ownership": {
@@ -555,12 +535,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "14.363",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.5.4",
+    "systemVersion": "2.14.1",
     "createdTime": 1768997619603,
-    "modifiedTime": 1768997619603,
-    "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+    "modifiedTime": 1798035644771,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!actors!sEtsUW24RgFB83TQ"
 }

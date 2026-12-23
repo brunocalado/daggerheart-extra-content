@@ -7,8 +7,15 @@
     "description": "<p>No matter where the cursed person goes, a light, cold drizzle of rain follows them. It is not heavy enough to cause flooding but is constant and chilling, leaving them perpetually damp and uncomfortable.</p>",
     "resource": null,
     "actions": {},
-    "originItemType": null,
-    "multiclassOrigin": false
+    "attribution": {
+      "srd": false
+    },
+    "gmNotes": "",
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "sort": 0,
@@ -20,12 +27,12 @@
     "compendiumSource": "Item.oPeTRSnfxOYXfINi",
     "duplicateSource": "Item.gUOciV2RU7n43GQV",
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.1.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1757962607976,
-    "modifiedTime": 1757962621019,
-    "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+    "modifiedTime": 1798035673957,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "z5Tr8LYX02fa87a5",
   "_key": "!items!z5Tr8LYX02fa87a5"

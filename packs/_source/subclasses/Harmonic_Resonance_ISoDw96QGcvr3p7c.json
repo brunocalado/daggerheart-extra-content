@@ -8,7 +8,8 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "description": "<p>When you roll with Hope on a Spellcast Roll, you can mark a Stress to choose one of the following effects:</p><ul><li><p><strong>Soothing Pulse:</strong> An ally within Close range of you clears 1 Stress.</p></li><li><p><strong>Psychic Clarity:</strong> When you fail an action roll, you can roll [[/r 1d6]] and add the result to the roll's total.</p></li></ul>",
     "resource": null,
@@ -27,7 +28,8 @@
             "value": 1,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -37,8 +39,9 @@
           "consumeOnSuccess": false
         },
         "damage": {
-          "parts": [
-            {
+          "main": null,
+          "resources": {
+            "stress": {
               "value": {
                 "custom": {
                   "enabled": true,
@@ -52,21 +55,11 @@
               "applyTo": "stress",
               "base": false,
               "resultBased": false,
-              "valueAlt": {
-                "multiplier": "prof",
-                "flatMultiplier": 1,
-                "dice": "d6",
-                "bonus": null,
-                "custom": {
-                  "enabled": false,
-                  "formula": ""
-                }
-              },
-              "type": []
+              "valueAlt": null,
+              "itemId": null,
+              "fullRestore": false
             }
-          ],
-          "includeBase": false,
-          "direct": false
+          }
         },
         "target": {
           "type": "any",
@@ -90,7 +83,13 @@
         },
         "name": "Soothing Pulse",
         "img": "modules/daggerheart-extra-content/assets/classes/psychic-maelstrom.webp",
-        "range": ""
+        "range": "",
+        "baseAction": false,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "triggers": [],
+        "areas": []
       },
       "PjxO75kqIvhaT27h": {
         "type": "effect",
@@ -106,7 +105,8 @@
             "value": 1,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -122,11 +122,21 @@
         },
         "name": "Psychic Clarity",
         "img": "modules/daggerheart-extra-content/assets/classes/psychic-maelstrom.webp",
-        "range": ""
+        "range": "",
+        "baseAction": false,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "triggers": [],
+        "areas": []
       }
     },
-    "originItemType": null,
-    "multiclassOrigin": false
+    "gmNotes": "",
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "sort": 0,
@@ -139,12 +149,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1763129897414,
-    "modifiedTime": 1772710915031,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035681160,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!ISoDw96QGcvr3p7c"
 }

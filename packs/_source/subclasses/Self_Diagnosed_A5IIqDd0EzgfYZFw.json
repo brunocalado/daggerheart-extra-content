@@ -3,7 +3,9 @@
   "type": "feature",
   "img": "icons/magic/life/heart-shadow-red.webp",
   "system": {
-    "attribution": {},
+    "attribution": {
+      "srd": false
+    },
     "description": "<p>You have read every symptom article, watched every medical documentary, and memorized more first aid procedures than most trained professionals. Once per rest, you may examining a creature. Ask the GM one of the following questions and receive an honest answer:</p><p>- *\"What is the most serious threat to this person's health right now?\"*</p><p>- *\"What would make this creature's condition worse?\"*</p><p>- *\"Is this creature carrying a disease, poison, or hidden condition?\"*</p><p>After asking your question, gain advantage on your next roll directly related to that creature's condition.</p>",
     "resource": null,
     "actions": {
@@ -32,12 +34,16 @@
           "amount": null
         },
         "name": "Spend Use",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
-    "originItemType": null,
-    "multiclassOrigin": false,
-    "featureForm": "passive"
+    "featureForm": "passive",
+    "gmNotes": "",
+    "granter": null,
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "folder": "DyVEpxXifRaxZGXU",
@@ -50,12 +56,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.6",
+    "systemVersion": "2.14.1",
     "createdTime": 1777321140482,
-    "modifiedTime": 1777383479622,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035681157,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "A5IIqDd0EzgfYZFw",
   "sort": 300000,

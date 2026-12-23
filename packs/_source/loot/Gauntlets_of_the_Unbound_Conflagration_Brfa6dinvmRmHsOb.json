@@ -26,7 +26,8 @@
             "value": 1,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -41,14 +42,19 @@
           "amount": null
         },
         "name": "Mark 1 Stress",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
-    }
+      "artist": "",
+      "srd": false
+    },
+    "gmNotes": "",
+    "category": null,
+    "categoryData": {}
   },
   "effects": [],
   "ownership": {
@@ -67,12 +73,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1773600009779,
-    "modifiedTime": 1773600187275,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035668981,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "Brfa6dinvmRmHsOb",
   "sort": 0,

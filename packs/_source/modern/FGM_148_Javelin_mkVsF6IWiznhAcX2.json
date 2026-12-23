@@ -5,7 +5,8 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "description": "<p>A sophisticated man-portable guided missile system. It uses advanced thermal imaging to track targets, making it almost impossible to dodge once a lock is achieved. Its damage is catastrophic against any target.</p><p>Capacity: 1 Use.</p><p><strong>Fire-and-Forget: Mark 1 Stress to automatically succeed on the attack roll (Success with Hope)</strong></p>",
     "actions": {
@@ -28,7 +29,8 @@
             "value": 1,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -43,21 +45,14 @@
           "amount": null
         },
         "name": "Mark 1 Stress",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
-    "attached": [],
     "tier": 1,
     "equipped": false,
     "secondary": false,
     "burden": "twoHanded",
-    "weaponFeatures": [
-      {
-        "value": "fireAndForget",
-        "actionIds": [],
-        "effectIds": []
-      }
-    ],
     "attack": {
       "name": "Attack",
       "img": "icons/skills/melee/blood-slash-foam-red.webp",
@@ -87,38 +82,39 @@
         "useDefault": false
       },
       "damage": {
-        "parts": [
-          {
-            "value": {
-              "custom": {
-                "enabled": true,
-                "formula": "4d20+20"
-              },
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "dice": "d6",
-              "bonus": null
+        "main": {
+          "value": {
+            "custom": {
+              "enabled": true,
+              "formula": "4d20+20"
             },
-            "type": [
-              "physical"
-            ],
-            "applyTo": "hitPoints",
-            "resultBased": false,
-            "valueAlt": {
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "dice": "d6",
-              "bonus": null,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "base": false
-          }
-        ],
-        "includeBase": false,
-        "direct": true
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "bonus": null
+          },
+          "type": [
+            "physical"
+          ],
+          "applyTo": "hitPoints",
+          "resultBased": false,
+          "valueAlt": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "bonus": null,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "base": false,
+          "includeBase": false,
+          "direct": true,
+          "itemId": null,
+          "fullRestore": false
+        },
+        "resources": {}
       },
       "description": "",
       "originItem": {
@@ -138,7 +134,8 @@
         "trait": null,
         "difficulty": null,
         "damageMod": "none"
-      }
+      },
+      "areas": []
     },
     "rules": {
       "attack": {
@@ -146,7 +143,18 @@
           "trait": null
         }
       }
-    }
+    },
+    "itemFeatures": {
+      "fireAndForget": {
+        "value": "fireAndForget",
+        "actionIds": [],
+        "effectIds": [],
+        "config": {}
+      }
+    },
+    "gmNotes": "",
+    "resource": null,
+    "quantity": 1
   },
   "img": "modules/daggerheart-extra-content/assets/modern/FGM-148Javelin.webp",
   "folder": "eu2WFlG2k22SvfVE",
@@ -167,12 +175,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1771859328293,
-    "modifiedTime": 1773426490156,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035672333,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!mkVsF6IWiznhAcX2"
 }

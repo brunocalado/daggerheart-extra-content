@@ -3,7 +3,9 @@
   "type": "loot",
   "img": "icons/consumables/potions/vial-cork-empty.webp",
   "system": {
-    "attribution": {},
+    "attribution": {
+      "srd": false
+    },
     "description": "<p>Appearance: Headwear</p><p>Description: A small, delicate glass vial filled with fine, shimmering silver sand that slowly drifts and swirls on its own, glowing with a soft luminescence. It feels warm to the touch, like a fading memory of a peaceful afternoon.</p><p>You must have: @UUID[Compendium.daggerheart.domains.Item.df4iRqQzRntrF6Qw]{Book of Illiat}</p><p>While carrying this item, your Slumber spell has its range increased from Very Close to Close. Additionally, once per rest, you can spend 1 Hope to extend the range of Slumber to Far for a target you can see.</p>",
     "quantity": 1,
     "actions": {
@@ -27,7 +29,8 @@
             "value": 1,
             "scalable": false,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -44,7 +47,10 @@
         "name": "Use",
         "range": ""
       }
-    }
+    },
+    "gmNotes": "",
+    "category": null,
+    "categoryData": {}
   },
   "effects": [],
   "folder": "2qa6v43RYt02DJyK",
@@ -63,12 +69,12 @@
     }
   },
   "_stats": {
-    "coreVersion": "14.364",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "2.3.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1781293313576,
-    "modifiedTime": 1781293313576,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs",
+    "modifiedTime": 1798035668980,
+    "lastModifiedBy": "hf70GuynyltazAFd",
     "exportSource": null,
     "compendiumSource": null,
     "duplicateSource": null

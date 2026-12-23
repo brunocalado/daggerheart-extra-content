@@ -6,13 +6,18 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "description": "<p>You can perform subtle, harmless psionic effects at will. For example, you can create a small telekinetic push, make a small object glow, or sense the surface-level emotions of someone you are touching. This innate control also allows you to project a minor, simple sensory impression (a faint sound, a static image, or a simple smell) into the mind of a creature, or alter the temperature of an object you are holding, making a glass of water refreshingly cold or a metal handle warm to the touch.</p>",
     "resource": null,
     "actions": {},
-    "originItemType": null,
-    "multiclassOrigin": false
+    "gmNotes": "",
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "folder": "56tlZYGhjZgBTjsS",
@@ -25,12 +30,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1762953467059,
-    "modifiedTime": 1772710877844,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035678856,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "zzaKRTPuYEahfilp",
   "sort": 200000,

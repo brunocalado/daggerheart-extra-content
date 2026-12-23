@@ -21,7 +21,8 @@
             "value": 1,
             "step": null,
             "consumeOnSuccess": false,
-            "itemId": null
+            "itemId": null,
+            "isTag": false
           }
         ],
         "uses": {
@@ -42,23 +43,14 @@
         "originItem": {
           "type": "itemCollection"
         },
-        "triggers": []
+        "triggers": [],
+        "areas": []
       }
     },
-    "attached": [],
     "tier": 1,
     "equipped": false,
     "secondary": false,
     "burden": "twoHanded",
-    "weaponFeatures": [
-      {
-        "value": "cumbersome",
-        "effectIds": [
-          "qauUtc2zXgDc5oFE"
-        ],
-        "actionIds": []
-      }
-    ],
     "attack": {
       "name": "Attack",
       "img": "icons/skills/melee/blood-slash-foam-red.webp",
@@ -86,38 +78,39 @@
         "useDefault": false
       },
       "damage": {
-        "parts": [
-          {
-            "value": {
-              "dice": "d10",
-              "bonus": 1,
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "type": [
-              "physical"
-            ],
-            "applyTo": "hitPoints",
-            "resultBased": false,
-            "valueAlt": {
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "dice": "d6",
-              "bonus": null,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "base": false
-          }
-        ],
-        "includeBase": false,
-        "direct": false
+        "main": {
+          "value": {
+            "dice": "d10",
+            "bonus": 1,
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "type": [
+            "physical"
+          ],
+          "applyTo": "hitPoints",
+          "resultBased": false,
+          "valueAlt": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "bonus": null,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "base": false,
+          "includeBase": false,
+          "direct": false,
+          "itemId": null,
+          "fullRestore": false
+        },
+        "resources": {}
       },
       "description": "",
       "chatDisplay": true,
@@ -139,7 +132,8 @@
       "originItem": {
         "type": "itemCollection"
       },
-      "triggers": []
+      "triggers": [],
+      "areas": []
     },
     "rules": {
       "attack": {
@@ -151,8 +145,22 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
-    }
+      "artist": "",
+      "srd": false
+    },
+    "itemFeatures": {
+      "cumbersome": {
+        "value": "cumbersome",
+        "effectIds": [
+          "qauUtc2zXgDc5oFE"
+        ],
+        "actionIds": [],
+        "config": {}
+      }
+    },
+    "gmNotes": "",
+    "resource": null,
+    "quantity": 1
   },
   "effects": [
     {
@@ -162,19 +170,21 @@
       "_id": "qauUtc2zXgDc5oFE",
       "type": "base",
       "system": {
-        "rangeDependence": {
-          "enabled": false,
-          "type": "withinRange",
-          "target": "hostile",
-          "range": "melee"
-        },
+        "rangeDependence": null,
         "changes": [
           {
             "key": "system.traits.finesse.value",
             "value": -1,
-            "type": "add"
+            "type": "add",
+            "phase": "initial"
           }
-        ]
+        ],
+        "conditionals": [],
+        "duration": {
+          "description": ""
+        },
+        "stacking": null,
+        "targetDispositions": []
       },
       "disabled": false,
       "duration": {
@@ -193,12 +203,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.371",
         "systemId": "daggerheart",
-        "systemVersion": "1.7.2",
-        "lastModifiedBy": null,
-        "createdTime": null,
-        "modifiedTime": null
+        "systemVersion": "2.14.1",
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "createdTime": 1798035663620,
+        "modifiedTime": 1798035663620
       },
       "start": null,
       "showIcon": 1,
@@ -218,12 +228,12 @@
     "compendiumSource": "Compendium.daggerheart.weapons.Item.fbDYUja3ll9vCtrB",
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "14.363",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827712435,
-    "modifiedTime": 1772827712435,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035662597,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!duHWlvnwzK2YjJSg"
 }

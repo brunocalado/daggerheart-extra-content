@@ -3,13 +3,18 @@
   "type": "feature",
   "img": "icons/consumables/potions/potion-flask-corked-orange.webp",
   "system": {
-    "attribution": {},
+    "attribution": {
+      "srd": false
+    },
     "description": "<p>You can spend 10 minutes (narratively) to craft one improvised consumable using materials present in the scene (e.g. a bandage from torn cloth, a torch from a stick and grease, a simple poison from nearby plants). This is available once per rest. The consumable disappears if unused by your next rest.</p><p></p>",
     "resource": null,
     "actions": {},
-    "originItemType": null,
-    "multiclassOrigin": false,
-    "featureForm": "passive"
+    "featureForm": "passive",
+    "gmNotes": "",
+    "granter": null,
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "folder": "h3Ek1RDXON63u45f",
@@ -22,12 +27,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.6",
+    "systemVersion": "2.14.1",
     "createdTime": 1777318131620,
-    "modifiedTime": 1777382757857,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035681161,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "PG6GibqkCnzjT5st",
   "sort": 100000,

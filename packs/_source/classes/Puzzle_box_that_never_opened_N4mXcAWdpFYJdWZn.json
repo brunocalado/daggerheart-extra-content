@@ -8,11 +8,15 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "description": "<p>A small, intricately carved puzzle box that you have never been able to open.</p>",
     "quantity": 1,
-    "actions": {}
+    "actions": {},
+    "gmNotes": "",
+    "category": null,
+    "categoryData": {}
   },
   "effects": [],
   "sort": 0,
@@ -25,12 +29,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1762957167487,
-    "modifiedTime": 1772710877844,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035678850,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!N4mXcAWdpFYJdWZn"
 }

@@ -6,7 +6,8 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "description": "<p>The Field Medic focuses on keeping the squad alive under heavy fire. Instead of dealing direct damage, the Medic deals with injuries and conditions in the heat of battle using modern trauma equipment.</p>",
     "spellcastingTrait": "presence",
@@ -18,7 +19,8 @@
     ],
     "featureState": 1,
     "isMulticlass": false,
-    "linkedClass": "Compendium.daggerheart-extra-content.classes.Item.Yg4NNUi5STlm5NS8"
+    "linkedClass": "Compendium.daggerheart-extra-content.classes.Item.Yg4NNUi5STlm5NS8",
+    "gmNotes": ""
   },
   "effects": [],
   "folder": "eTxMNlgccMNCp8Cl",
@@ -31,12 +33,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1771868071713,
-    "modifiedTime": 1772710915031,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035681159,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "HCD9ldHZGbEoK7wr",
   "sort": 0,

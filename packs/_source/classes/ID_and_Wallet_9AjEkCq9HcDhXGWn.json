@@ -3,10 +3,15 @@
   "type": "loot",
   "img": "icons/containers/bags/case-simple-leather-brown.webp",
   "system": {
-    "attribution": {},
+    "attribution": {
+      "srd": false
+    },
     "description": "<p>Useless currency, cards that work nowhere, and a photo of someone important.</p>",
     "quantity": 1,
-    "actions": {}
+    "actions": {},
+    "gmNotes": "",
+    "category": null,
+    "categoryData": {}
   },
   "effects": [],
   "folder": "2PD8THUlppAGPoal",
@@ -19,12 +24,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.6",
+    "systemVersion": "2.14.1",
     "createdTime": 1777382402675,
-    "modifiedTime": 1777382409499,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035678847,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "9AjEkCq9HcDhXGWn",
   "sort": 200000,

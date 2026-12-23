@@ -3,7 +3,9 @@
   "type": "subclass",
   "img": "modules/daggerheart-extra-content/assets/classes/mundane/people-expert.webp",
   "system": {
-    "attribution": {},
+    "attribution": {
+      "srd": false
+    },
     "description": "<p>You have spent your entire life surrounded by people, and at some point you stopped just talking to them and started reading them. The way someone pauses before answering, the word they chose instead of the obvious one, the smile that doesn't quite reach their eyes — you notice all of it. You're not manipulative, necessarily. You just understand people better than they understand themselves, and that turns out to be one of the most useful things a person can be in any situation, in any world.</p><p></p>",
     "spellcastingTrait": "presence",
     "features": [
@@ -22,7 +24,8 @@
     ],
     "featureState": 1,
     "isMulticlass": false,
-    "linkedClass": "Compendium.daggerheart-extra-content.classes.Item.qpl6vRA4pDeiqepk"
+    "linkedClass": "Compendium.daggerheart-extra-content.classes.Item.qpl6vRA4pDeiqepk",
+    "gmNotes": ""
   },
   "effects": [],
   "folder": "Khc1rDFbS9gXpba4",
@@ -35,12 +38,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.6",
+    "systemVersion": "2.14.1",
     "createdTime": 1777318643184,
-    "modifiedTime": 1777322937658,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035681174,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "xuWYrNDMnTjUyezt",
   "sort": 300000,

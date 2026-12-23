@@ -7,28 +7,37 @@
     "description": "<p>The cursed character loses 4 points of maximum Stress.</p>",
     "resource": null,
     "actions": {},
-    "originItemType": null,
-    "multiclassOrigin": false
+    "attribution": {
+      "srd": false
+    },
+    "gmNotes": "",
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [
     {
       "name": "Aetherblight (4)",
       "type": "base",
       "system": {
-        "rangeDependence": {
-          "enabled": false,
-          "type": "withinRange",
-          "target": "hostile",
-          "range": "melee"
-        },
+        "rangeDependence": null,
         "changes": [
           {
             "key": "system.resources.stress.max",
             "value": -4,
             "priority": null,
-            "type": "add"
+            "type": "add",
+            "phase": "initial"
           }
-        ]
+        ],
+        "conditionals": [],
+        "duration": {
+          "description": ""
+        },
+        "stacking": null,
+        "targetDispositions": []
       },
       "_id": "Z6eObYbjOyjWUkf8",
       "img": "icons/magic/control/sihouette-hold-beam-green.webp",
@@ -50,12 +59,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.371",
         "systemId": "daggerheart",
-        "systemVersion": "1.1.2",
-        "lastModifiedBy": null,
-        "createdTime": null,
-        "modifiedTime": null
+        "systemVersion": "2.14.1",
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "createdTime": 1798035674331,
+        "modifiedTime": 1798035674331
       },
       "start": null,
       "showIcon": 1,
@@ -72,12 +81,12 @@
     "compendiumSource": "Item.oPeTRSnfxOYXfINi",
     "duplicateSource": "Item.VXjk2QQCSW1Ij4qR",
     "exportSource": null,
-    "coreVersion": "14.363",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.1.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1757962607976,
-    "modifiedTime": 1757962621019,
-    "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+    "modifiedTime": 1798035673953,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "Nn9MYX1Qin2NW2dE",
   "_key": "!items!Nn9MYX1Qin2NW2dE"

@@ -5,7 +5,8 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "description": "<p>A small pressurized canister. While it deals almost no physical damage, the chemical irritation incapacitates the target's vision and breathing.</p><p>The target must spend an action to make a successful Strength Roll (Difficulty 15) to end Vulnerable and Restrained conditions.</p><p>Capacity: 1 Uses.</p><p><strong>Stun: On a success, the target becomes temporarily Vulnerable and Restrained.</strong></p>",
     "actions": {
@@ -29,9 +30,8 @@
           "consumeOnSuccess": false
         },
         "damage": {
-          "parts": [],
-          "includeBase": false,
-          "direct": false
+          "main": null,
+          "resources": {}
         },
         "target": {
           "type": "any",
@@ -59,15 +59,14 @@
           "damageMod": "none"
         },
         "name": "Strength Reaction Roll",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
-    "attached": [],
     "tier": 1,
     "equipped": false,
     "secondary": false,
     "burden": "oneHanded",
-    "weaponFeatures": [],
     "attack": {
       "name": "Attack",
       "img": "icons/skills/melee/blood-slash-foam-red.webp",
@@ -97,38 +96,39 @@
         "useDefault": false
       },
       "damage": {
-        "parts": [
-          {
-            "type": [
-              "physical"
-            ],
-            "value": {
-              "multiplier": "prof",
-              "dice": "d4",
-              "flatMultiplier": 1,
-              "bonus": null,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "applyTo": "hitPoints",
-            "resultBased": false,
-            "valueAlt": {
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "dice": "d6",
-              "bonus": null,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "base": false
-          }
-        ],
-        "includeBase": false,
-        "direct": false
+        "main": {
+          "type": [
+            "physical"
+          ],
+          "value": {
+            "multiplier": "prof",
+            "dice": "d4",
+            "flatMultiplier": 1,
+            "bonus": null,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "applyTo": "hitPoints",
+          "resultBased": false,
+          "valueAlt": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "bonus": null,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "base": false,
+          "includeBase": false,
+          "direct": false,
+          "itemId": null,
+          "fullRestore": false
+        },
+        "resources": {}
       },
       "description": "",
       "originItem": {
@@ -148,7 +148,8 @@
         "trait": null,
         "difficulty": null,
         "damageMod": "none"
-      }
+      },
+      "areas": []
     },
     "rules": {
       "attack": {
@@ -156,7 +157,11 @@
           "trait": null
         }
       }
-    }
+    },
+    "itemFeatures": {},
+    "gmNotes": "",
+    "resource": null,
+    "quantity": 1
   },
   "img": "modules/daggerheart-extra-content/assets/modern/PepperSpray.webp",
   "folder": "eu2WFlG2k22SvfVE",
@@ -177,12 +182,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1771859328293,
-    "modifiedTime": 1773426490419,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035672339,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!uljmy0FvvQtHegma"
 }

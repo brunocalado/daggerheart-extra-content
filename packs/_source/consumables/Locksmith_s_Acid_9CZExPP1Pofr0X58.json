@@ -4,7 +4,7 @@
   "type": "consumable",
   "img": "icons/consumables/potions/bottle-circular-corked-labeled-green.webp",
   "system": {
-    "description": "<p><strong>Locksmith's Acid:</strong> A vial of viscous, neon-green liquid that hisses faintly against the glass. When applied, it eats through iron and brass with surgical precision, leaving behind only a faint smell of burnt ozone.<br /><br /><strong>Feature:</strong> When carefully applied to a non-magical lock, it dissolves the internal mechanism, opening it silently after one minute. This is ineffective on magical locks or heavy iron bars.<br /><br /></p>",
+    "description": "<p><strong>Locksmith's Acid:</strong> A vial of viscous, neon-green liquid that hisses faintly against the glass. When applied, it eats through iron and brass with surgical precision, leaving behind only a faint smell of burnt ozone.<br><br><strong>Feature:</strong> When carefully applied to a non-magical lock, it dissolves the internal mechanism, opening it silently after one minute. This is ineffective on magical locks or heavy iron bars.<br><br></p>",
     "quantity": 1,
     "actions": {
       "n8ykjLR7tdIOxszU": {
@@ -26,7 +26,8 @@
             "value": 1,
             "itemId": "9CZExPP1Pofr0X58",
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -41,16 +42,18 @@
           "amount": null
         },
         "name": "Spend Item",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
     "consumeOnUse": true,
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
-    "destroyOnEmpty": true
+    "gmNotes": ""
   },
   "effects": [],
   "sort": 400000,
@@ -69,12 +72,12 @@
     "compendiumSource": null,
     "duplicateSource": "Item.TKRP6IYTLkrxf0BD",
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827694627,
-    "modifiedTime": 1773426488743,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035667621,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "9CZExPP1Pofr0X58",
   "_key": "!items!9CZExPP1Pofr0X58"

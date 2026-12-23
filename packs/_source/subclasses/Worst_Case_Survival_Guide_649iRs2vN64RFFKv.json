@@ -3,13 +3,18 @@
   "type": "feature",
   "img": "icons/skills/wounds/illness-disease-glowing-green.webp",
   "system": {
-    "attribution": {},
+    "attribution": {
+      "srd": false
+    },
     "description": "<p>Your paranoia has made you an accidental expert in keeping people alive. When you or an ally makes a death move, you may immediately intervene before the roll is made. Mark 2 Stress and describe your emergency response — the death move is avoided entirely and the target clears 1 Hit Point instead. This can only trigger once per Long Rest.</p>",
     "resource": null,
     "actions": {},
-    "originItemType": null,
-    "multiclassOrigin": false,
-    "featureForm": "passive"
+    "featureForm": "passive",
+    "gmNotes": "",
+    "granter": null,
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "folder": "2F9mVWME7eIIP41a",
@@ -22,12 +27,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.6",
+    "systemVersion": "2.14.1",
     "createdTime": 1777321311367,
-    "modifiedTime": 1777383190180,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035681154,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "649iRs2vN64RFFKv",
   "sort": 400000,

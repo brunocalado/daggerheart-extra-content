@@ -4,7 +4,9 @@
   "_id": "fslm8jeEaJ92Gvrd",
   "img": "icons/tools/hand/hammer-simple-stone.webp",
   "system": {
-    "attribution": {},
+    "attribution": {
+      "srd": false
+    },
     "description": "<p>You have a knack for picking up bits of knowledge and technique from various walks of life. Once per rest, when you make a roll for a task, you may mark a Stress to gain Advantage on that roll.</p>",
     "resource": null,
     "actions": {
@@ -27,7 +29,8 @@
             "value": 1,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -42,12 +45,16 @@
           "amount": null
         },
         "name": "Mark Stress",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
-    "originItemType": null,
-    "multiclassOrigin": false,
-    "featureForm": "passive"
+    "featureForm": "passive",
+    "gmNotes": "",
+    "granter": null,
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "folder": "BnlPauCQ1sRv23gk",
@@ -61,12 +68,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.11",
+    "systemVersion": "2.14.1",
     "createdTime": 1777465854740,
-    "modifiedTime": 1777465993246,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035676697,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!fslm8jeEaJ92Gvrd"
 }

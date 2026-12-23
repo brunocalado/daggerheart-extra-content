@@ -6,10 +6,14 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "quantity": 1,
-    "actions": {}
+    "actions": {},
+    "gmNotes": "",
+    "category": null,
+    "categoryData": {}
   },
   "img": "modules/daggerheart-extra-content/assets/modern/TechnologicalAssets.webp",
   "folder": "mUGe2E91P0veUY4B",
@@ -30,12 +34,12 @@
     "compendiumSource": "Item.bnICmSJUyUp9n8S6",
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1771859100490,
-    "modifiedTime": 1773426490001,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035672330,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!bnICmSJUyUp9n8S6"
 }

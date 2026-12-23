@@ -6,7 +6,8 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "description": "<p>When a spell you cast causes one or more adversaries to mark HP, you can spend 3 Hope to choose one of those adversaries. That adversary must mark a number of Stress equal to the number of HP they marked from the spell. You then clear Stress equal to the amount the adversary marked from this feature.</p>",
     "resource": null,
@@ -25,7 +26,8 @@
             "value": 3,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -41,11 +43,21 @@
         },
         "name": "Spend 3 Hope",
         "img": "modules/daggerheart-extra-content/assets/classes/psychic-logo.webp",
-        "range": ""
+        "range": "",
+        "baseAction": false,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "triggers": [],
+        "areas": []
       }
     },
-    "originItemType": null,
-    "multiclassOrigin": false
+    "gmNotes": "",
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "folder": "56tlZYGhjZgBTjsS",
@@ -58,12 +70,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1762953463691,
-    "modifiedTime": 1772710877844,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035678851,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "hXehaNaOdYzSJqxf",
   "sort": 300000,

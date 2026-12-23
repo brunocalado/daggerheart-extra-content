@@ -8,7 +8,8 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "description": "<p>Once per rest, you can mark 3 Stress to transform into a being of pure psychic energy. This form lasts until the end of the scene. While in this form, you gain the following benefits:</p><ul data-path-to-node=\"3\"><li><p data-path-to-node=\"3,0,0\">You can <strong>fly</strong>.</p></li><li><p>The range of your <strong>Empathic Nexus</strong> and <strong>Feast on Despair</strong> features increases from Close to Far.</p></li><li><p data-path-to-node=\"3,1,0\"><strong>Maelstrom's Fury:</strong> When you succeed on a Spellcast Roll that deals damage, you can <strong>mark 1 Stress</strong> to add <strong>1d12 magic damage</strong> to the roll.</p></li><li><p data-path-to-node=\"3,2,0\"><strong>Psionic Resilience:</strong> When you take <strong>damage</strong> from an adversary, you can <strong>mark 1 Stress</strong> and gain <strong>resistance</strong> against that instance of damage.</p></li></ul>",
     "resource": null,
@@ -27,7 +28,8 @@
             "value": 3,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -43,7 +45,13 @@
         },
         "name": "Transform",
         "img": "modules/daggerheart-extra-content/assets/classes/psychic-maelstrom.webp",
-        "range": ""
+        "range": "",
+        "baseAction": false,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "triggers": [],
+        "areas": []
       },
       "a2LYh4DJJ5YE3ptT": {
         "type": "damage",
@@ -59,7 +67,8 @@
             "value": 1,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -69,38 +78,30 @@
           "consumeOnSuccess": false
         },
         "damage": {
-          "parts": [
-            {
-              "value": {
-                "custom": {
-                  "enabled": false,
-                  "formula": ""
-                },
-                "multiplier": "flat",
-                "flatMultiplier": 1,
-                "dice": "d12",
-                "bonus": null
+          "main": {
+            "value": {
+              "custom": {
+                "enabled": false,
+                "formula": ""
               },
-              "applyTo": "hitPoints",
-              "type": [
-                "magical"
-              ],
-              "base": false,
-              "resultBased": false,
-              "valueAlt": {
-                "multiplier": "prof",
-                "flatMultiplier": 1,
-                "dice": "d6",
-                "bonus": null,
-                "custom": {
-                  "enabled": false,
-                  "formula": ""
-                }
-              }
-            }
-          ],
-          "includeBase": false,
-          "direct": false
+              "multiplier": "flat",
+              "flatMultiplier": 1,
+              "dice": "d12",
+              "bonus": null
+            },
+            "applyTo": "hitPoints",
+            "type": [
+              "magical"
+            ],
+            "base": false,
+            "resultBased": false,
+            "valueAlt": null,
+            "includeBase": false,
+            "direct": false,
+            "itemId": null,
+            "fullRestore": false
+          },
+          "resources": {}
         },
         "target": {
           "type": "any",
@@ -109,7 +110,13 @@
         "effects": [],
         "name": "Maelstrom's Fury",
         "img": "modules/daggerheart-extra-content/assets/classes/psychic-maelstrom.webp",
-        "range": ""
+        "range": "",
+        "baseAction": false,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "triggers": [],
+        "areas": []
       },
       "EF070quYyGXNzyiQ": {
         "type": "effect",
@@ -125,7 +132,8 @@
             "value": 1,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -141,11 +149,21 @@
         },
         "name": "Psionic Resilience",
         "img": "modules/daggerheart-extra-content/assets/classes/psychic-maelstrom.webp",
-        "range": ""
+        "range": "",
+        "baseAction": false,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "triggers": [],
+        "areas": []
       }
     },
-    "originItemType": null,
-    "multiclassOrigin": false
+    "gmNotes": "",
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "sort": 0,
@@ -158,12 +176,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1763131624951,
-    "modifiedTime": 1772710915031,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035681155,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!8V5zRFeN7sNnODuE"
 }

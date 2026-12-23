@@ -4,7 +4,7 @@
   "type": "consumable",
   "img": "icons/commodities/stone/engraved-symbol-water-grey.webp",
   "system": {
-    "description": "<p><strong>Tethering Rune:</strong> A small, flat river stone engraved with a pulsating, azure rune that hums with a low frequency. When placed, the stone anchors itself to the local ley lines, creating a shimmering, nearly invisible tether of arcane energy that stretches toward its owner.<br /><br /><strong>Feature:</strong> Once placed on the ground, this rune remains active for one day. During this time, you may spend 3 Hope to instantly teleport back to the rune's location from anywhere within Very Far range.<br /><br /></p>",
+    "description": "<p><strong>Tethering Rune:</strong> A small, flat river stone engraved with a pulsating, azure rune that hums with a low frequency. When placed, the stone anchors itself to the local ley lines, creating a shimmering, nearly invisible tether of arcane energy that stretches toward its owner.<br><br><strong>Feature:</strong> Once placed on the ground, this rune remains active for one day. During this time, you may spend 3 Hope to instantly teleport back to the rune's location from anywhere within Very Far range.<br><br></p>",
     "quantity": 1,
     "actions": {
       "KfH0UWsmyc4g7gqu": {
@@ -26,7 +26,8 @@
             "value": 1,
             "itemId": "IKrwlYUlAbBbmRD1",
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           },
           {
             "scalable": false,
@@ -34,7 +35,8 @@
             "value": 3,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -49,16 +51,18 @@
           "amount": null
         },
         "name": "Spend Item",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
     "consumeOnUse": true,
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
-    "destroyOnEmpty": true
+    "gmNotes": ""
   },
   "effects": [],
   "sort": 600000,
@@ -77,12 +81,12 @@
     "compendiumSource": null,
     "duplicateSource": "Item.1SP1DH5RfJKslqAv",
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827694627,
-    "modifiedTime": 1773426488788,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035667622,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "IKrwlYUlAbBbmRD1",
   "_key": "!items!IKrwlYUlAbBbmRD1"

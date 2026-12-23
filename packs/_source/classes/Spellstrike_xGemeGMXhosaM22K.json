@@ -20,9 +20,10 @@
             "scalable": false,
             "key": "stress",
             "value": 1,
-            "keyIsID": false,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "itemId": null,
+            "isTag": false
           }
         ],
         "uses": {
@@ -32,37 +33,30 @@
           "consumeOnSuccess": false
         },
         "damage": {
-          "parts": [
-            {
-              "value": {
-                "custom": {
-                  "enabled": false,
-                  "formula": ""
-                },
-                "multiplier": "tier",
-                "dice": "d8",
-                "bonus": null,
-                "flatMultiplier": 1
+          "main": {
+            "value": {
+              "custom": {
+                "enabled": false,
+                "formula": ""
               },
-              "applyTo": "hitPoints",
-              "type": [
-                "physical"
-              ],
-              "base": false,
-              "resultBased": false,
-              "valueAlt": {
-                "multiplier": "prof",
-                "flatMultiplier": 1,
-                "dice": "d6",
-                "bonus": null,
-                "custom": {
-                  "enabled": false,
-                  "formula": ""
-                }
-              }
-            }
-          ],
-          "includeBase": false
+              "multiplier": "tier",
+              "dice": "d8",
+              "bonus": null,
+              "flatMultiplier": 1
+            },
+            "applyTo": "hitPoints",
+            "type": [
+              "physical"
+            ],
+            "base": false,
+            "resultBased": false,
+            "valueAlt": null,
+            "includeBase": false,
+            "direct": false,
+            "itemId": null,
+            "fullRestore": false
+          },
+          "resources": {}
         },
         "target": {
           "type": "any",
@@ -71,16 +65,27 @@
         "effects": [],
         "name": "Spellstrike",
         "img": "modules/daggerheart-extra-content/assets/classes/magus-logo.webp",
-        "range": ""
+        "range": "",
+        "baseAction": false,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "triggers": [],
+        "areas": []
       }
     },
-    "originItemType": null,
-    "multiclassOrigin": false,
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
-    }
+      "artist": "",
+      "srd": false
+    },
+    "gmNotes": "",
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [
     {
@@ -91,26 +96,22 @@
       "_id": "ZPojnGI1iSk8dNg0",
       "type": "base",
       "system": {
-        "rangeDependence": {
-          "enabled": false,
-          "type": "withinRange",
-          "target": "hostile",
-          "range": "melee"
-        },
+        "rangeDependence": null,
         "changes": [
           {
-            "key": "system.bonuses.damage.physical.dice",
+            "key": "system.bonuses.damage.dice",
             "value": "@tierd8",
             "priority": null,
-            "type": "add"
-          },
-          {
-            "key": "system.bonuses.damage.magical.dice",
-            "value": "@tierd8",
-            "priority": null,
-            "type": "add"
+            "type": "add",
+            "phase": "initial"
           }
-        ]
+        ],
+        "conditionals": [],
+        "duration": {
+          "description": ""
+        },
+        "stacking": null,
+        "targetDispositions": []
       },
       "disabled": true,
       "duration": {
@@ -128,12 +129,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.371",
         "systemId": "daggerheart",
-        "systemVersion": "1.1.2",
+        "systemVersion": "2.14.1",
         "createdTime": 1762807672005,
-        "modifiedTime": 1762807697345,
-        "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+        "modifiedTime": 1798035679636,
+        "lastModifiedBy": "hf70GuynyltazAFd"
       },
       "start": null,
       "showIcon": 1,
@@ -151,12 +152,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "14.363",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1762776638752,
-    "modifiedTime": 1772710877844,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035678855,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!xGemeGMXhosaM22K"
 }

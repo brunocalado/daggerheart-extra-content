@@ -4,7 +4,7 @@
   "system": {
     "tier": 1,
     "burden": "twoHanded",
-    "description": "<p><strong>Suppressive Fire:</strong> On a successful attack, instead of dealing damage, you may mark 1 Stress to make the target and all enemies within Close range of them Restrained.<strong><br /></strong></p><p>A belt-fed weapon capable of sustained fire. It is heavy and difficult to move with, but it can lock down an entire street.</p><p>Maximum Effective Range: This weapon’s optimal range is Far. You may target enemies at Very Far range, but the Action Roll is made with Disadvantage.</p>",
+    "description": "<p><strong>Suppressive Fire:</strong> On a successful attack, instead of dealing damage, you may mark 1 Stress to make the target and all enemies within Close range of them Restrained.<strong><br></strong></p><p>A belt-fed weapon capable of sustained fire. It is heavy and difficult to move with, but it can lock down an entire street.</p><p>Maximum Effective Range: This weapon’s optimal range is Far. You may target enemies at Very Far range, but the Action Roll is made with Disadvantage.</p>",
     "attack": {
       "range": "far",
       "roll": {
@@ -23,38 +23,39 @@
         "useDefault": false
       },
       "damage": {
-        "parts": [
-          {
-            "type": [
-              "physical"
-            ],
-            "value": {
-              "multiplier": "prof",
-              "dice": "d12",
-              "flatMultiplier": 1,
-              "bonus": 5,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "applyTo": "hitPoints",
-            "resultBased": false,
-            "valueAlt": {
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "dice": "d6",
-              "bonus": null,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "base": false
-          }
-        ],
-        "includeBase": false,
-        "direct": false
+        "main": {
+          "type": [
+            "physical"
+          ],
+          "value": {
+            "multiplier": "prof",
+            "dice": "d12",
+            "flatMultiplier": 1,
+            "bonus": 5,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "applyTo": "hitPoints",
+          "resultBased": false,
+          "valueAlt": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "bonus": null,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "base": false,
+          "includeBase": false,
+          "direct": false,
+          "itemId": null,
+          "fullRestore": false
+        },
+        "resources": {}
       },
       "type": "attack",
       "_id": "39iNkyGX1wxCmKeI",
@@ -85,7 +86,8 @@
         "damageMod": "none"
       },
       "name": "Light Machine Gun (LMG)",
-      "img": "modules/daggerheart-extra-content/assets/modern/lmg.webp"
+      "img": "modules/daggerheart-extra-content/assets/modern/lmg.webp",
+      "areas": []
     },
     "actions": {
       "HlVnvdWwAkwUQBUk": {
@@ -107,7 +109,8 @@
             "value": 1,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -122,31 +125,36 @@
           "amount": null
         },
         "name": "Mark a Stress",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
-    "attached": [],
     "equipped": false,
     "secondary": false,
-    "weaponFeatures": [
-      {
-        "value": "suppressiveFire",
-        "actionIds": [],
-        "effectIds": []
-      }
-    ],
     "rules": {
       "attack": {
         "roll": {
           "trait": null
         }
       }
-    }
+    },
+    "itemFeatures": {
+      "suppressiveFire": {
+        "value": "suppressiveFire",
+        "actionIds": [],
+        "effectIds": [],
+        "config": {}
+      }
+    },
+    "gmNotes": "",
+    "resource": null,
+    "quantity": 1
   },
   "img": "modules/daggerheart-extra-content/assets/modern/lmg.webp",
   "folder": "gnUqmF5Gz5R4IpgL",
@@ -165,12 +173,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1770063829233,
-    "modifiedTime": 1773426489408,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035672316,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "7fpcdTZIR6ftaDG9",
   "sort": 0,

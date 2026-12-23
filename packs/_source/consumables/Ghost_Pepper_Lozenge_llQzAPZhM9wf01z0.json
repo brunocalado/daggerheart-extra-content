@@ -4,16 +4,17 @@
   "type": "consumable",
   "img": "icons/consumables/nuts/cashew-white.webp",
   "system": {
-    "description": "<p>A translucent, spicy lozenge that shimmers with a restless, flickering inner light. Upon consumption, it leaves a lingering taste of cold ash and phantom heat, causing your shadow to momentarily detach and loom larger than life. <br /><br /><strong>Feature:</strong> After consuming this, the next time you speak, your voice is imbued with ethereal power. You have Advantage on your next Presence Roll to intimidate, but you have Disadvantage on your next Presence Roll to persuade.<br /><br />  </p>",
+    "description": "<p>A translucent, spicy lozenge that shimmers with a restless, flickering inner light. Upon consumption, it leaves a lingering taste of cold ash and phantom heat, causing your shadow to momentarily detach and loom larger than life. <br><br><strong>Feature:</strong> After consuming this, the next time you speak, your voice is imbued with ethereal power. You have Advantage on your next Presence Roll to intimidate, but you have Disadvantage on your next Presence Roll to persuade.<br><br>  </p>",
     "quantity": 1,
     "actions": {},
     "consumeOnUse": false,
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
-    "destroyOnEmpty": true
+    "gmNotes": ""
   },
   "effects": [],
   "sort": 1200000,
@@ -32,12 +33,12 @@
     "compendiumSource": null,
     "duplicateSource": "Item.1SP1DH5RfJKslqAv",
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827694627,
-    "modifiedTime": 1773426488833,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035667624,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "llQzAPZhM9wf01z0",
   "_key": "!items!llQzAPZhM9wf01z0"

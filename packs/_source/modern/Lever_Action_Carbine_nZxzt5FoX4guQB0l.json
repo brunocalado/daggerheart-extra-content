@@ -23,38 +23,39 @@
         "useDefault": false
       },
       "damage": {
-        "parts": [
-          {
-            "type": [
-              "physical"
-            ],
-            "value": {
-              "multiplier": "prof",
-              "dice": "d10",
-              "flatMultiplier": 1,
-              "bonus": 5,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "applyTo": "hitPoints",
-            "resultBased": false,
-            "valueAlt": {
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "dice": "d6",
-              "bonus": null,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "base": false
-          }
-        ],
-        "includeBase": false,
-        "direct": false
+        "main": {
+          "type": [
+            "physical"
+          ],
+          "value": {
+            "multiplier": "prof",
+            "dice": "d10",
+            "flatMultiplier": 1,
+            "bonus": 5,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "applyTo": "hitPoints",
+          "resultBased": false,
+          "valueAlt": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "bonus": null,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "base": false,
+          "includeBase": false,
+          "direct": false,
+          "itemId": null,
+          "fullRestore": false
+        },
+        "resources": {}
       },
       "type": "attack",
       "_id": "8WhDtzJjRTVhWMB5",
@@ -85,7 +86,8 @@
         "damageMod": "none"
       },
       "name": "Lever-Action Carbine",
-      "img": "modules/daggerheart-extra-content/assets/modern/shotgun.webp"
+      "img": "modules/daggerheart-extra-content/assets/modern/shotgun.webp",
+      "areas": []
     },
     "actions": {
       "HHFD4ba1IDrntgeU": {
@@ -107,7 +109,8 @@
             "value": 1,
             "scalable": false,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -122,31 +125,36 @@
           "amount": null
         },
         "name": "Spend a Hope",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
-    "attached": [],
     "equipped": false,
     "secondary": false,
-    "weaponFeatures": [
-      {
-        "value": "snapShot",
-        "actionIds": [],
-        "effectIds": []
-      }
-    ],
     "rules": {
       "attack": {
         "roll": {
           "trait": null
         }
       }
-    }
+    },
+    "itemFeatures": {
+      "snapShot": {
+        "value": "snapShot",
+        "actionIds": [],
+        "effectIds": [],
+        "config": {}
+      }
+    },
+    "gmNotes": "",
+    "resource": null,
+    "quantity": 1
   },
   "img": "modules/daggerheart-extra-content/assets/modern/shotgun.webp",
   "folder": "gnUqmF5Gz5R4IpgL",
@@ -165,12 +173,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1770063828314,
-    "modifiedTime": 1773426490197,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035672333,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "nZxzt5FoX4guQB0l",
   "sort": 0,

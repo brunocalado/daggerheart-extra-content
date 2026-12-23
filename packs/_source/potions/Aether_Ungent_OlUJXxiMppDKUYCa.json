@@ -26,7 +26,8 @@
             "value": 1,
             "itemId": "OlUJXxiMppDKUYCa",
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -41,16 +42,18 @@
           "amount": null
         },
         "name": "Spend Item",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
     "consumeOnUse": false,
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
-    "destroyOnEmpty": true
+    "gmNotes": ""
   },
   "effects": [],
   "sort": 150000,
@@ -69,12 +72,12 @@
     "compendiumSource": null,
     "duplicateSource": "Item.TKRP6IYTLkrxf0BD",
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827706460,
-    "modifiedTime": 1773426488612,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035667222,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "OlUJXxiMppDKUYCa",
   "_key": "!items!OlUJXxiMppDKUYCa"

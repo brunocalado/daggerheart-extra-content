@@ -3,7 +3,9 @@
   "type": "feature",
   "img": "icons/magic/symbols/runes-star-pentagon-orange.webp",
   "system": {
-    "attribution": {},
+    "attribution": {
+      "srd": false
+    },
     "description": "<p>You have spent your life consuming information — news, fiction, documentaries, conspiracy threads — and your brain never stops connecting dots. Once per session, before an action takes place, you may ask the GM one of the following questions and receive an honest answer:</p><ul><li><p>\"What is the most likely thing to go wrong here?\"</p></li><li><p>\"What is this person, place, or situation hiding?\"</p></li><li><p>\"What would I need to do to make this go in my favor?\"</p></li></ul>",
     "resource": null,
     "actions": {
@@ -32,12 +34,16 @@
           "amount": null
         },
         "name": "Spend Use",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
-    "originItemType": null,
-    "multiclassOrigin": false,
-    "featureForm": "passive"
+    "featureForm": "passive",
+    "gmNotes": "",
+    "granter": null,
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "folder": "DyVEpxXifRaxZGXU",
@@ -50,12 +56,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.6",
+    "systemVersion": "2.14.1",
     "createdTime": 1777320131768,
-    "modifiedTime": 1777383402193,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035681166,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "YgwUt1DtrtNNk1Qs",
   "sort": 50000,

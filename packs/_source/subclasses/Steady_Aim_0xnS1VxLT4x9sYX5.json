@@ -6,14 +6,18 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "description": "<p>If you do not move during your <strong data-path-to-node=\"3,0\" data-index-in-node=\"37\">Spotlight</strong>, you gain <strong data-path-to-node=\"3,0\" data-index-in-node=\"57\">Advantage</strong> on your <strong data-path-to-node=\"3,0\" data-index-in-node=\"75\">Ranged Attack</strong> roll against a target at <strong data-path-to-node=\"3,0\" data-index-in-node=\"114\">Far</strong> or <strong data-path-to-node=\"3,0\" data-index-in-node=\"121\">Very Far</strong> range.</p>",
     "resource": null,
     "actions": {},
-    "originItemType": null,
-    "multiclassOrigin": false,
-    "featureForm": "passive"
+    "featureForm": "passive",
+    "gmNotes": "",
+    "granter": null,
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "folder": "7KSTJMIOhLorih2p",
@@ -27,12 +31,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1771865214400,
-    "modifiedTime": 1772710915031,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035681149,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "0xnS1VxLT4x9sYX5",
   "sort": 100000,

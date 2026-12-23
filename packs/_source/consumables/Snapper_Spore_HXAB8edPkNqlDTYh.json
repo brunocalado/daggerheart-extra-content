@@ -4,7 +4,7 @@
   "type": "consumable",
   "img": "icons/consumables/mushrooms/ovate-thin-blue.webp",
   "system": {
-    "description": "<p><strong>Snapper Spore:</strong> A tough, rubbery mushroom spore that feels unnaturally heavy and pulses with a faint, sickly green light. When placed, it subtly blends into the texture of the ground, waiting for the slightest vibration to trigger its violent release.<br /><br />Feature: You can place this spore on a surface. The next creature to step on it triggers an explosion of sticky webs affecting everything within Melee range. Affected targets become Restrained until they succeed on a Reaction Roll (15) to break free. This effect lasts for the Scene.<br /><br /></p>",
+    "description": "<p><strong>Snapper Spore:</strong> A tough, rubbery mushroom spore that feels unnaturally heavy and pulses with a faint, sickly green light. When placed, it subtly blends into the texture of the ground, waiting for the slightest vibration to trigger its violent release.<br><br>Feature: You can place this spore on a surface. The next creature to step on it triggers an explosion of sticky webs affecting everything within Melee range. Affected targets become Restrained until they succeed on a Reaction Roll (15) to break free. This effect lasts for the Scene.<br><br></p>",
     "quantity": 1,
     "actions": {
       "QVkfIDHwlbQHdT0f": {
@@ -26,7 +26,8 @@
             "value": 1,
             "itemId": "HXAB8edPkNqlDTYh",
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -36,9 +37,8 @@
           "consumeOnSuccess": false
         },
         "damage": {
-          "parts": [],
-          "includeBase": false,
-          "direct": false
+          "main": null,
+          "resources": {}
         },
         "target": {
           "type": "any",
@@ -66,16 +66,18 @@
           "damageMod": "none"
         },
         "name": "Spend Item",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
     "consumeOnUse": true,
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
-    "destroyOnEmpty": true
+    "gmNotes": ""
   },
   "effects": [],
   "sort": 500000,
@@ -94,12 +96,12 @@
     "compendiumSource": null,
     "duplicateSource": "Item.OlUJXxiMppDKUYCa",
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827694627,
-    "modifiedTime": 1773426488769,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035667622,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "HXAB8edPkNqlDTYh",
   "_key": "!items!HXAB8edPkNqlDTYh"

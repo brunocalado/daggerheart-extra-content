@@ -3,7 +3,9 @@
   "type": "subclass",
   "img": "modules/daggerheart-extra-content/assets/classes/mundane/hypochondriac.webp",
   "system": {
-    "attribution": {},
+    "attribution": {
+      "srd": false
+    },
     "description": "<p>You have spent an embarrassing amount of time convinced you were dying. The headache that was definitely a tumor, the fatigue that was clearly something serious, the mole you photographed and sent to three different doctors. What nobody expected — least of all you — is that all that obsessive research actually stuck. You know more about the human body, disease, poison, and injury than most people with actual medical degrees. You just also happen to be absolutely terrified of all of it.</p><p></p>",
     "spellcastingTrait": "knowledge",
     "features": [
@@ -22,7 +24,8 @@
     ],
     "featureState": 1,
     "isMulticlass": false,
-    "linkedClass": "Compendium.daggerheart-extra-content.classes.Item.qpl6vRA4pDeiqepk"
+    "linkedClass": "Compendium.daggerheart-extra-content.classes.Item.qpl6vRA4pDeiqepk",
+    "gmNotes": ""
   },
   "effects": [],
   "folder": "Khc1rDFbS9gXpba4",
@@ -35,12 +38,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.6",
+    "systemVersion": "2.14.1",
     "createdTime": 1777320898511,
-    "modifiedTime": 1777323111632,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035681170,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "kVYCJoRDANYRUDFB",
   "sort": 0,

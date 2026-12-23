@@ -5,7 +5,8 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "description": "A communication module that utilizes mobile networks to trigger an explosive. This device can be activated from any distance provided there is an active cellular signal at both locations.",
     "quantity": 1,
@@ -28,7 +29,8 @@
             "value": 1,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -44,11 +46,12 @@
         },
         "name": "Spend Use",
         "range": "",
-        "_id": "dg55cPZ5mOkA4y8l"
+        "_id": "dg55cPZ5mOkA4y8l",
+        "areas": []
       }
     },
     "consumeOnUse": true,
-    "destroyOnEmpty": true
+    "gmNotes": ""
   },
   "img": "modules/daggerheart-extra-content/assets/modern/detonator.webp",
   "folder": "PYWdizjaeirrxs3t",
@@ -67,12 +70,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772712080211,
-    "modifiedTime": 1773426490459,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035672340,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "wjfyJPYrRuG8Zw3F",
   "sort": 700000,

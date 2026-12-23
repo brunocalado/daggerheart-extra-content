@@ -32,16 +32,27 @@
         },
         "name": "Make Vulnerable",
         "img": "icons/creatures/fish/fish-shark-swimming.webp",
-        "range": ""
+        "range": "",
+        "baseAction": false,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "triggers": [],
+        "areas": []
       }
     },
-    "originItemType": null,
-    "multiclassOrigin": false,
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
-    }
+      "artist": "",
+      "srd": false
+    },
+    "gmNotes": "",
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [
     {
@@ -52,13 +63,14 @@
       "_id": "er1YR7vAwswXN75a",
       "type": "base",
       "system": {
-        "rangeDependence": {
-          "enabled": false,
-          "type": "withinRange",
-          "target": "hostile",
-          "range": "melee"
+        "rangeDependence": null,
+        "changes": [],
+        "conditionals": [],
+        "duration": {
+          "description": ""
         },
-        "changes": []
+        "stacking": null,
+        "targetDispositions": []
       },
       "disabled": false,
       "duration": {
@@ -78,12 +90,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.371",
         "systemId": "daggerheart",
-        "systemVersion": "1.1.2",
+        "systemVersion": "2.14.1",
         "createdTime": 1759345144906,
-        "modifiedTime": 1759345186452,
-        "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+        "modifiedTime": 1798035676416,
+        "lastModifiedBy": "hf70GuynyltazAFd"
       },
       "showIcon": 2,
       "start": null,
@@ -101,12 +113,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "14.363",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1759337097718,
-    "modifiedTime": 1772710896931,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035675696,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "Kl3R0AHaZMHO9uIQ",
   "sort": 4000000,

@@ -5,7 +5,8 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "description": "A precise electronic countdown device. It can be set to trigger an explosion after a specific duration, allowing for delayed or synchronized detonations without the need for a manual signal.",
     "quantity": 1,
@@ -28,7 +29,8 @@
             "value": 1,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -44,11 +46,12 @@
         },
         "name": "Spend Use",
         "range": "",
-        "_id": "88iHV0DPaGtAp6cW"
+        "_id": "88iHV0DPaGtAp6cW",
+        "areas": []
       }
     },
     "consumeOnUse": true,
-    "destroyOnEmpty": true
+    "gmNotes": ""
   },
   "img": "modules/daggerheart-extra-content/assets/modern/detonator.webp",
   "folder": "PYWdizjaeirrxs3t",
@@ -67,12 +70,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772712078909,
-    "modifiedTime": 1773426489305,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035672313,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "25eT3F9UqwLOO5RW",
   "sort": 600000,

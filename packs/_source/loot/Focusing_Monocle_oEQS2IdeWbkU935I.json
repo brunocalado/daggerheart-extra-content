@@ -4,7 +4,7 @@
   "type": "loot",
   "img": "icons/tools/scribal/lens-blue.webp",
   "system": {
-    "description": "<p>Focusing Monocle: (Wearable) Once per long rest, when you succeed on a ranged attack that causes a target to mark one or more Hit Points, you may choose to force that target to mark one additional Hit Point.<br /><br /> </p>",
+    "description": "<p>Focusing Monocle: (Wearable) Once per long rest, when you succeed on a ranged attack that causes a target to mark one or more Hit Points, you may choose to force that target to mark one additional Hit Point.<br><br> </p>",
     "quantity": 1,
     "actions": {
       "naoOlIlkhdl9Aua0": {
@@ -32,14 +32,19 @@
           "amount": null
         },
         "name": "Use Focusing Monocle",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
-    }
+      "artist": "",
+      "srd": false
+    },
+    "gmNotes": "",
+    "category": null,
+    "categoryData": {}
   },
   "effects": [],
   "sort": 0,
@@ -58,12 +63,12 @@
     "compendiumSource": null,
     "duplicateSource": "Item.KLbfpYKDihTius9p",
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827701479,
-    "modifiedTime": 1773426489124,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035668987,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "oEQS2IdeWbkU935I",
   "_key": "!items!oEQS2IdeWbkU935I"

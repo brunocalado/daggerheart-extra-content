@@ -3,7 +3,6 @@
   "type": "armor",
   "system": {
     "tier": 1,
-    "baseScore": 3,
     "baseThresholds": {
       "major": 6,
       "severe": 13
@@ -12,15 +11,19 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "actions": {},
-    "attached": [],
     "equipped": false,
-    "armorFeatures": [],
-    "marks": {
-      "value": 0
-    }
+    "armor": {
+      "current": 0,
+      "max": 3
+    },
+    "itemFeatures": {},
+    "gmNotes": "",
+    "resource": null,
+    "quantity": 1
   },
   "img": "icons/equipment/chest/breastplate-banded-simple-leather-brown.webp",
   "folder": "ddoEi4VSPEbbeHMw",
@@ -30,20 +33,30 @@
       "name": "Rugged",
       "type": "base",
       "system": {
-        "rangeDependence": {
-          "enabled": false,
-          "type": "withinRange",
-          "target": "hostile",
-          "range": "melee"
-        },
+        "rangeDependence": null,
         "changes": [
           {
-            "key": "system.bonuses.roll.reaction.bonus",
+            "key": "system.bonuses.roll.bonus",
             "value": "+1",
             "priority": null,
-            "type": "add"
+            "type": "add",
+            "phase": "initial"
           }
-        ]
+        ],
+        "conditionals": [
+          {
+            "type": "actionType",
+            "actionTypes": [
+              "reaction"
+            ],
+            "traits": []
+          }
+        ],
+        "duration": {
+          "description": ""
+        },
+        "stacking": null,
+        "targetDispositions": []
       },
       "_id": "yP0YtLLZ4ceUzPeX",
       "img": "icons/equipment/chest/breastplate-banded-simple-leather-brown.webp",
@@ -65,12 +78,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.371",
         "systemId": "daggerheart",
-        "systemVersion": "1.7.2",
-        "lastModifiedBy": null,
-        "createdTime": null,
-        "modifiedTime": null
+        "systemVersion": "2.14.1",
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "createdTime": 1798035666686,
+        "modifiedTime": 1798035666686
       },
       "start": null,
       "showIcon": 1,
@@ -93,12 +106,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "14.363",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827690122,
-    "modifiedTime": 1773426488557,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035664760,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!ktMgifCbCHxafdUU"
 }

@@ -5,16 +5,15 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "description": "<p>A semi-automatic revolving grenade launcher. It allows for rapid suppression of an area with high-explosive or fragmentation rounds.</p><p>Capacity: 6 Uses.</p><p><strong>Splash: On a success, deal damage to the target and all others within Very Close range.</strong></p>",
     "actions": {},
-    "attached": [],
     "tier": 1,
     "equipped": false,
     "secondary": false,
     "burden": "twoHanded",
-    "weaponFeatures": [],
     "attack": {
       "name": "Attack",
       "img": "icons/skills/melee/blood-slash-foam-red.webp",
@@ -44,38 +43,39 @@
         "useDefault": false
       },
       "damage": {
-        "parts": [
-          {
-            "value": {
-              "custom": {
-                "enabled": true,
-                "formula": "3d10+6"
-              },
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "dice": "d6",
-              "bonus": null
+        "main": {
+          "value": {
+            "custom": {
+              "enabled": true,
+              "formula": "3d10+6"
             },
-            "type": [
-              "physical"
-            ],
-            "applyTo": "hitPoints",
-            "resultBased": false,
-            "valueAlt": {
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "dice": "d6",
-              "bonus": null,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "base": false
-          }
-        ],
-        "includeBase": false,
-        "direct": false
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "bonus": null
+          },
+          "type": [
+            "physical"
+          ],
+          "applyTo": "hitPoints",
+          "resultBased": false,
+          "valueAlt": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "bonus": null,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "base": false,
+          "includeBase": false,
+          "direct": false,
+          "itemId": null,
+          "fullRestore": false
+        },
+        "resources": {}
       },
       "description": "",
       "originItem": {
@@ -95,7 +95,8 @@
         "trait": null,
         "difficulty": null,
         "damageMod": "none"
-      }
+      },
+      "areas": []
     },
     "rules": {
       "attack": {
@@ -103,7 +104,11 @@
           "trait": null
         }
       }
-    }
+    },
+    "itemFeatures": {},
+    "gmNotes": "",
+    "resource": null,
+    "quantity": 1
   },
   "img": "modules/daggerheart-extra-content/assets/modern/M32GrenadeLauncher.webp",
   "folder": "eu2WFlG2k22SvfVE",
@@ -124,12 +129,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1771859328293,
-    "modifiedTime": 1773426489608,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035672321,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!LQ6IIGTXgAwsRel7"
 }

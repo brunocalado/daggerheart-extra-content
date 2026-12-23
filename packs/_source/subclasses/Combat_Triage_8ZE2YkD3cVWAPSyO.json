@@ -6,7 +6,8 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "description": "<p>When you are in Melee range of an ally, you can provide first aid. Spend 1 Stress to allow that ally to regain 1 Hit Point. </p><p>After doing so, you become Vulnerable until your next spotlight.</p>",
     "resource": null,
@@ -30,7 +31,8 @@
             "value": 1,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -40,8 +42,9 @@
           "consumeOnSuccess": false
         },
         "damage": {
-          "parts": [
-            {
+          "main": null,
+          "resources": {
+            "hitPoints": {
               "value": {
                 "custom": {
                   "enabled": true,
@@ -55,21 +58,11 @@
               "applyTo": "hitPoints",
               "base": false,
               "resultBased": false,
-              "valueAlt": {
-                "multiplier": "prof",
-                "flatMultiplier": 1,
-                "dice": "d6",
-                "bonus": null,
-                "custom": {
-                  "enabled": false,
-                  "formula": ""
-                }
-              },
-              "type": []
+              "valueAlt": null,
+              "itemId": null,
+              "fullRestore": false
             }
-          ],
-          "includeBase": false,
-          "direct": false
+          }
         },
         "target": {
           "type": "any",
@@ -92,12 +85,16 @@
           "useDefault": false
         },
         "name": "Heal (Mark 1 Stress)",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
-    "originItemType": null,
-    "multiclassOrigin": false,
-    "featureForm": "passive"
+    "featureForm": "passive",
+    "gmNotes": "",
+    "granter": null,
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "folder": "7KSTJMIOhLorih2p",
@@ -112,12 +109,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1771868150881,
-    "modifiedTime": 1772710915031,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035681157,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "8ZE2YkD3cVWAPSyO",
   "sort": 300000,

@@ -6,7 +6,8 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "description": "<p data-path-to-node=\"3\">When you are behind cover and targeted by a <strong data-path-to-node=\"3\" data-index-in-node=\"50\">Ranged Attack</strong>, you gain <strong data-path-to-node=\"3\" data-index-in-node=\"74\">+2 to your Evasion</strong> against that attack. </p><p data-path-to-node=\"3\">Additionally, if an enemy’s <strong data-path-to-node=\"3\" data-index-in-node=\"142\">Ranged Attack</strong> against you results in a <strong data-path-to-node=\"3\" data-index-in-node=\"181\">Failure</strong>, you may <strong data-path-to-node=\"3\" data-index-in-node=\"198\">mark 1 Stress</strong> to immediately make a <strong data-path-to-node=\"3\" data-index-in-node=\"234\">Ranged Attack</strong> against that enemy with <strong data-path-to-node=\"3\" data-index-in-node=\"272\">Disadvantage</strong>. You cannot move as part of this action.</p>",
     "resource": null,
@@ -30,7 +31,8 @@
             "value": 1,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -45,32 +47,38 @@
           "amount": null
         },
         "name": "Mark 1 Stress",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
-    "originItemType": null,
-    "multiclassOrigin": false,
-    "featureForm": "passive"
+    "featureForm": "passive",
+    "gmNotes": "",
+    "granter": null,
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [
     {
       "name": "Covered Counter (Evasion)",
       "type": "base",
       "system": {
-        "rangeDependence": {
-          "enabled": false,
-          "type": "withinRange",
-          "target": "hostile",
-          "range": "melee"
-        },
+        "rangeDependence": null,
         "changes": [
           {
             "key": "system.evasion",
             "value": "+2",
             "priority": null,
-            "type": "add"
+            "type": "add",
+            "phase": "initial"
           }
-        ]
+        ],
+        "conditionals": [],
+        "duration": {
+          "description": ""
+        },
+        "stacking": null,
+        "targetDispositions": []
       },
       "_id": "HVC57gAKPstMdiW8",
       "img": "modules/daggerheart-extra-content/assets/classes/soldier/soldier-logo.webp",
@@ -92,12 +100,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.371",
         "systemId": "daggerheart",
-        "systemVersion": "1.7.1",
+        "systemVersion": "2.14.1",
         "createdTime": 1771956594094,
-        "modifiedTime": 1771963391425,
-        "lastModifiedBy": "1XySCPpaFX8RnFhs"
+        "modifiedTime": 1798035679535,
+        "lastModifiedBy": "hf70GuynyltazAFd"
       },
       "start": null,
       "showIcon": 1,
@@ -116,12 +124,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "14.363",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1771864372892,
-    "modifiedTime": 1772710877844,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035678855,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "uiN7Y1WegHOZtxVo",
   "sort": 0,

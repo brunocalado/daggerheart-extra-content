@@ -4,7 +4,7 @@
   "type": "consumable",
   "img": "icons/consumables/grains/sack-grain-open-white.webp",
   "system": {
-    "description": "<p>Hallowed Salt: A pouch of shimmering, silver-flecked salt that hums with a faint, righteous resonance. When poured, the grains align themselves into perfect geometric patterns that glow with a soft, protective light.<br /><br />Feature: You can spend an Action to scatter this salt in a circle around yourself. For the remainder of the Scene, any Undead Adversary keyword cannot move into Melee range of you.<br /><br /></p>",
+    "description": "<p>Hallowed Salt: A pouch of shimmering, silver-flecked salt that hums with a faint, righteous resonance. When poured, the grains align themselves into perfect geometric patterns that glow with a soft, protective light.<br><br>Feature: You can spend an Action to scatter this salt in a circle around yourself. For the remainder of the Scene, any Undead Adversary keyword cannot move into Melee range of you.<br><br></p>",
     "quantity": 1,
     "actions": {
       "X9h4Hy2VhaxXbqzc": {
@@ -26,7 +26,8 @@
             "value": 1,
             "itemId": "xw4q2spbsLJCCtY2",
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -41,16 +42,18 @@
           "amount": null
         },
         "name": "Spend Item",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
     "consumeOnUse": true,
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
-    "destroyOnEmpty": true
+    "gmNotes": ""
   },
   "effects": [],
   "sort": 1600000,
@@ -69,12 +72,12 @@
     "compendiumSource": null,
     "duplicateSource": "Item.TKRP6IYTLkrxf0BD",
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827694627,
-    "modifiedTime": 1773426488893,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035667626,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "xw4q2spbsLJCCtY2",
   "_key": "!items!xw4q2spbsLJCCtY2"

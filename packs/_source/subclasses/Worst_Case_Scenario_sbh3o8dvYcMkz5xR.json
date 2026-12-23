@@ -3,13 +3,18 @@
   "type": "feature",
   "img": "icons/skills/wounds/bone-broken-knee-beam.webp",
   "system": {
-    "attribution": {},
+    "attribution": {
+      "srd": false
+    },
     "description": "<p>Your mind has already run every bad outcome. Once per session, when you or an ally would suffer a consequence from a failed roll, you may declare that you anticipated this exact situation. Describe briefly what you prepared for and why. The GM must reduce the severity of the consequence or let it be avoided entirely (GM's call).</p>",
     "resource": null,
     "actions": {},
-    "originItemType": null,
-    "multiclassOrigin": false,
-    "featureForm": "passive"
+    "featureForm": "passive",
+    "gmNotes": "",
+    "granter": null,
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "folder": "2F9mVWME7eIIP41a",
@@ -22,12 +27,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.6",
+    "systemVersion": "2.14.1",
     "createdTime": 1777320303039,
-    "modifiedTime": 1777383158982,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035681172,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "sbh3o8dvYcMkz5xR",
   "sort": 150000,

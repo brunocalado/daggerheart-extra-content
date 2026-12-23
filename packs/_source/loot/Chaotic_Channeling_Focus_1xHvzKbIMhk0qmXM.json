@@ -4,7 +4,9 @@
   "_id": "1xHvzKbIMhk0qmXM",
   "img": "icons/weapons/wands/wand-gem-purple.webp",
   "system": {
-    "attribution": {},
+    "attribution": {
+      "srd": false
+    },
     "description": "<p>Appearance: Staff / Wand / Orb</p><p>Description: A focus made from a twisting, iridescent material that seems to warp and shift colors depending on the angle of the light. It constantly hums with a faint, unpredictable vibration, as if barely containing the raw energy stored inside.</p><p>You must have: @UUID[Compendium.daggerheart.domains.Item.o62i0QdbUDIiAhSq]{Unleash Chaos}</p><p>Once per long rest, when you would mark a Stress to replenish tokens on your Unleash Chaos domain card, you may choose not to mark that Stress. You still replenish the tokens up to your Spellcast trait as normal.</p>",
     "quantity": 1,
     "actions": {
@@ -36,7 +38,10 @@
         "name": "Spend Use",
         "range": ""
       }
-    }
+    },
+    "gmNotes": "",
+    "category": null,
+    "categoryData": {}
   },
   "effects": [],
   "folder": "xJlMbW0iMHAxajJX",
@@ -55,12 +60,12 @@
     }
   },
   "_stats": {
-    "coreVersion": "14.364",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "2.3.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1781291244575,
-    "modifiedTime": 1781291244603,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs",
+    "modifiedTime": 1798035668980,
+    "lastModifiedBy": "hf70GuynyltazAFd",
     "exportSource": null,
     "compendiumSource": null,
     "duplicateSource": null

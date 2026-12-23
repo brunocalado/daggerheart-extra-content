@@ -6,13 +6,18 @@
     "description": "<p>Communal Calm: You possess an incredibly soothing presence. You have advantage on Presence Rolls made specifically to calm, soothe, or befriend creatures. Additionally, your unthreatening aura often causes aggressive creatures to prioritize other targets initially. Unless you present yourself as the immediate threat, adversaries will typically focus their first hostile actions elsewhere (GM discretion applies).</p>",
     "resource": null,
     "actions": {},
-    "originItemType": null,
-    "multiclassOrigin": false,
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
-    }
+      "artist": "",
+      "srd": false
+    },
+    "gmNotes": "",
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "folder": "DqGfWyZ6bkVLOqcw",
@@ -25,12 +30,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1760978953823,
-    "modifiedTime": 1772710896931,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035675703,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "pjtNmhoBNxjrzRPk",
   "sort": 103125,

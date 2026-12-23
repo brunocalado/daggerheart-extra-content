@@ -6,39 +6,47 @@
     "description": "<p>As an action, you can root yourself into the ground. While rooted, you cannot be moved by any means and you gain a +2 bonus to your damage thresholds. You cannot move until you use an action to unroot yourself.</p><p></p>",
     "resource": null,
     "actions": {},
-    "originItemType": null,
-    "multiclassOrigin": false,
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
-    }
+      "artist": "",
+      "srd": false
+    },
+    "gmNotes": "",
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [
     {
       "name": "Rooted Stance",
       "type": "base",
       "system": {
-        "rangeDependence": {
-          "enabled": false,
-          "type": "withinRange",
-          "target": "hostile",
-          "range": "melee"
-        },
+        "rangeDependence": null,
         "changes": [
           {
             "key": "system.damageThresholds.severe",
             "value": "+2",
             "priority": null,
-            "type": "add"
+            "type": "add",
+            "phase": "initial"
           },
           {
             "key": "system.damageThresholds.major",
             "value": "+2",
             "priority": null,
-            "type": "add"
+            "type": "add",
+            "phase": "initial"
           }
-        ]
+        ],
+        "conditionals": [],
+        "duration": {
+          "description": ""
+        },
+        "stacking": null,
+        "targetDispositions": []
       },
       "_id": "PkB8uEshAHROUhHr",
       "img": "icons/magic/life/heart-cross-blue.webp",
@@ -60,12 +68,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.371",
         "systemId": "daggerheart",
-        "systemVersion": "1.1.2",
+        "systemVersion": "2.14.1",
         "createdTime": 1758239132389,
-        "modifiedTime": 1758239202125,
-        "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+        "modifiedTime": 1798035676462,
+        "lastModifiedBy": "hf70GuynyltazAFd"
       },
       "start": null,
       "showIcon": 1,
@@ -83,12 +91,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "14.363",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1758237700865,
-    "modifiedTime": 1772710896931,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035675702,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "ljZtIywlfv50odvE",
   "sort": 1900000,

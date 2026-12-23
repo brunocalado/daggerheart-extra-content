@@ -3,7 +3,6 @@
   "type": "armor",
   "system": {
     "tier": 1,
-    "baseScore": 2,
     "baseThresholds": {
       "major": 4,
       "severe": 10
@@ -29,7 +28,8 @@
             "value": 1,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -44,20 +44,25 @@
           "amount": null
         },
         "name": "Spend a Hope",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
-    "attached": [],
     "equipped": false,
-    "armorFeatures": [],
-    "marks": {
-      "value": 0
-    }
+    "armor": {
+      "current": 0,
+      "max": 2
+    },
+    "itemFeatures": {},
+    "gmNotes": "",
+    "resource": null,
+    "quantity": 1
   },
   "img": "icons/equipment/chest/breastplate-banded-leather-purple.webp",
   "folder": "ddoEi4VSPEbbeHMw",
@@ -67,20 +72,22 @@
       "name": "Flow +1",
       "type": "base",
       "system": {
-        "rangeDependence": {
-          "enabled": false,
-          "type": "withinRange",
-          "target": "hostile",
-          "range": "melee"
-        },
+        "rangeDependence": null,
         "changes": [
           {
             "key": "system.evasion",
             "value": "+1",
             "priority": null,
-            "type": "add"
+            "type": "add",
+            "phase": "initial"
           }
-        ]
+        ],
+        "conditionals": [],
+        "duration": {
+          "description": ""
+        },
+        "stacking": null,
+        "targetDispositions": []
       },
       "_id": "bk6M2cTkwynSfXop",
       "img": "icons/equipment/chest/breastplate-banded-leather-purple.webp",
@@ -102,12 +109,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.371",
         "systemId": "daggerheart",
-        "systemVersion": "1.7.2",
-        "lastModifiedBy": null,
-        "createdTime": null,
-        "modifiedTime": null
+        "systemVersion": "2.14.1",
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "createdTime": 1798035666443,
+        "modifiedTime": 1798035666443
       },
       "start": null,
       "showIcon": 1,
@@ -118,20 +125,22 @@
       "name": "Flow +2",
       "type": "base",
       "system": {
-        "rangeDependence": {
-          "enabled": false,
-          "type": "withinRange",
-          "target": "hostile",
-          "range": "melee"
-        },
+        "rangeDependence": null,
         "changes": [
           {
             "key": "system.evasion",
             "value": "+2",
             "priority": null,
-            "type": "add"
+            "type": "add",
+            "phase": "initial"
           }
-        ]
+        ],
+        "conditionals": [],
+        "duration": {
+          "description": ""
+        },
+        "stacking": null,
+        "targetDispositions": []
       },
       "_id": "kb27V6DsdI22Hx8n",
       "img": "icons/equipment/chest/breastplate-banded-leather-purple.webp",
@@ -153,12 +162,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.371",
         "systemId": "daggerheart",
-        "systemVersion": "1.7.2",
-        "lastModifiedBy": null,
-        "createdTime": null,
-        "modifiedTime": null
+        "systemVersion": "2.14.1",
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "createdTime": 1798035666444,
+        "modifiedTime": 1798035666444
       },
       "start": null,
       "showIcon": 1,
@@ -181,12 +190,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "14.363",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827690122,
-    "modifiedTime": 1773426488515,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035664751,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!A6RqZiDgaYvyU6DW"
 }

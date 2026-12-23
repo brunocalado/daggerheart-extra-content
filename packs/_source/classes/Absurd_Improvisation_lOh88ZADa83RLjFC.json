@@ -3,8 +3,10 @@
   "type": "feature",
   "img": "icons/commodities/tech/wire-spliced.webp",
   "system": {
-    "attribution": {},
-    "description": "<p>Spend 3 Hope. You do something that absolutely should not work — but it does, because no one told you it wouldn't. Describe a creative, entirely improvised action using materials at hand (a belt used as a tourniquet, alcohol as a disinfectant, duct-taping a broken part back together, bluffing your way through with technical jargon). <br /></p><p>The GM must treat the action as automatically successful, without a roll, once per long rest.</p>",
+    "attribution": {
+      "srd": false
+    },
+    "description": "<p>Spend 3 Hope. You do something that absolutely should not work — but it does, because no one told you it wouldn't. Describe a creative, entirely improvised action using materials at hand (a belt used as a tourniquet, alcohol as a disinfectant, duct-taping a broken part back together, bluffing your way through with technical jargon). <br></p><p>The GM must treat the action as automatically successful, without a roll, once per long rest.</p>",
     "resource": null,
     "actions": {
       "4bkSzeRViHdmn3XQ": {
@@ -26,7 +28,8 @@
             "value": 3,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -41,12 +44,16 @@
           "amount": null
         },
         "name": "Spend Hope",
-        "range": "self"
+        "range": "self",
+        "areas": []
       }
     },
-    "originItemType": null,
-    "multiclassOrigin": false,
-    "featureForm": "passive"
+    "featureForm": "passive",
+    "gmNotes": "",
+    "granter": null,
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "folder": "UqVEZZmYKqy4ETqV",
@@ -59,12 +66,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.11",
+    "systemVersion": "2.14.1",
     "createdTime": 1777317963027,
-    "modifiedTime": 1777469992775,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035678852,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "lOh88ZADa83RLjFC",
   "sort": 0,

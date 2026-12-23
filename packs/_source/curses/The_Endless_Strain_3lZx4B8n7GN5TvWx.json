@@ -7,8 +7,15 @@
     "description": "<p>A potent, subtle magic has frayed the character’s very nerves, amplifying every physical and mental exertion. Even a simple task feels draining, and the constant thrum of strain prevents them from ever clearing the Stress they accumulate.</p>",
     "resource": null,
     "actions": {},
-    "originItemType": null,
-    "multiclassOrigin": false
+    "attribution": {
+      "srd": false
+    },
+    "gmNotes": "",
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "sort": 0,
@@ -20,12 +27,12 @@
     "compendiumSource": "Item.oPeTRSnfxOYXfINi",
     "duplicateSource": "Item.ZDSmZheaLFDT9CMV",
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.1.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1757962607976,
-    "modifiedTime": 1757962621019,
-    "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+    "modifiedTime": 1798035673951,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "3lZx4B8n7GN5TvWx",
   "_key": "!items!3lZx4B8n7GN5TvWx"

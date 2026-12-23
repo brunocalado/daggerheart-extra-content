@@ -4,7 +4,7 @@
   "type": "consumable",
   "img": "icons/magic/control/voodoo-doll-pain-damage-pink.webp",
   "system": {
-    "description": "<p><strong>Wailing Fetish:</strong> A small, unsettling wooden carving of a screaming face that feels cold to the touch and vibrates with a faint, discordant hum. When crushed, it releases a brief, bone-chilling shriek that seems to echo from another realm.<br /><br /><strong>Feature:</strong> You can crush this fetish and choose one Adversary within Close range. That target must make a Reaction Roll (14). On a failure, they have Disadvantage on their next attack roll.<br /><br />  </p>",
+    "description": "<p><strong>Wailing Fetish:</strong> A small, unsettling wooden carving of a screaming face that feels cold to the touch and vibrates with a faint, discordant hum. When crushed, it releases a brief, bone-chilling shriek that seems to echo from another realm.<br><br><strong>Feature:</strong> You can crush this fetish and choose one Adversary within Close range. That target must make a Reaction Roll (14). On a failure, they have Disadvantage on their next attack roll.<br><br>  </p>",
     "quantity": 1,
     "actions": {
       "SbMBGRpVPlz32haH": {
@@ -26,7 +26,8 @@
             "value": 1,
             "itemId": "50vL61tTsx6M6OsJ",
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -36,9 +37,8 @@
           "consumeOnSuccess": false
         },
         "damage": {
-          "parts": [],
-          "includeBase": false,
-          "direct": false
+          "main": null,
+          "resources": {}
         },
         "target": {
           "type": "any",
@@ -66,16 +66,18 @@
           "damageMod": "none"
         },
         "name": "Spend Item",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
     "consumeOnUse": true,
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
-    "destroyOnEmpty": true
+    "gmNotes": ""
   },
   "effects": [],
   "sort": 300000,
@@ -94,12 +96,12 @@
     "compendiumSource": null,
     "duplicateSource": "Item.TKRP6IYTLkrxf0BD",
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827694627,
-    "modifiedTime": 1773426488732,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035667621,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "50vL61tTsx6M6OsJ",
   "_key": "!items!50vL61tTsx6M6OsJ"

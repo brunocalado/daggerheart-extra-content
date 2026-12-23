@@ -7,8 +7,15 @@
     "description": "<p>The victim can never feel satiated. Food turns to ash in their mouth, leaving them weak and constantly starving.</p>",
     "resource": null,
     "actions": {},
-    "originItemType": null,
-    "multiclassOrigin": false
+    "attribution": {
+      "srd": false
+    },
+    "gmNotes": "",
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "sort": 0,
@@ -20,12 +27,12 @@
     "compendiumSource": "Item.oPeTRSnfxOYXfINi",
     "duplicateSource": "Item.oPeTRSnfxOYXfINi",
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.1.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1757962607976,
-    "modifiedTime": 1757962621019,
-    "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+    "modifiedTime": 1798035673954,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "gUOciV2RU7n43GQV",
   "_key": "!items!gUOciV2RU7n43GQV"

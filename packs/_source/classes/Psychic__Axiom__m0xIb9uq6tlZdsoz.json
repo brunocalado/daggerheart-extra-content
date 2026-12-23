@@ -6,9 +6,10 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
-    "description": "<p>Psychics look inward for their power, but make no mistake: this is not passive contemplation. It is the most intensive study imaginable.</p><p>Where the Wizard deciphers external laws and the Cleric petitions outside forces, the Psychic studies the fundamental, internal law of existence: the power to turn will into action.</p><p>They do not study magic from dusty tomes; they are the tome. Their \"spellbook\" is their own consciousness, and their \"study\" is a ruthless, unending discipline of sharpening thought until it forces reality to conform to their disciplined mind.</p><p>By channeling this internal energy—the raw, focused power of their own psyche—they can warp the very laws of physics or shatter an adversary's mind with nothing but a silent, focused thought. This path demands absolute control, as some learn to master the raw, fundamental energies of the mind itself, while others learn to project that will onto the consciousness of others.</p><p></p><h3>Suggested Traits</h3><p><strong>Mentalist and Psion</strong></p><p>Instinct: +1, Agility: 0, Presence: +1, Finesse: 0, Knowledge: 2, Strength: -1</p><p><strong>Maelstrom</strong></p><p>Instinct: +2, Agility: 0, Presence: +1, Finesse: 0, Knowledge: +1, Strength: -1</p><p></p><h3>Suggested Weapons</h3><p>@UUID[Compendium.daggerheart.weapons.Item.Yk8pTEmyLLi4095S]{Greatstaff}</p><p>Or</p><p>@UUID[Compendium.daggerheart.weapons.Item.ItWisJFNGMNWeaCV]{Wand} and @UUID[Compendium.daggerheart.weapons.Item.mxwWKDujgsRcZWPT]{Round Shield}</p><p></p><h3>Ravenna</h3><img src=\"modules/daggerheart-extra-content/assets/classes/psychic-iconic.webp\" height=\"300\" />",
+    "description": "<p>Psychics look inward for their power, but make no mistake: this is not passive contemplation. It is the most intensive study imaginable.</p><p>Where the Wizard deciphers external laws and the Cleric petitions outside forces, the Psychic studies the fundamental, internal law of existence: the power to turn will into action.</p><p>They do not study magic from dusty tomes; they are the tome. Their \"spellbook\" is their own consciousness, and their \"study\" is a ruthless, unending discipline of sharpening thought until it forces reality to conform to their disciplined mind.</p><p>By channeling this internal energy—the raw, focused power of their own psyche—they can warp the very laws of physics or shatter an adversary's mind with nothing but a silent, focused thought. This path demands absolute control, as some learn to master the raw, fundamental energies of the mind itself, while others learn to project that will onto the consciousness of others.</p><p></p><h3>Suggested Traits</h3><p><strong>Mentalist and Psion</strong></p><p>Instinct: +1, Agility: 0, Presence: +1, Finesse: 0, Knowledge: 2, Strength: -1</p><p><strong>Maelstrom</strong></p><p>Instinct: +2, Agility: 0, Presence: +1, Finesse: 0, Knowledge: +1, Strength: -1</p><p></p><h3>Suggested Weapons</h3><p>@UUID[Compendium.daggerheart.weapons.Item.Yk8pTEmyLLi4095S]{Greatstaff}</p><p>Or</p><p>@UUID[Compendium.daggerheart.weapons.Item.ItWisJFNGMNWeaCV]{Wand} and @UUID[Compendium.daggerheart.weapons.Item.mxwWKDujgsRcZWPT]{Round Shield}</p><p></p><h3>Ravenna</h3><img src=\"modules/daggerheart-extra-content/assets/classes/psychic-iconic.webp\" height=\"300\">",
     "domains": [
       "bone",
       "codex"
@@ -29,11 +30,6 @@
         "type": "class",
         "item": "Compendium.daggerheart-extra-content.classes.Item.zzaKRTPuYEahfilp"
       }
-    ],
-    "subclasses": [
-      "Compendium.daggerheart-extra-content.subclasses.Item.oWFZxLUa6apOCBW6",
-      "Compendium.daggerheart-extra-content.subclasses.Item.bQMybQa340rpMCR8",
-      "Compendium.daggerheart-extra-content.subclasses.Item.L1FgLT9yHV0SsVlS"
     ],
     "inventory": {
       "take": [
@@ -73,7 +69,13 @@
       "Another player character saw me push my mind past its limits to protect them from a threat. Do they understand the full price I paid, and do I now feel a strange sense of responsibility for them?",
       "Another player character possesses an object (a strange crystal, an old book, a family heirloom) that hums with a strange energy I can sense. I am convinced it's connected to my psionic abilities, but they are completely unaware of its true nature."
     ],
-    "isMulticlass": false
+    "isMulticlass": false,
+    "gmNotes": "",
+    "levelupOptionTiers": {
+      "2": {},
+      "3": {},
+      "4": {}
+    }
   },
   "effects": [],
   "folder": null,
@@ -86,12 +88,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1762953439084,
-    "modifiedTime": 1777382402691,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035678853,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "m0xIb9uq6tlZdsoz",
   "sort": 700000,

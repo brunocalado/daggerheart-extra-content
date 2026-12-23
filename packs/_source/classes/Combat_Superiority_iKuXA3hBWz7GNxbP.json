@@ -6,7 +6,8 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "description": "<p>Spend 2 Hope before making an attack roll with any weapon. You gain Advantage on the attack. </p><p>If the attack is successful, you may reroll your damage and take the better result.</p>",
     "resource": null,
@@ -30,7 +31,8 @@
             "value": 2,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -45,12 +47,16 @@
           "amount": null
         },
         "name": "Spend 2 Hope",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
-    "originItemType": null,
-    "multiclassOrigin": false,
-    "featureForm": "passive"
+    "featureForm": "passive",
+    "gmNotes": "",
+    "granter": null,
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "folder": "NDKCfbfl5ERII91r",
@@ -64,12 +70,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1771864584805,
-    "modifiedTime": 1772710877844,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035678852,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "iKuXA3hBWz7GNxbP",
   "sort": 100000,

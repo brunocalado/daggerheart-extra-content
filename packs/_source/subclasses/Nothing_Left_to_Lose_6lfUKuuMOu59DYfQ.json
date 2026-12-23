@@ -3,13 +3,18 @@
   "type": "feature",
   "img": "icons/skills/wounds/injury-face-impact-orange.webp",
   "system": {
-    "attribution": {},
+    "attribution": {
+      "srd": false
+    },
     "description": "<p>You've already been through enough. When you have 3 or more Stress marked, you stop taking disadvantage from any source. You've simply stopped caring enough to be rattled.</p>",
     "resource": null,
     "actions": {},
-    "originItemType": null,
-    "multiclassOrigin": false,
-    "featureForm": "passive"
+    "featureForm": "passive",
+    "gmNotes": "",
+    "granter": null,
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "folder": "DyVEpxXifRaxZGXU",
@@ -22,12 +27,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.6",
+    "systemVersion": "2.14.1",
     "createdTime": 1777320494438,
-    "modifiedTime": 1777382576903,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035681154,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "6lfUKuuMOu59DYfQ",
   "sort": 200000,

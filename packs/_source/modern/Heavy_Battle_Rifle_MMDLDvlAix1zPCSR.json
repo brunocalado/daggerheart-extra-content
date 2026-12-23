@@ -23,38 +23,39 @@
         "useDefault": false
       },
       "damage": {
-        "parts": [
-          {
-            "type": [
-              "physical"
-            ],
-            "value": {
-              "multiplier": "prof",
-              "dice": "d12",
-              "flatMultiplier": 1,
-              "bonus": 7,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "applyTo": "hitPoints",
-            "resultBased": false,
-            "valueAlt": {
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "dice": "d6",
-              "bonus": null,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "base": false
-          }
-        ],
-        "includeBase": false,
-        "direct": false
+        "main": {
+          "type": [
+            "physical"
+          ],
+          "value": {
+            "multiplier": "prof",
+            "dice": "d12",
+            "flatMultiplier": 1,
+            "bonus": 7,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "applyTo": "hitPoints",
+          "resultBased": false,
+          "valueAlt": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "bonus": null,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "base": false,
+          "includeBase": false,
+          "direct": false,
+          "itemId": null,
+          "fullRestore": false
+        },
+        "resources": {}
       },
       "type": "attack",
       "_id": "IB6vHEU0DVrys94Z",
@@ -85,31 +86,36 @@
         "damageMod": "none"
       },
       "name": "Heavy Battle Rifle",
-      "img": "modules/daggerheart-extra-content/assets/modern/rifle.webp"
+      "img": "modules/daggerheart-extra-content/assets/modern/rifle.webp",
+      "areas": []
     },
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "actions": {},
-    "attached": [],
     "equipped": false,
     "secondary": false,
-    "weaponFeatures": [
-      {
-        "value": "staggering",
-        "actionIds": [],
-        "effectIds": []
-      }
-    ],
     "rules": {
       "attack": {
         "roll": {
           "trait": null
         }
       }
-    }
+    },
+    "itemFeatures": {
+      "staggering": {
+        "value": "staggering",
+        "actionIds": [],
+        "effectIds": [],
+        "config": {}
+      }
+    },
+    "gmNotes": "",
+    "resource": null,
+    "quantity": 1
   },
   "img": "modules/daggerheart-extra-content/assets/modern/rifle.webp",
   "folder": "gnUqmF5Gz5R4IpgL",
@@ -128,12 +134,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1770063826932,
-    "modifiedTime": 1773426489630,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035672321,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "MMDLDvlAix1zPCSR",
   "sort": 300000,

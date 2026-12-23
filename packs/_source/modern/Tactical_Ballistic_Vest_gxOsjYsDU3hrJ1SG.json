@@ -3,7 +3,6 @@
   "type": "armor",
   "system": {
     "tier": 1,
-    "baseScore": 4,
     "baseThresholds": {
       "major": 8,
       "severe": 17
@@ -12,23 +11,28 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "actions": {},
-    "attached": [],
     "equipped": false,
-    "armorFeatures": [
-      {
+    "armor": {
+      "current": 0,
+      "max": 4
+    },
+    "itemFeatures": {
+      "heavy": {
         "value": "heavy",
         "effectIds": [
           "ZpdITIbLYWwF089T"
         ],
-        "actionIds": []
+        "actionIds": [],
+        "config": {}
       }
-    ],
-    "marks": {
-      "value": 0
-    }
+    },
+    "gmNotes": "",
+    "resource": null,
+    "quantity": 1
   },
   "img": "modules/daggerheart-extra-content/assets/modern/TacticalBallisticVest.webp",
   "folder": "A2GX12WQxsrqdcjQ",
@@ -41,19 +45,21 @@
       "_id": "ZpdITIbLYWwF089T",
       "type": "base",
       "system": {
-        "rangeDependence": {
-          "enabled": false,
-          "type": "withinRange",
-          "target": "hostile",
-          "range": "melee"
-        },
+        "rangeDependence": null,
         "changes": [
           {
             "key": "system.evasion",
             "value": -1,
-            "type": "add"
+            "type": "add",
+            "phase": "initial"
           }
-        ]
+        ],
+        "conditionals": [],
+        "duration": {
+          "description": ""
+        },
+        "stacking": null,
+        "targetDispositions": []
       },
       "disabled": false,
       "duration": {
@@ -72,12 +78,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.371",
         "systemId": "daggerheart",
-        "systemVersion": "1.7.1",
-        "lastModifiedBy": null,
-        "createdTime": null,
-        "modifiedTime": null
+        "systemVersion": "2.14.1",
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "createdTime": 1798035673383,
+        "modifiedTime": 1798035673383
       },
       "start": null,
       "showIcon": 1,
@@ -100,12 +106,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "14.363",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1771859335365,
-    "modifiedTime": 1773426490059,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035672331,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!gxOsjYsDU3hrJ1SG"
 }

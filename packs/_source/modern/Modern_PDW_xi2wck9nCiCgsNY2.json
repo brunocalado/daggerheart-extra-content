@@ -23,38 +23,39 @@
         "useDefault": false
       },
       "damage": {
-        "parts": [
-          {
-            "type": [
-              "physical"
-            ],
-            "value": {
-              "multiplier": "prof",
-              "dice": "d8",
-              "flatMultiplier": 1,
-              "bonus": 6,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "applyTo": "hitPoints",
-            "resultBased": false,
-            "valueAlt": {
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "dice": "d6",
-              "bonus": null,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "base": false
-          }
-        ],
-        "includeBase": false,
-        "direct": true
+        "main": {
+          "type": [
+            "physical"
+          ],
+          "value": {
+            "multiplier": "prof",
+            "dice": "d8",
+            "flatMultiplier": 1,
+            "bonus": 6,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "applyTo": "hitPoints",
+          "resultBased": false,
+          "valueAlt": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "bonus": null,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "base": false,
+          "includeBase": false,
+          "direct": true,
+          "itemId": null,
+          "fullRestore": false
+        },
+        "resources": {}
       },
       "type": "attack",
       "_id": "znZRXOyXZvM3Ik8m",
@@ -85,31 +86,36 @@
         "damageMod": "none"
       },
       "name": "Modern PDW",
-      "img": "modules/daggerheart-extra-content/assets/modern/resolver.webp"
+      "img": "modules/daggerheart-extra-content/assets/modern/resolver.webp",
+      "areas": []
     },
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "actions": {},
-    "attached": [],
     "equipped": false,
     "secondary": false,
-    "weaponFeatures": [
-      {
-        "value": "piercing",
-        "actionIds": [],
-        "effectIds": []
-      }
-    ],
     "rules": {
       "attack": {
         "roll": {
           "trait": null
         }
       }
-    }
+    },
+    "itemFeatures": {
+      "piercing": {
+        "value": "piercing",
+        "actionIds": [],
+        "effectIds": [],
+        "config": {}
+      }
+    },
+    "gmNotes": "",
+    "resource": null,
+    "quantity": 1
   },
   "img": "modules/daggerheart-extra-content/assets/modern/resolver.webp",
   "folder": "gnUqmF5Gz5R4IpgL",
@@ -128,12 +134,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1770063830500,
-    "modifiedTime": 1773426490554,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035672341,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "xi2wck9nCiCgsNY2",
   "sort": 0,

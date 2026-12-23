@@ -4,7 +4,7 @@
   "type": "loot",
   "img": "icons/equipment/finger/ring-band-engraved-scrolls-grey.webp",
   "system": {
-    "description": "<p>A weathered silver ear-cuff shaped like a curling vine, cold and silent until the air thickens with the scent of a failing strike or a misplaced step. At that precise moment of crisis, the metal surges with a grounding heat, physically anchoring your presence to your companion's side. Your voice becomes a tether of absolute certainty that cuts through the deafening roar of panic, granting your ally the clarity to cast aside a disastrous moment and seize a desperate, second chance to change their fate.</p><p>You must have: @UUID[Compendium.daggerheart.domains.Item.iYNVTB7uAD1FTCZu]{Reassurance}<br /><br />Feature: The Reassurance ability is available to you if they are in the Vault.<br /><br /> </p>",
+    "description": "<p>A weathered silver ear-cuff shaped like a curling vine, cold and silent until the air thickens with the scent of a failing strike or a misplaced step. At that precise moment of crisis, the metal surges with a grounding heat, physically anchoring your presence to your companion's side. Your voice becomes a tether of absolute certainty that cuts through the deafening roar of panic, granting your ally the clarity to cast aside a disastrous moment and seize a desperate, second chance to change their fate.</p><p>You must have: @UUID[Compendium.daggerheart.domains.Item.iYNVTB7uAD1FTCZu]{Reassurance}<br><br>Feature: The Reassurance ability is available to you if they are in the Vault.<br><br> </p>",
     "quantity": 1,
     "actions": {
       "lj6POZheGzjD6m9M": {
@@ -26,7 +26,8 @@
             "value": 2,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -41,14 +42,19 @@
           "amount": null
         },
         "name": "Spend 2 Hope",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
-    }
+      "artist": "",
+      "srd": false
+    },
+    "gmNotes": "",
+    "category": null,
+    "categoryData": {}
   },
   "effects": [],
   "ownership": {
@@ -67,12 +73,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "14.364",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827700238,
-    "modifiedTime": 1781292225171,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035668983,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "W804vxJX0vaSHKrS",
   "sort": 300000,

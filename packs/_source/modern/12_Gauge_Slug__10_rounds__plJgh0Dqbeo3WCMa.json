@@ -5,7 +5,8 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "description": "<p>Solid projectile used for the Tactical Shotgun and Sawed-Off Shotgun. Provides better accuracy and penetration than buckshot at medium ranges. </p><p>Price: </p>",
     "quantity": 1,
@@ -28,7 +29,8 @@
             "value": 1,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -44,11 +46,12 @@
         },
         "name": "Spend Use",
         "range": "",
-        "_id": "GANeVDAPcWKmKbMe"
+        "_id": "GANeVDAPcWKmKbMe",
+        "areas": []
       }
     },
     "consumeOnUse": true,
-    "destroyOnEmpty": true
+    "gmNotes": ""
   },
   "img": "modules/daggerheart-extra-content/assets/modern/ammo.webp",
   "folder": "NBC4KY250a5SOZuU",
@@ -69,12 +72,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1771860641492,
-    "modifiedTime": 1773426490302,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035672335,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!plJgh0Dqbeo3WCMa"
 }

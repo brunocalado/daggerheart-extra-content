@@ -4,7 +4,7 @@
   "type": "loot",
   "img": "icons/equipment/feet/shoes-rounded-pink.webp",
   "system": {
-    "description": "<p>Phasing Slippers: (Wearable) Once per short rest, you can mark a Stress to move through one solid, non-magical object no thicker than 2 meters (such as a wall or a door) as part of your movement.<br /><br /> </p>",
+    "description": "<p>Phasing Slippers: (Wearable) Once per short rest, you can mark a Stress to move through one solid, non-magical object no thicker than 2 meters (such as a wall or a door) as part of your movement.<br><br> </p>",
     "quantity": 1,
     "actions": {
       "0pEuyhwQyhJycfqv": {
@@ -26,7 +26,8 @@
             "value": 1,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -41,14 +42,19 @@
           "amount": null
         },
         "name": "Mark 1 Stress",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
-    }
+      "artist": "",
+      "srd": false
+    },
+    "gmNotes": "",
+    "category": null,
+    "categoryData": {}
   },
   "effects": [],
   "sort": 0,
@@ -67,12 +73,12 @@
     "compendiumSource": null,
     "duplicateSource": "Item.KLbfpYKDihTius9p",
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827701479,
-    "modifiedTime": 1773426489089,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035668985,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "gDU1P4gIhOLClzIO",
   "_key": "!items!gDU1P4gIhOLClzIO"

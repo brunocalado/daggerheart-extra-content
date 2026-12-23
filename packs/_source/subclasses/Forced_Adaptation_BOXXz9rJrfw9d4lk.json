@@ -3,7 +3,9 @@
   "type": "feature",
   "img": "icons/skills/wounds/injury-pain-body-orange.webp",
   "system": {
-    "attribution": {},
+    "attribution": {
+      "srd": false
+    },
     "description": "<p>You don't panic easily — you've been through worse (or at least you believe so). When you mark your last Armor Slot, you may mark 1 Stress to reduce the attack's severity by one threshold before marking HP.</p><p></p>",
     "resource": null,
     "actions": {
@@ -26,7 +28,8 @@
             "value": 1,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -41,12 +44,16 @@
           "amount": null
         },
         "name": "Mark Stress",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
-    "originItemType": null,
-    "multiclassOrigin": false,
-    "featureForm": "passive"
+    "featureForm": "passive",
+    "gmNotes": "",
+    "granter": null,
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "folder": "DyVEpxXifRaxZGXU",
@@ -59,12 +66,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.6",
+    "systemVersion": "2.14.1",
     "createdTime": 1777318105365,
-    "modifiedTime": 1777383323418,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035681158,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "BOXXz9rJrfw9d4lk",
   "sort": 100000,

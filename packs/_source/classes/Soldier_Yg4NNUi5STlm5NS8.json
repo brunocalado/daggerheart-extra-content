@@ -6,9 +6,10 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
-    "description": "<p>A hardened professional trained in the art of modern warfare. The Soldier combines intense physical conditioning with tactical expertise and mastery of varied firearms. They operate best as part of a cohesive unit, utilizing superior firepower, disciplined maneuvering, and battlefield awareness to neutralize threats efficiently.</p><p>Whether holding a defensive line or leading a dynamic breach, they are the adaptable backbone of any modern combat operation, relying on steel and grit.</p><h3><br />Recommend Traits</h3><p><strong>Sniper:</strong></p><p>Agility: +1, Strength: 0, Finesse: +1, Instinct: +2, Presence: -1, Knowledge: 0</p><p><strong>Assault:</strong></p><p>Agility: +2, Strength: +1, Finesse: 0, Instinct: +1, Presence: 0, Knowledge: -1</p><p><strong>Demolitions:</strong></p><p>Agility: 0, Strength: 0, Finesse: +2, Instinct: +1, Presence: -1, Knowledge: +1</p><p><strong>Recon:</strong></p><p>Agility: +1, Strength: -1, Finesse: +2, Instinct: +1, Presence: 0, Knowledge: 0</p><p><strong>Field Medic:</strong></p><p>Agility: 0, Strength: -1, Finesse: 0, Instinct: +1, Presence: +2, Knowledge: +1</p>",
+    "description": "<p>A hardened professional trained in the art of modern warfare. The Soldier combines intense physical conditioning with tactical expertise and mastery of varied firearms. They operate best as part of a cohesive unit, utilizing superior firepower, disciplined maneuvering, and battlefield awareness to neutralize threats efficiently.</p><p>Whether holding a defensive line or leading a dynamic breach, they are the adaptable backbone of any modern combat operation, relying on steel and grit.</p><h3><br>Recommend Traits</h3><p><strong>Sniper:</strong></p><p>Agility: +1, Strength: 0, Finesse: +1, Instinct: +2, Presence: -1, Knowledge: 0</p><p><strong>Assault:</strong></p><p>Agility: +2, Strength: +1, Finesse: 0, Instinct: +1, Presence: 0, Knowledge: -1</p><p><strong>Demolitions:</strong></p><p>Agility: 0, Strength: 0, Finesse: +2, Instinct: +1, Presence: -1, Knowledge: +1</p><p><strong>Recon:</strong></p><p>Agility: +1, Strength: -1, Finesse: +2, Instinct: +1, Presence: 0, Knowledge: 0</p><p><strong>Field Medic:</strong></p><p>Agility: 0, Strength: -1, Finesse: 0, Instinct: +1, Presence: +2, Knowledge: +1</p>",
     "domains": [
       "bone",
       "blade"
@@ -29,13 +30,6 @@
         "type": "class",
         "item": "Compendium.daggerheart-extra-content.classes.Item.r8kJhg2vk9x4Q89G"
       }
-    ],
-    "subclasses": [
-      "Compendium.daggerheart-extra-content.subclasses.Item.bQgOMOMGsOU3ejCz",
-      "Compendium.daggerheart-extra-content.subclasses.Item.zbl6KdrDc7oMx8bX",
-      "Compendium.daggerheart-extra-content.subclasses.Item.aUwaw9OI3FV9zEQu",
-      "Compendium.daggerheart-extra-content.subclasses.Item.8yy9Z4LGBM7560HH",
-      "Compendium.daggerheart-extra-content.subclasses.Item.HCD9ldHZGbEoK7wr"
     ],
     "inventory": {
       "take": [
@@ -73,7 +67,13 @@
       "The Debt of Honor: Why do I feel compelled to protect you above any tactical mission objective? Was it something you did for me during training, or a promise I made to someone important from your past?",
       "Skeleton in the Closet: Which of you knows about the technical error or questionable field decision I made that could result in a court-martial if my superiors found out? Why do I trust you to keep this secret?"
     ],
-    "isMulticlass": false
+    "isMulticlass": false,
+    "gmNotes": "",
+    "levelupOptionTiers": {
+      "2": {},
+      "3": {},
+      "4": {}
+    }
   },
   "effects": [],
   "folder": null,
@@ -88,12 +88,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1771863592388,
-    "modifiedTime": 1777382402691,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035678851,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "Yg4NNUi5STlm5NS8",
   "sort": 600000,

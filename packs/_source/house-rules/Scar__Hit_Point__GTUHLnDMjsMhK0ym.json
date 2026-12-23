@@ -8,28 +8,37 @@
     "description": "<p>@UUID[Compendium.daggerheart-extra-content.useful-journals.JournalEntry.39fmNJ0qCd7XcCtd.JournalEntryPage.Fq64nm1YpDOa8l1q]{Scar Alternative}</p>",
     "resource": null,
     "actions": {},
-    "originItemType": null,
-    "multiclassOrigin": false
+    "attribution": {
+      "srd": false
+    },
+    "gmNotes": "",
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [
     {
       "name": "Scar (Hit Point)",
       "type": "base",
       "system": {
-        "rangeDependence": {
-          "enabled": false,
-          "type": "withinRange",
-          "target": "hostile",
-          "range": "melee"
-        },
+        "rangeDependence": null,
         "changes": [
           {
             "key": "system.resources.hitPoints.max",
             "value": -1,
             "priority": null,
-            "type": "add"
+            "type": "add",
+            "phase": "initial"
           }
-        ]
+        ],
+        "conditionals": [],
+        "duration": {
+          "description": ""
+        },
+        "stacking": null,
+        "targetDispositions": []
       },
       "_id": "fEFQJ0qRtN768tx8",
       "img": "icons/skills/wounds/injury-pain-body-orange.webp",
@@ -51,12 +60,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.371",
         "systemId": "daggerheart",
-        "systemVersion": "1.1.2",
-        "lastModifiedBy": null,
-        "createdTime": null,
-        "modifiedTime": null
+        "systemVersion": "2.14.1",
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "createdTime": 1798035678021,
+        "modifiedTime": 1798035678021
       },
       "start": null,
       "showIcon": 1,
@@ -74,12 +83,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "14.363",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.1.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1759085552439,
-    "modifiedTime": 1759085552439,
-    "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+    "modifiedTime": 1798035677761,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!GTUHLnDMjsMhK0ym"
 }

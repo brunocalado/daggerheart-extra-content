@@ -5,7 +5,7 @@
   "_id": "RIpmM1hiW9aRSlR5",
   "img": "icons/creatures/abilities/mouth-teeth-long-red.webp",
   "system": {
-    "description": "<p>An enormous monster with fleshy wings patrols this room. A short skeleton dangles from the creature's toothy maw.</p><hr /><div><h3 style=\"text-align:center\">Point value: <span style=\"color:goldenrod\">5 CP</span></h3></div><hr />",
+    "description": "<p>An enormous monster with fleshy wings patrols this room. A short skeleton dangles from the creature's toothy maw.</p><hr><div><h3 style=\"text-align:center\">Point value: <span style=\"color:goldenrod\">5 CP</span></h3></div><hr>",
     "resistance": {
       "physical": {
         "resistance": false,
@@ -20,9 +20,8 @@
     },
     "tier": 1,
     "type": "solo",
-    "notes": "<p>This cloaker mutate \"adopted\" a withered dwarf corpse it discovered here many years ago—that of Thorgran Ironquill. It now manipulates the dead historian like a macabre puppet.The cloaker mutate's mind has become muddled with Thorgran's residual psychic echoes.</p><hr /><p>Successful Save. On a successful saving throw, the cloaker shows no effects. It attacks intruders while ranting telepathically in Common about the following topics:</p><ul><li>\"The Far Realm gives great power to those who accept it. Look how graceful I am!\"</li><li>\"A great empire will rise once again under the unstoppable mind flayers, who have the power of the Far Realm at their command. I can feel their strength growing!\"</li><li>\"Magical stones from the surface will empower the rise of a new mind flayer empire!\"</li><li>\"Brains feed the brain pool. What are those human prisoners for, I wonder?\" The cloaker then cackles wildly.</li><li>\"Ilvaash arises!\" The cloaker mutate doesn't actually know who Ilvaash is.</li></ul><p>Failed Save. On a failed saving throw, the cloaker mutate's identity is overcome by Thorgran's psychic echoes until the end of its turn. The creature doesn't move, attack, or respond to anything the characters say. It instead utters one of the following statements using the corpse's mouth:</p><ul><li>\"I faked my death because too many eager scribes would follow me into danger. But my death was real when I ventured too close to Illithinoch. Yet I am still here, and I don't know why.\"</li><li>\"The mind flayers intend to ravage the whole Underdark! I don't wish ill on people in Gibbet Crossing, though we have little in common. I still have time to warn them!\"</li><li>\"The one in the scarlet robe, Oshundo, is gathering forces to assault Talhundereth. I must warn the priests that the mind flayers are coming!\"</li></ul>",
+    "notes": "<p>This cloaker mutate \"adopted\" a withered dwarf corpse it discovered here many years ago—that of Thorgran Ironquill. It now manipulates the dead historian like a macabre puppet.The cloaker mutate's mind has become muddled with Thorgran's residual psychic echoes.</p><hr><p>Successful Save. On a successful saving throw, the cloaker shows no effects. It attacks intruders while ranting telepathically in Common about the following topics:</p><ul><li>\"The Far Realm gives great power to those who accept it. Look how graceful I am!\"</li><li>\"A great empire will rise once again under the unstoppable mind flayers, who have the power of the Far Realm at their command. I can feel their strength growing!\"</li><li>\"Magical stones from the surface will empower the rise of a new mind flayer empire!\"</li><li>\"Brains feed the brain pool. What are those human prisoners for, I wonder?\" The cloaker then cackles wildly.</li><li>\"Ilvaash arises!\" The cloaker mutate doesn't actually know who Ilvaash is.</li></ul><p>Failed Save. On a failed saving throw, the cloaker mutate's identity is overcome by Thorgran's psychic echoes until the end of its turn. The creature doesn't move, attack, or respond to anything the characters say. It instead utters one of the following statements using the corpse's mouth:</p><ul><li>\"I faked my death because too many eager scribes would follow me into danger. But my death was real when I ventured too close to Illithinoch. Yet I am still here, and I don't know why.\"</li><li>\"The mind flayers intend to ravage the whole Underdark! I don't wish ill on people in Gibbet Crossing, though we have little in common. I still have time to warn them!\"</li><li>\"The one in the scarlet robe, Oshundo, is gathering forces to assault Talhundereth. I must warn the priests that the mind flayers are coming!\"</li></ul>",
     "difficulty": 13,
-    "hordeHp": 1,
     "damageThresholds": {
       "major": 8,
       "severe": 15
@@ -30,13 +29,11 @@
     "resources": {
       "hitPoints": {
         "value": 0,
-        "max": 10,
-        "isReversed": true
+        "max": 10
       },
       "stress": {
         "value": 0,
-        "max": 3,
-        "isReversed": true
+        "max": 3
       }
     },
     "attack": {
@@ -55,7 +52,7 @@
         "type": "attack",
         "trait": null,
         "difficulty": null,
-        "bonus": 4,
+        "bonus": "4",
         "advState": "neutral",
         "diceRolling": {
           "multiplier": "prof",
@@ -67,38 +64,39 @@
         "useDefault": false
       },
       "damage": {
-        "parts": [
-          {
-            "value": {
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              },
-              "flatMultiplier": 1,
-              "dice": "d12",
-              "bonus": 2,
-              "multiplier": "flat"
+        "main": {
+          "value": {
+            "custom": {
+              "enabled": false,
+              "formula": ""
             },
-            "applyTo": "hitPoints",
-            "type": [
-              "physical"
-            ],
-            "resultBased": false,
-            "valueAlt": {
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "dice": "d6",
-              "bonus": null,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "base": false
-          }
-        ],
-        "includeBase": false,
-        "direct": false
+            "flatMultiplier": 1,
+            "dice": "d12",
+            "bonus": 2,
+            "multiplier": "flat"
+          },
+          "applyTo": "hitPoints",
+          "type": [
+            "physical"
+          ],
+          "resultBased": false,
+          "valueAlt": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "bonus": null,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "base": false,
+          "includeBase": false,
+          "direct": false,
+          "itemId": null,
+          "fullRestore": false
+        },
+        "resources": {}
       },
       "description": "",
       "actionType": "action",
@@ -119,7 +117,8 @@
       "originItem": {
         "type": "itemCollection"
       },
-      "triggers": []
+      "triggers": [],
+      "areas": []
     },
     "experiences": {
       "kkOzB8VRWjcR08d0": {
@@ -133,52 +132,17 @@
         "value": 2
       }
     },
-    "bonuses": {
-      "roll": {
-        "attack": {
-          "bonus": 0,
-          "dice": []
-        },
-        "action": {
-          "bonus": 0,
-          "dice": []
-        },
-        "reaction": {
-          "bonus": 0,
-          "dice": []
-        }
-      },
-      "damage": {
-        "physical": {
-          "bonus": 0,
-          "dice": []
-        },
-        "magical": {
-          "bonus": 0,
-          "dice": []
-        }
-      }
-    },
     "motivesAndTactics": "Absorb corpses, flail, hunger, terrify",
-    "attribution": {},
+    "attribution": {
+      "srd": false
+    },
     "size": "custom",
     "criticalThreshold": 20,
-    "rules": {
-      "conditionImmunities": {
-        "hidden": false,
-        "restrained": false,
-        "vulnerable": false
-      },
-      "damageReduction": {
-        "thresholdImmunities": {
-          "minor": false
-        },
-        "reduceSeverity": {
-          "magical": 0,
-          "physical": 0
-        }
-      }
-    }
+    "advantageSources": [],
+    "disadvantageSources": [],
+    "subTypes": {},
+    "typeData": null,
+    "tags": {}
   },
   "prototypeToken": {
     "name": "Cloaker Mutate",
@@ -349,10 +313,15 @@
         "description": "<p>The Cloaker Mutate can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>",
         "resource": null,
         "actions": {},
-        "originItemType": null,
-        "multiclassOrigin": false,
-        "attribution": {},
-        "featureForm": "passive"
+        "attribution": {
+          "srd": false
+        },
+        "featureForm": "passive",
+        "gmNotes": "",
+        "granter": null,
+        "actorResources": [],
+        "pools": [],
+        "variables": []
       },
       "effects": [],
       "folder": null,
@@ -362,12 +331,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.371",
         "systemId": "daggerheart",
-        "systemVersion": "1.5.4",
-        "lastModifiedBy": null,
-        "createdTime": null,
-        "modifiedTime": null
+        "systemVersion": "2.14.1",
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "createdTime": 1798035529406,
+        "modifiedTime": 1798035648904
       },
       "_id": "Qh8lKV1U4pquqUGX",
       "ownership": {
@@ -383,10 +352,15 @@
         "description": "<p>When the Cloaker Mutate makes a standard attack, they can attack all targets within Very Close range.</p><p>@Template[type:emanation|range:vc]</p>",
         "resource": null,
         "actions": {},
-        "originItemType": null,
-        "multiclassOrigin": false,
-        "attribution": {},
-        "featureForm": "passive"
+        "attribution": {
+          "srd": false
+        },
+        "featureForm": "passive",
+        "gmNotes": "",
+        "granter": null,
+        "actorResources": [],
+        "pools": [],
+        "variables": []
       },
       "effects": [],
       "folder": null,
@@ -396,12 +370,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.371",
         "systemId": "daggerheart",
-        "systemVersion": "1.5.4",
-        "lastModifiedBy": null,
-        "createdTime": null,
-        "modifiedTime": null
+        "systemVersion": "2.14.1",
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "createdTime": 1798035529407,
+        "modifiedTime": 1798035648904
       },
       "_id": "cKFIYWvi7RaEPs4t",
       "ownership": {
@@ -431,7 +405,8 @@
                 "value": 1,
                 "step": null,
                 "consumeOnSuccess": false,
-                "itemId": null
+                "itemId": null,
+                "isTag": false
               }
             ],
             "uses": {
@@ -441,8 +416,9 @@
               "consumeOnSuccess": false
             },
             "damage": {
-              "parts": [
-                {
+              "main": null,
+              "resources": {
+                "hope": {
                   "value": {
                     "custom": {
                       "enabled": true,
@@ -456,21 +432,11 @@
                   "applyTo": "hope",
                   "base": false,
                   "resultBased": false,
-                  "valueAlt": {
-                    "multiplier": "prof",
-                    "flatMultiplier": 1,
-                    "dice": "d6",
-                    "bonus": null,
-                    "custom": {
-                      "enabled": false,
-                      "formula": ""
-                    }
-                  },
-                  "type": []
+                  "valueAlt": null,
+                  "itemId": null,
+                  "fullRestore": false
                 }
-              ],
-              "includeBase": false,
-              "direct": false
+              }
             },
             "target": {
               "type": "any",
@@ -504,13 +470,19 @@
             "originItem": {
               "type": "itemCollection"
             },
-            "triggers": []
+            "triggers": [],
+            "areas": []
           }
         },
-        "originItemType": null,
-        "multiclassOrigin": false,
-        "attribution": {},
-        "featureForm": "passive"
+        "attribution": {
+          "srd": false
+        },
+        "featureForm": "passive",
+        "gmNotes": "",
+        "granter": null,
+        "actorResources": [],
+        "pools": [],
+        "variables": []
       },
       "effects": [],
       "folder": null,
@@ -520,12 +492,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.371",
         "systemId": "daggerheart",
-        "systemVersion": "1.5.4",
-        "lastModifiedBy": null,
-        "createdTime": null,
-        "modifiedTime": null
+        "systemVersion": "2.14.1",
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "createdTime": 1798035529408,
+        "modifiedTime": 1798035648904
       },
       "_id": "M9DD2HoBlFWPoLES",
       "ownership": {
@@ -541,10 +513,15 @@
         "description": "<p>When the Cloaker Mutate makes a successful attack against a PC, you gain a Fear.</p>",
         "resource": null,
         "actions": {},
-        "originItemType": null,
-        "multiclassOrigin": false,
-        "attribution": {},
-        "featureForm": "passive"
+        "attribution": {
+          "srd": false
+        },
+        "featureForm": "passive",
+        "gmNotes": "",
+        "granter": null,
+        "actorResources": [],
+        "pools": [],
+        "variables": []
       },
       "effects": [],
       "folder": null,
@@ -554,12 +531,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.371",
         "systemId": "daggerheart",
-        "systemVersion": "1.5.4",
-        "lastModifiedBy": null,
-        "createdTime": null,
-        "modifiedTime": null
+        "systemVersion": "2.14.1",
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "createdTime": 1798035529409,
+        "modifiedTime": 1798035648905
       },
       "_id": "GudzQTMto5PbgHNE",
       "ownership": {
@@ -574,12 +551,12 @@
     "compendiumSource": "Compendium.dh-actor-share.Actors-1.Actor.p6YrdKhAH3UwENGZ",
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "14.363",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.5.4",
+    "systemVersion": "2.14.1",
     "createdTime": 1768997619603,
-    "modifiedTime": 1768997619603,
-    "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+    "modifiedTime": 1798035644713,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "sort": 200000,
   "ownership": {

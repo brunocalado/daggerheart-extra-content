@@ -3,37 +3,42 @@
   "type": "armor",
   "system": {
     "tier": 1,
-    "baseScore": 6,
     "baseThresholds": {
       "major": 10,
       "severe": 22
     },
-    "description": "<p><strong>Very Heavy: -2 to Evasion; -1 to Agility. Blast Padding: When you mark an Armor Slot to reduce damage from an explosion or area-of-effect attack, you reduce the severity by two thresholds instead of one.</strong></p><p>A massive, full-body suit designed for Explosive Ordnance Disposal. While it provides unparalleled protection against shrapnel and overpressure, the weight and restricted visibility make it extremely difficult to move or react quickly.<br /> </p>",
+    "description": "<p><strong>Very Heavy: -2 to Evasion; -1 to Agility. Blast Padding: When you mark an Armor Slot to reduce damage from an explosion or area-of-effect attack, you reduce the severity by two thresholds instead of one.</strong></p><p>A massive, full-body suit designed for Explosive Ordnance Disposal. While it provides unparalleled protection against shrapnel and overpressure, the weight and restricted visibility make it extremely difficult to move or react quickly.<br> </p>",
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "actions": {},
-    "attached": [],
     "equipped": false,
-    "armorFeatures": [
-      {
+    "armor": {
+      "current": 0,
+      "max": 6
+    },
+    "itemFeatures": {
+      "blastPadding": {
         "value": "blastPadding",
         "effectIds": [],
-        "actionIds": []
+        "actionIds": [],
+        "config": {}
       },
-      {
+      "veryheavy": {
         "value": "veryheavy",
         "effectIds": [
           "fGRtv6dXkxk1iq1g"
         ],
-        "actionIds": []
+        "actionIds": [],
+        "config": {}
       }
-    ],
-    "marks": {
-      "value": 0
-    }
+    },
+    "gmNotes": "",
+    "resource": null,
+    "quantity": 1
   },
   "img": "modules/daggerheart-extra-content/assets/modern/EODJuggernautSuit.webp",
   "folder": "A2GX12WQxsrqdcjQ",
@@ -46,24 +51,27 @@
       "_id": "fGRtv6dXkxk1iq1g",
       "type": "base",
       "system": {
-        "rangeDependence": {
-          "enabled": false,
-          "type": "withinRange",
-          "target": "hostile",
-          "range": "melee"
-        },
+        "rangeDependence": null,
         "changes": [
           {
             "key": "system.evasion",
             "value": -2,
-            "type": "add"
+            "type": "add",
+            "phase": "initial"
           },
           {
             "key": "system.traits.agility.value",
             "value": -1,
-            "type": "add"
+            "type": "add",
+            "phase": "initial"
           }
-        ]
+        ],
+        "conditionals": [],
+        "duration": {
+          "description": ""
+        },
+        "stacking": null,
+        "targetDispositions": []
       },
       "disabled": false,
       "duration": {
@@ -82,12 +90,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.371",
         "systemId": "daggerheart",
-        "systemVersion": "1.7.1",
-        "lastModifiedBy": null,
-        "createdTime": null,
-        "modifiedTime": null
+        "systemVersion": "2.14.1",
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "createdTime": 1798035673365,
+        "modifiedTime": 1798035673365
       },
       "start": null,
       "showIcon": 1,
@@ -110,12 +118,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "14.363",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1771859335365,
-    "modifiedTime": 1773426489856,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035672326,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!VhYU2uvjyOrIeWbl"
 }

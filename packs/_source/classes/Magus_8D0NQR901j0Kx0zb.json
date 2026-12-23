@@ -4,7 +4,7 @@
   "_id": "8D0NQR901j0Kx0zb",
   "img": "modules/daggerheart-extra-content/assets/classes/magus-logo.webp",
   "system": {
-    "description": "<p>Scholars who balance their studies between the blade and the book. Members of this class specialize in combat, utilizing a balance of arcane and martial arts to bring devastation to the battlefield with grace and elegance. Some Magi prefer to enhance their arcane abilities to empower their spells, while others dance with blades that seem to have a life of their own, merging lethality with beauty.<br /><br />Suggested Weapons</p><p>@UUID[Compendium.daggerheart.weapons.Item.1cwWNt4sqlgA8gCT]{Broadsword} and @UUID[Compendium.daggerheart.weapons.Item.cjGZpXCoshEqi1FI]{Shortsword}</p><p>Or</p><p>@UUID[Compendium.daggerheart.weapons.Item.wG9f5NpCwSbaLy8t]{Glowing Rings}</p>",
+    "description": "<p>Scholars who balance their studies between the blade and the book. Members of this class specialize in combat, utilizing a balance of arcane and martial arts to bring devastation to the battlefield with grace and elegance. Some Magi prefer to enhance their arcane abilities to empower their spells, while others dance with blades that seem to have a life of their own, merging lethality with beauty.<br><br>Suggested Weapons</p><p>@UUID[Compendium.daggerheart.weapons.Item.1cwWNt4sqlgA8gCT]{Broadsword} and @UUID[Compendium.daggerheart.weapons.Item.cjGZpXCoshEqi1FI]{Shortsword}</p><p>Or</p><p>@UUID[Compendium.daggerheart.weapons.Item.wG9f5NpCwSbaLy8t]{Glowing Rings}</p>",
     "domains": [
       "codex",
       "blade"
@@ -25,10 +25,6 @@
         "type": "class",
         "item": "Compendium.daggerheart-extra-content.classes.Item.xGemeGMXhosaM22K"
       }
-    ],
-    "subclasses": [
-      "Compendium.daggerheart-extra-content.subclasses.Item.hZqlmZX7lIGN3auH",
-      "Compendium.daggerheart-extra-content.subclasses.Item.uZZCmokDQbizjw1d"
     ],
     "inventory": {
       "take": [
@@ -72,7 +68,14 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
+    },
+    "gmNotes": "",
+    "levelupOptionTiers": {
+      "2": {},
+      "3": {},
+      "4": {}
     }
   },
   "effects": [],
@@ -87,12 +90,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1762775826358,
-    "modifiedTime": 1777382402691,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035678847,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!8D0NQR901j0Kx0zb"
 }

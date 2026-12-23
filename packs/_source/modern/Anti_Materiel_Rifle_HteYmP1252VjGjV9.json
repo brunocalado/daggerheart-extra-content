@@ -4,7 +4,7 @@
   "system": {
     "tier": 1,
     "burden": "twoHanded",
-    "description": "<p><strong>Anti-Materiel Round:</strong> The target marks an amount of Stress equal to the number of Hit Points they mark from this attack.</p><p><strong>Piercing:</strong> This weapon's causes direct damage.</p><p><strong><br /></strong>A massive rifle designed to take out hardened targets and equipment. Its rounds can penetrate most standard barricades with ease.  </p>",
+    "description": "<p><strong>Anti-Materiel Round:</strong> The target marks an amount of Stress equal to the number of Hit Points they mark from this attack.</p><p><strong>Piercing:</strong> This weapon's causes direct damage.</p><p><strong><br></strong>A massive rifle designed to take out hardened targets and equipment. Its rounds can penetrate most standard barricades with ease.  </p>",
     "attack": {
       "range": "veryFar",
       "roll": {
@@ -23,38 +23,39 @@
         "useDefault": false
       },
       "damage": {
-        "parts": [
-          {
-            "type": [
-              "physical"
-            ],
-            "value": {
-              "multiplier": "prof",
-              "dice": "d20",
-              "flatMultiplier": 1,
-              "bonus": 10,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "applyTo": "hitPoints",
-            "resultBased": false,
-            "valueAlt": {
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "dice": "d6",
-              "bonus": null,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "base": false
-          }
-        ],
-        "includeBase": false,
-        "direct": true
+        "main": {
+          "type": [
+            "physical"
+          ],
+          "value": {
+            "multiplier": "prof",
+            "dice": "d20",
+            "flatMultiplier": 1,
+            "bonus": 10,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "applyTo": "hitPoints",
+          "resultBased": false,
+          "valueAlt": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "bonus": null,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "base": false,
+          "includeBase": false,
+          "direct": true,
+          "itemId": null,
+          "fullRestore": false
+        },
+        "resources": {}
       },
       "type": "attack",
       "_id": "AHo84d726zvHFPvH",
@@ -85,36 +86,42 @@
         "damageMod": "none"
       },
       "name": "Anti-Materiel Rifle",
-      "img": "modules/daggerheart-extra-content/assets/modern/rifle.webp"
+      "img": "modules/daggerheart-extra-content/assets/modern/rifle.webp",
+      "areas": []
     },
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "actions": {},
-    "attached": [],
     "equipped": false,
     "secondary": false,
-    "weaponFeatures": [
-      {
-        "value": "antiMaterielRound",
-        "effectIds": [],
-        "actionIds": []
-      },
-      {
-        "value": "piercing",
-        "actionIds": [],
-        "effectIds": []
-      }
-    ],
     "rules": {
       "attack": {
         "roll": {
           "trait": null
         }
       }
-    }
+    },
+    "itemFeatures": {
+      "antiMaterielRound": {
+        "value": "antiMaterielRound",
+        "effectIds": [],
+        "actionIds": [],
+        "config": {}
+      },
+      "piercing": {
+        "value": "piercing",
+        "actionIds": [],
+        "effectIds": [],
+        "config": {}
+      }
+    },
+    "gmNotes": "",
+    "resource": null,
+    "quantity": 1
   },
   "img": "modules/daggerheart-extra-content/assets/modern/rifle.webp",
   "folder": "gnUqmF5Gz5R4IpgL",
@@ -135,12 +142,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1770058136851,
-    "modifiedTime": 1773426489527,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035672319,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!HteYmP1252VjGjV9"
 }

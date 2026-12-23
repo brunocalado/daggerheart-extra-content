@@ -8,7 +8,8 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "description": "<p data-path-to-node=\"5\">Once per rest, you can unleash a phenomenal shockwave of psychic power. <strong>Make one Spellcast Roll against a number of adversaries up to your Spellcast trait within Far range.</strong></p><p data-path-to-node=\"6\"><strong>On a success against one or more targets, you can mark 2 Stress</strong> to have their psyches fracture, making them temporarily <strong>Mind-Shattered</strong>.</p><blockquote data-path-to-node=\"7\"><p data-path-to-node=\"7,0\"><strong>Mind-Shattered (Condition)</strong> This condition lasts until the affected adversary succeeds on an attack roll or moves outside of Far range of you. While Mind-Shattered, they have disadvantage on all attack rolls.</p></blockquote>",
     "resource": null,
@@ -27,7 +28,8 @@
             "value": 2,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -43,11 +45,21 @@
         },
         "name": "Mark 2 Stress",
         "img": "modules/daggerheart-extra-content/assets/classes/psychic-mentalist.webp",
-        "range": ""
+        "range": "",
+        "baseAction": false,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "triggers": [],
+        "areas": []
       }
     },
-    "originItemType": null,
-    "multiclassOrigin": false
+    "gmNotes": "",
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "sort": 0,
@@ -60,12 +72,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1762956470261,
-    "modifiedTime": 1772710915031,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035681166,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!YtPj46QA47slm76U"
 }

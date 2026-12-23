@@ -8,13 +8,18 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "description": "<p>Your Dissonant Resonance and Harmonic Resonance features can now also be activated when an allied PC within Close range of you makes a Spellcast Roll with Fear or Hope (respectively).</p><p></p><p>@UUID[Compendium.daggerheart-extra-content.subclasses.Item.15vvzLlkZSwIAsUe]{Dissonant Resonance}</p><p>@UUID[Compendium.daggerheart-extra-content.subclasses.Item.ISoDw96QGcvr3p7c]{Harmonic Resonance}</p><p></p><p></p>",
     "resource": null,
     "actions": {},
-    "originItemType": null,
-    "multiclassOrigin": false
+    "gmNotes": "",
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "sort": 0,
@@ -27,12 +32,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1763131393276,
-    "modifiedTime": 1772710915031,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035681159,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!Eposjx0VOdv4I13q"
 }

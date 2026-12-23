@@ -8,9 +8,10 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
-    "description": "<p>Play this if you want to unleash your raw emotions as a destructive aura, lashing out at nearby foes and channeling your psionic power into a devastating, explosive surge.</p><p></p><img src=\"modules/daggerheart-extra-content/assets/classes/psychic-maelstrom.webp\" height=\"300\" />",
+    "description": "<p>Play this if you want to unleash your raw emotions as a destructive aura, lashing out at nearby foes and channeling your psionic power into a devastating, explosive surge.</p><p></p><img src=\"modules/daggerheart-extra-content/assets/classes/psychic-maelstrom.webp\" height=\"300\">",
     "spellcastingTrait": "instinct",
     "features": [
       {
@@ -36,7 +37,8 @@
     ],
     "featureState": 1,
     "isMulticlass": false,
-    "linkedClass": "Compendium.daggerheart-extra-content.classes.Item.m0xIb9uq6tlZdsoz"
+    "linkedClass": "Compendium.daggerheart-extra-content.classes.Item.m0xIb9uq6tlZdsoz",
+    "gmNotes": ""
   },
   "effects": [],
   "sort": 0,
@@ -49,12 +51,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "14.363",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "2.2.6",
+    "systemVersion": "2.14.1",
     "createdTime": 1763127430316,
-    "modifiedTime": 1779548973273,
-    "lastModifiedBy": "De4OiLpCxe1seN7a"
+    "modifiedTime": 1798035681160,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!L1FgLT9yHV0SsVlS"
 }

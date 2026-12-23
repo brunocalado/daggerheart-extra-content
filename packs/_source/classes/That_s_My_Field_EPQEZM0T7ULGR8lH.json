@@ -3,7 +3,9 @@
   "type": "feature",
   "img": "icons/sundries/books/book-open-red.webp",
   "system": {
-    "attribution": {},
+    "attribution": {
+      "srd": false
+    },
     "description": "<p>You carry practical knowledge from years of study, work, and lived experience. </p><p>When you attempt an action involving a field you know well (medicine, engineering, biology, psychology, cooking, law, etc.), describe how your character applies that knowledge and gain advantage on the roll. </p><p>Note up to two fields of expertise below; within those fields, you may also spend 1 Hope to reroll any die from that roll.</p><p>Fields of Expertise: </p>",
     "resource": null,
     "actions": {
@@ -26,7 +28,8 @@
             "value": 1,
             "scalable": false,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -41,12 +44,16 @@
           "amount": null
         },
         "name": "Spend Hope",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
-    "originItemType": null,
-    "multiclassOrigin": false,
-    "featureForm": "passive"
+    "featureForm": "passive",
+    "gmNotes": "",
+    "granter": null,
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "folder": "UqVEZZmYKqy4ETqV",
@@ -59,12 +66,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.6",
+    "systemVersion": "2.14.1",
     "createdTime": 1777317960991,
-    "modifiedTime": 1777322625373,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035678849,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "EPQEZM0T7ULGR8lH",
   "sort": 0,

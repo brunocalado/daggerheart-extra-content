@@ -2,7 +2,7 @@
   "name": "C4",
   "type": "consumable",
   "system": {
-    "description": "<p>C4 Plastic Explosive (1kg Block): A stable, moldable demolition charge designed for structural destruction. It produces a high-velocity shockwave but lacks natural fragmentation.</p><p>Placement &amp; Detonation: C4 is inert and cannot be \"thrown\" like a grenade for immediate detonation. It requires a Detonator (Electronic or Fuse) to be primed.</p><p><strong>Primary Zone (Very Close):</strong> All creatures and objects must make a Reaction Roll (Difficulty 18). On a failure, take 4d20+12 Physical damage. On a success, take half damage. Objects and structures in this zone are automatically destroyed or breached.</p><p><strong>Secondary Zone (Close):</strong> All creatures must make a Reaction Roll (Difficulty 15). On a failure, take 4d10+6 Physical damage. On a success, take half damage.</p><p><strong>Tertiary Zone (Far):</strong> The shockwave has dissipated significantly. All creatures must make a Reaction Roll (Difficulty 11). On a failure, take 0 damage but you are Vulnerable. On a success, no effect.</p><p><strong>Improvised Fragmentation Rule: </strong>If the block is intentionally wrapped in metallic debris (nails, ball bearings, scrap), the Tertiary Zone (Far) damage becomes 2d8 Physical damage. Target must make a Difficulty 11. On a failure, they take the damage and gain the Vulnerable condition. On a success, they take no damage.</p><p><strong>Throwing:</strong> Due to its weight (1kg) and non-aerodynamic shape, any attempt to throw the block results in a maximum range of Close. A Strength Roll (Difficulty 15) is required to reach the edge of Close range.<br class=\"Apple-interchange-newline\" /></p><p><br /> </p>",
+    "description": "<p>C4 Plastic Explosive (1kg Block): A stable, moldable demolition charge designed for structural destruction. It produces a high-velocity shockwave but lacks natural fragmentation.</p><p>Placement &amp; Detonation: C4 is inert and cannot be \"thrown\" like a grenade for immediate detonation. It requires a Detonator (Electronic or Fuse) to be primed.</p><p><strong>Primary Zone (Very Close):</strong> All creatures and objects must make a Reaction Roll (Difficulty 18). On a failure, take 4d20+12 Physical damage. On a success, take half damage. Objects and structures in this zone are automatically destroyed or breached.</p><p><strong>Secondary Zone (Close):</strong> All creatures must make a Reaction Roll (Difficulty 15). On a failure, take 4d10+6 Physical damage. On a success, take half damage.</p><p><strong>Tertiary Zone (Far):</strong> The shockwave has dissipated significantly. All creatures must make a Reaction Roll (Difficulty 11). On a failure, take 0 damage but you are Vulnerable. On a success, no effect.</p><p><strong>Improvised Fragmentation Rule: </strong>If the block is intentionally wrapped in metallic debris (nails, ball bearings, scrap), the Tertiary Zone (Far) damage becomes 2d8 Physical damage. Target must make a Difficulty 11. On a failure, they take the damage and gain the Vulnerable condition. On a success, they take no damage.</p><p><strong>Throwing:</strong> Due to its weight (1kg) and non-aerodynamic shape, any attempt to throw the block results in a maximum range of Close. A Strength Roll (Difficulty 15) is required to reach the edge of Close range.<br class=\"Apple-interchange-newline\"></p><p><br> </p>",
     "actions": {
       "XwyolYnWa5GZTPUk": {
         "type": "effect",
@@ -23,7 +23,8 @@
             "value": 1,
             "itemId": "YQhR7oGB4ectyogk",
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -38,7 +39,8 @@
           "amount": null
         },
         "name": "Spend Item",
-        "range": ""
+        "range": "",
+        "areas": []
       },
       "zXMa3QTSRRKUw5EY": {
         "type": "attack",
@@ -60,38 +62,30 @@
           "consumeOnSuccess": false
         },
         "damage": {
-          "parts": [
-            {
-              "value": {
-                "custom": {
-                  "enabled": true,
-                  "formula": "4d20+12"
-                },
-                "multiplier": "prof",
-                "flatMultiplier": 1,
-                "dice": "d6",
-                "bonus": null
+          "main": {
+            "value": {
+              "custom": {
+                "enabled": true,
+                "formula": "4d20+12"
               },
-              "applyTo": "hitPoints",
-              "type": [
-                "physical"
-              ],
-              "base": false,
-              "resultBased": false,
-              "valueAlt": {
-                "multiplier": "prof",
-                "flatMultiplier": 1,
-                "dice": "d6",
-                "bonus": null,
-                "custom": {
-                  "enabled": false,
-                  "formula": ""
-                }
-              }
-            }
-          ],
-          "includeBase": false,
-          "direct": false
+              "multiplier": "prof",
+              "flatMultiplier": 1,
+              "dice": "d6",
+              "bonus": null
+            },
+            "applyTo": "hitPoints",
+            "type": [
+              "physical"
+            ],
+            "base": false,
+            "resultBased": false,
+            "valueAlt": null,
+            "includeBase": false,
+            "direct": false,
+            "itemId": null,
+            "fullRestore": false
+          },
+          "resources": {}
         },
         "target": {
           "type": "any",
@@ -119,7 +113,8 @@
           "damageMod": "half"
         },
         "name": "Primary Zone: Damage (4d20+12)",
-        "range": "veryClose"
+        "range": "veryClose",
+        "areas": []
       },
       "APEc6DsasH4mpkzb": {
         "type": "attack",
@@ -141,9 +136,8 @@
           "consumeOnSuccess": false
         },
         "damage": {
-          "parts": [],
-          "includeBase": false,
-          "direct": false
+          "main": null,
+          "resources": {}
         },
         "target": {
           "type": "any",
@@ -171,7 +165,8 @@
           "damageMod": "none"
         },
         "name": "Throw",
-        "range": ""
+        "range": "",
+        "areas": []
       },
       "51TN2XsX0fSI1dNX": {
         "type": "attack",
@@ -193,38 +188,30 @@
           "consumeOnSuccess": false
         },
         "damage": {
-          "parts": [
-            {
-              "value": {
-                "custom": {
-                  "enabled": true,
-                  "formula": "4d10+6"
-                },
-                "multiplier": "prof",
-                "flatMultiplier": 1,
-                "dice": "d6",
-                "bonus": null
+          "main": {
+            "value": {
+              "custom": {
+                "enabled": true,
+                "formula": "4d10+6"
               },
-              "applyTo": "hitPoints",
-              "type": [
-                "physical"
-              ],
-              "base": false,
-              "resultBased": false,
-              "valueAlt": {
-                "multiplier": "prof",
-                "flatMultiplier": 1,
-                "dice": "d6",
-                "bonus": null,
-                "custom": {
-                  "enabled": false,
-                  "formula": ""
-                }
-              }
-            }
-          ],
-          "includeBase": false,
-          "direct": false
+              "multiplier": "prof",
+              "flatMultiplier": 1,
+              "dice": "d6",
+              "bonus": null
+            },
+            "applyTo": "hitPoints",
+            "type": [
+              "physical"
+            ],
+            "base": false,
+            "resultBased": false,
+            "valueAlt": null,
+            "includeBase": false,
+            "direct": false,
+            "itemId": null,
+            "fullRestore": false
+          },
+          "resources": {}
         },
         "target": {
           "type": "any",
@@ -252,7 +239,8 @@
           "damageMod": "half"
         },
         "name": "Secondary Zone: Damage (4d10+6)",
-        "range": ""
+        "range": "",
+        "areas": []
       },
       "BtnDaps9KkD3apZL": {
         "type": "attack",
@@ -274,38 +262,30 @@
           "consumeOnSuccess": false
         },
         "damage": {
-          "parts": [
-            {
-              "value": {
-                "custom": {
-                  "enabled": true,
-                  "formula": "2d8"
-                },
-                "multiplier": "prof",
-                "flatMultiplier": 1,
-                "dice": "d6",
-                "bonus": null
+          "main": {
+            "value": {
+              "custom": {
+                "enabled": true,
+                "formula": "2d8"
               },
-              "applyTo": "hitPoints",
-              "type": [
-                "physical"
-              ],
-              "base": false,
-              "resultBased": false,
-              "valueAlt": {
-                "multiplier": "prof",
-                "flatMultiplier": 1,
-                "dice": "d6",
-                "bonus": null,
-                "custom": {
-                  "enabled": false,
-                  "formula": ""
-                }
-              }
-            }
-          ],
-          "includeBase": false,
-          "direct": false
+              "multiplier": "prof",
+              "flatMultiplier": 1,
+              "dice": "d6",
+              "bonus": null
+            },
+            "applyTo": "hitPoints",
+            "type": [
+              "physical"
+            ],
+            "base": false,
+            "resultBased": false,
+            "valueAlt": null,
+            "includeBase": false,
+            "direct": false,
+            "itemId": null,
+            "fullRestore": false
+          },
+          "resources": {}
         },
         "target": {
           "type": "any",
@@ -333,17 +313,19 @@
           "damageMod": "none"
         },
         "name": "Tertiary Zone (Far): Damage (2d8)",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "quantity": 1,
     "consumeOnUse": true,
-    "destroyOnEmpty": true
+    "gmNotes": ""
   },
   "img": "modules/daggerheart-extra-content/assets/modern/c4.webp",
   "folder": "PYWdizjaeirrxs3t",
@@ -362,12 +344,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772657845319,
-    "modifiedTime": 1773426489897,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035672327,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "XpYb8ril1iCj5MCp",
   "sort": 200000,

@@ -3,13 +3,18 @@
   "type": "feature",
   "img": "icons/magic/perception/eye-ringed-green.webp",
   "system": {
-    "attribution": {},
+    "attribution": {
+      "srd": false
+    },
     "description": "<p>When something you previously predicted out loud to the group actually happens, gain 2 Hope. This can only trigger once per scene, and the prediction must have been made before the event occurred — not during it.</p>",
     "resource": null,
     "actions": {},
-    "originItemType": null,
-    "multiclassOrigin": false,
-    "featureForm": "passive"
+    "featureForm": "passive",
+    "gmNotes": "",
+    "granter": null,
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "folder": "h3Ek1RDXON63u45f",
@@ -22,12 +27,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.6",
+    "systemVersion": "2.14.1",
     "createdTime": 1777320201138,
-    "modifiedTime": 1777382775860,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035681170,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "nMIzVxZ5wG93x2kG",
   "sort": 50000,

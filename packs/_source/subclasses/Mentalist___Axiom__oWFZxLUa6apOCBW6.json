@@ -6,9 +6,10 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
-    "description": "<p>Play the Mentalist if you want to forge mental links to empower your allies and shatter the will of your foes.</p><img src=\"modules/daggerheart-extra-content/assets/classes/psychic-mentalist.webp\" height=\"300\" />",
+    "description": "<p>Play the Mentalist if you want to forge mental links to empower your allies and shatter the will of your foes.</p><img src=\"modules/daggerheart-extra-content/assets/classes/psychic-mentalist.webp\" height=\"300\">",
     "spellcastingTrait": "knowledge",
     "features": [
       {
@@ -34,7 +35,8 @@
     ],
     "featureState": 1,
     "isMulticlass": false,
-    "linkedClass": "Compendium.daggerheart-extra-content.classes.Item.m0xIb9uq6tlZdsoz"
+    "linkedClass": "Compendium.daggerheart-extra-content.classes.Item.m0xIb9uq6tlZdsoz",
+    "gmNotes": ""
   },
   "effects": [],
   "folder": "LUfLbl07Nu5fAMLn",
@@ -47,12 +49,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "14.363",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "2.2.6",
+    "systemVersion": "2.14.1",
     "createdTime": 1762953677001,
-    "modifiedTime": 1779549022935,
-    "lastModifiedBy": "De4OiLpCxe1seN7a"
+    "modifiedTime": 1798035681171,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "oWFZxLUa6apOCBW6",
   "sort": 0,

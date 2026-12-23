@@ -7,11 +7,15 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "description": "<p>A handheld transmitter and receiver pair used for controlled demolitions. It allows for the remote detonation of connected devices from a distance within the surrounding area.</p>",
     "quantity": 1,
-    "actions": {}
+    "actions": {},
+    "gmNotes": "",
+    "category": null,
+    "categoryData": {}
   },
   "effects": [],
   "ownership": {
@@ -28,12 +32,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772712155108,
-    "modifiedTime": 1773426489285,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035672313,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "1UvWIJHHmys9oSHO",
   "sort": 0,

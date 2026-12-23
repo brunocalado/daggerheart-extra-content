@@ -4,7 +4,7 @@
   "type": "consumable",
   "img": "icons/commodities/currency/coin-embossed-cobra-gold.webp",
   "system": {
-    "description": "<p>Gambler's Coin: A two-headed coin that feels strangely fair, its edges worn smooth by the fingers of those who believe in luck. When flipped, it catches the light in a way that seems to momentarily halt the flow of fate.<br /><br /><strong>Feature:</strong> After you make an Action Roll but before resolving it , you may flip this coin [[/r 1dc]] and call it. If you call it correctly, you may swap the results of your Hope Die and Fear Die. The coin vanishes after being used.<br /><br /></p>",
+    "description": "<p>Gambler's Coin: A two-headed coin that feels strangely fair, its edges worn smooth by the fingers of those who believe in luck. When flipped, it catches the light in a way that seems to momentarily halt the flow of fate.<br><br><strong>Feature:</strong> After you make an Action Roll but before resolving it , you may flip this coin [[/r 1dc]] and call it. If you call it correctly, you may swap the results of your Hope Die and Fear Die. The coin vanishes after being used.<br><br></p>",
     "quantity": 1,
     "actions": {
       "vuSmxqeSkAjdAi4k": {
@@ -26,7 +26,8 @@
             "value": 1,
             "itemId": "hCJXL0e8w1V3XhMn",
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -41,16 +42,18 @@
           "amount": null
         },
         "name": "Spend Item",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
     "consumeOnUse": false,
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
-    "destroyOnEmpty": true
+    "gmNotes": ""
   },
   "effects": [],
   "sort": 1100000,
@@ -69,12 +72,12 @@
     "compendiumSource": null,
     "duplicateSource": "Item.TKRP6IYTLkrxf0BD",
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827694627,
-    "modifiedTime": 1773426488821,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035667624,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "hCJXL0e8w1V3XhMn",
   "_key": "!items!hCJXL0e8w1V3XhMn"

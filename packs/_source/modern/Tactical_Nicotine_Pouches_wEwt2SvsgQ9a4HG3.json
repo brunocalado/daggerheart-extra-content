@@ -6,7 +6,8 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "description": "<p>Place under the lip to clear 1 Stress.</p><p>Synthetic nicotine pouches used by operators to reduce anxiety and sharpen concentration during high-tension combat or long surveillance shifts.  </p>",
     "quantity": 1,
@@ -30,7 +31,8 @@
             "value": 1,
             "itemId": "wEwt2SvsgQ9a4HG3",
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -40,8 +42,9 @@
           "consumeOnSuccess": false
         },
         "damage": {
-          "parts": [
-            {
+          "main": null,
+          "resources": {
+            "stress": {
               "value": {
                 "custom": {
                   "enabled": true,
@@ -55,21 +58,11 @@
               "applyTo": "stress",
               "base": false,
               "resultBased": false,
-              "valueAlt": {
-                "multiplier": "prof",
-                "flatMultiplier": 1,
-                "dice": "d6",
-                "bonus": null,
-                "custom": {
-                  "enabled": false,
-                  "formula": ""
-                }
-              },
-              "type": []
+              "valueAlt": null,
+              "itemId": null,
+              "fullRestore": false
             }
-          ],
-          "includeBase": false,
-          "direct": false
+          }
         },
         "target": {
           "type": "any",
@@ -92,11 +85,12 @@
           "useDefault": false
         },
         "name": "Spend Item",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
     "consumeOnUse": true,
-    "destroyOnEmpty": true
+    "gmNotes": ""
   },
   "effects": [],
   "folder": "4oKvyXK8dTyBNzks",
@@ -115,12 +109,12 @@
     "compendiumSource": "Item.gjbGGyhb51RMv3uf",
     "duplicateSource": "Item.gjbGGyhb51RMv3uf",
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1771880466823,
-    "modifiedTime": 1773426490440,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035672339,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "wEwt2SvsgQ9a4HG3",
   "_key": "!items!wEwt2SvsgQ9a4HG3"

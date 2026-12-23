@@ -4,7 +4,7 @@
   "type": "consumable",
   "img": "icons/magic/lightning/orb-ball-spiral-blue.webp",
   "system": {
-    "description": "<p><strong>Orb of Lightning:</strong> A crackling, translucent sphere containing a trapped miniature storm. Arcs of blue energy dance beneath the surface, responding to the proximity of metal.<br /><br /><strong>Feature:</strong> You can apply this to a Melee weapon to enchant it for the duration of the Scene. While enchanted, the weapon's damage type becomes Magic instead of Physical, and it deals Lightning damage.<br /><br /></p>",
+    "description": "<p><strong>Orb of Lightning:</strong> A crackling, translucent sphere containing a trapped miniature storm. Arcs of blue energy dance beneath the surface, responding to the proximity of metal.<br><br><strong>Feature:</strong> You can apply this to a Melee weapon to enchant it for the duration of the Scene. While enchanted, the weapon's damage type becomes Magic instead of Physical, and it deals Lightning damage.<br><br></p>",
     "quantity": 1,
     "actions": {
       "rOC42x5CUXLSBdOz": {
@@ -26,7 +26,8 @@
             "value": 1,
             "itemId": "D2o5mxOXdK7t4jRK",
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -41,16 +42,18 @@
           "amount": null
         },
         "name": "Spend Item",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
     "consumeOnUse": false,
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
-    "destroyOnEmpty": true
+    "gmNotes": ""
   },
   "effects": [],
   "ownership": {
@@ -68,12 +71,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827694627,
-    "modifiedTime": 1773426488755,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035667622,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "D2o5mxOXdK7t4jRK",
   "sort": 800000,

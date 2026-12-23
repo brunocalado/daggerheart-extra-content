@@ -8,33 +8,40 @@
     "description": "<p>Once per rest, you can perform a ritualistic dance that channels the essence of magic, which lasts until the end of the scene. <span class=\"citation-185 citation-end-185\">When you make an attack roll or Spellcast Roll, the effect of your dance is determined by your Duality Dice</span>:</p><ul><li><p><strong>Roll with Hope:</strong> All your damage is considered magic damage and deals additional damage equal to your level.</p></li><li><p><strong>Roll with Fear:</strong> All your damage is considered physical damage and you gain a +1 bonus to your Evasion.</p></li></ul>",
     "resource": null,
     "actions": {},
-    "originItemType": null,
-    "multiclassOrigin": false,
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
-    }
+      "artist": "",
+      "srd": false
+    },
+    "gmNotes": "",
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [
     {
       "name": "Dance of Storms - Fear",
       "type": "base",
       "system": {
-        "rangeDependence": {
-          "enabled": false,
-          "type": "withinRange",
-          "target": "hostile",
-          "range": "melee"
-        },
+        "rangeDependence": null,
         "changes": [
           {
             "key": "system.evasion",
             "value": "+1",
             "priority": null,
-            "type": "add"
+            "type": "add",
+            "phase": "initial"
           }
-        ]
+        ],
+        "conditionals": [],
+        "duration": {
+          "description": ""
+        },
+        "stacking": null,
+        "targetDispositions": []
       },
       "_id": "6po63tlXEoBRLrIJ",
       "img": "modules/daggerheart-extra-content/assets/classes/magus-logo.webp",
@@ -56,12 +63,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.371",
         "systemId": "daggerheart",
-        "systemVersion": "1.1.2",
+        "systemVersion": "2.14.1",
         "createdTime": 1762780730076,
-        "modifiedTime": 1762948591626,
-        "lastModifiedBy": "OpE6IaYASaFYVfna"
+        "modifiedTime": 1798035679395,
+        "lastModifiedBy": "hf70GuynyltazAFd"
       },
       "start": null,
       "showIcon": 1,
@@ -72,20 +79,28 @@
       "name": "Dance of Storms - Hope",
       "type": "base",
       "system": {
-        "rangeDependence": {
-          "enabled": false,
-          "type": "withinRange",
-          "target": "hostile",
-          "range": "melee"
-        },
+        "rangeDependence": null,
         "changes": [
           {
-            "key": "system.bonuses.damage.physical.bonus",
+            "key": "system.bonuses.damage.bonus",
             "value": "@system.levelData.level.current",
             "priority": null,
-            "type": "add"
+            "type": "add",
+            "phase": "initial"
           }
-        ]
+        ],
+        "conditionals": [
+          {
+            "type": "damageType",
+            "damageType": "physical",
+            "role": "origin"
+          }
+        ],
+        "duration": {
+          "description": ""
+        },
+        "stacking": null,
+        "targetDispositions": []
       },
       "_id": "G85vZctHbYiBgruO",
       "img": "modules/daggerheart-extra-content/assets/classes/magus-logo.webp",
@@ -107,12 +122,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.371",
         "systemId": "daggerheart",
-        "systemVersion": "1.1.2",
+        "systemVersion": "2.14.1",
         "createdTime": 1762781395039,
-        "modifiedTime": 1762948596631,
-        "lastModifiedBy": "OpE6IaYASaFYVfna"
+        "modifiedTime": 1798035679395,
+        "lastModifiedBy": "hf70GuynyltazAFd"
       },
       "start": null,
       "showIcon": 1,
@@ -130,12 +145,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "14.363",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1762776660640,
-    "modifiedTime": 1772710877844,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035678853,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!mYoYtle6DKA0UwQd"
 }

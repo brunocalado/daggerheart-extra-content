@@ -4,34 +4,48 @@
   "type": "loot",
   "img": "icons/equipment/finger/ring-band-engraved-scrolls-silver.webp",
   "system": {
-    "description": "<p>Ring of Swift Reflexes: (Wearable) You gain a permanent +1 bonus to all Agility reaction rolls.<br /><br /> </p>",
+    "description": "<p>Ring of Swift Reflexes: (Wearable) You gain a permanent +1 bonus to all Agility reaction rolls.<br><br> </p>",
     "quantity": 1,
     "actions": {},
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
-    }
+      "artist": "",
+      "srd": false
+    },
+    "gmNotes": "",
+    "category": null,
+    "categoryData": {}
   },
   "effects": [
     {
       "name": "+1 Agility Reaction",
       "type": "base",
       "system": {
-        "rangeDependence": {
-          "enabled": false,
-          "type": "withinRange",
-          "target": "hostile",
-          "range": "melee"
-        },
+        "rangeDependence": null,
         "changes": [
           {
-            "key": "system.bonuses.roll.reaction.bonus",
+            "key": "system.bonuses.roll.bonus",
             "value": "+1",
             "priority": null,
-            "type": "add"
+            "type": "add",
+            "phase": "initial"
           }
-        ]
+        ],
+        "conditionals": [
+          {
+            "type": "actionType",
+            "actionTypes": [
+              "reaction"
+            ],
+            "traits": []
+          }
+        ],
+        "duration": {
+          "description": ""
+        },
+        "stacking": null,
+        "targetDispositions": []
       },
       "_id": "HWyrYBU788cTS94N",
       "img": "icons/equipment/finger/ring-band-engraved-scrolls-silver.webp",
@@ -53,12 +67,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.371",
         "systemId": "daggerheart",
-        "systemVersion": "1.7.2",
-        "lastModifiedBy": null,
-        "createdTime": null,
-        "modifiedTime": null
+        "systemVersion": "2.14.1",
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "createdTime": 1798035669659,
+        "modifiedTime": 1798035669659
       },
       "start": null,
       "showIcon": 1,
@@ -82,12 +96,12 @@
     "compendiumSource": null,
     "duplicateSource": "Item.KLbfpYKDihTius9p",
     "exportSource": null,
-    "coreVersion": "14.363",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827701479,
-    "modifiedTime": 1773426489102,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035668985,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "gyAfkZovT80UxFw7",
   "_key": "!items!gyAfkZovT80UxFw7"

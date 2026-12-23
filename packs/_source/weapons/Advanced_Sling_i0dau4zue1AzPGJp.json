@@ -4,7 +4,7 @@
   "type": "weapon",
   "img": "icons/weapons/slings/slingshot-wood.webp",
   "system": {
-    "description": "<p>Concussive Shot: On a successful attack, you can spend a Hope to make the target temporarily Vulnerable as they are dazed by the impact.</p><p><br /></p><p>Multi Shot: When you make an attack, you can choose a number of additional targets up to your attacking trait's value (minimum of one). You must mark one Stress. Each target takes full damage, provided your initial attack roll also succeeds against their Difficulty.</p>",
+    "description": "<p>Concussive Shot: On a successful attack, you can spend a Hope to make the target temporarily Vulnerable as they are dazed by the impact.</p><p><br></p><p>Multi Shot: When you make an attack, you can choose a number of additional targets up to your attacking trait's value (minimum of one). You must mark one Stress. Each target takes full damage, provided your initial attack roll also succeeds against their Difficulty.</p>",
     "actions": {
       "pci1dhsfl23c1aaA": {
         "type": "effect",
@@ -20,7 +20,8 @@
             "scalable": false,
             "step": null,
             "consumeOnSuccess": false,
-            "itemId": null
+            "itemId": null,
+            "isTag": false
           }
         ],
         "uses": {
@@ -41,7 +42,8 @@
         "originItem": {
           "type": "itemCollection"
         },
-        "triggers": []
+        "triggers": [],
+        "areas": []
       },
       "AzqozS4SEYHFHzH8": {
         "type": "effect",
@@ -57,7 +59,8 @@
             "value": 1,
             "step": null,
             "consumeOnSuccess": false,
-            "itemId": null
+            "itemId": null,
+            "isTag": false
           }
         ],
         "uses": {
@@ -78,15 +81,14 @@
         "originItem": {
           "type": "itemCollection"
         },
-        "triggers": []
+        "triggers": [],
+        "areas": []
       }
     },
-    "attached": [],
     "tier": 3,
     "equipped": false,
     "secondary": false,
     "burden": "twoHanded",
-    "weaponFeatures": [],
     "attack": {
       "name": "Attack",
       "img": "icons/skills/melee/blood-slash-foam-red.webp",
@@ -114,38 +116,39 @@
         "useDefault": false
       },
       "damage": {
-        "parts": [
-          {
-            "value": {
-              "dice": "d6",
-              "bonus": 7,
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "type": [
-              "physical"
-            ],
-            "applyTo": "hitPoints",
-            "resultBased": false,
-            "valueAlt": {
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "dice": "d6",
-              "bonus": null,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "base": false
-          }
-        ],
-        "includeBase": false,
-        "direct": false
+        "main": {
+          "value": {
+            "dice": "d6",
+            "bonus": 7,
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "type": [
+            "physical"
+          ],
+          "applyTo": "hitPoints",
+          "resultBased": false,
+          "valueAlt": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "bonus": null,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "base": false,
+          "includeBase": false,
+          "direct": false,
+          "itemId": null,
+          "fullRestore": false
+        },
+        "resources": {}
       },
       "description": "",
       "chatDisplay": true,
@@ -167,7 +170,8 @@
       "originItem": {
         "type": "itemCollection"
       },
-      "triggers": []
+      "triggers": [],
+      "areas": []
     },
     "rules": {
       "attack": {
@@ -179,8 +183,13 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
-    }
+      "artist": "",
+      "srd": false
+    },
+    "itemFeatures": {},
+    "gmNotes": "",
+    "resource": null,
+    "quantity": 1
   },
   "effects": [],
   "sort": 200000,
@@ -194,12 +203,12 @@
     "compendiumSource": "Item.zYLAC8zfSj27kldB",
     "duplicateSource": "Item.zYLAC8zfSj27kldB",
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827712435,
-    "modifiedTime": 1772827712435,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035662600,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "i0dau4zue1AzPGJp",
   "_key": "!items!i0dau4zue1AzPGJp"

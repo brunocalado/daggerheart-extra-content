@@ -6,9 +6,10 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
-    "description": "<p>Psychics look inward, but their power is not found through quiet contemplation—it is unleashed. It is a raw, instinctual magic that has always been part of them, a volatile force waiting for a spark.</p><p>Where the Wizard deciphers external laws from tomes and the Seraph petitions distant gods, the Psychic is the source. They do not learn magic; they are the vessel for a raw, enigmatic power that fundamentally connects their mind to their very body.</p><p>Their path is not one of study, but of impulse; not of discipline, but of harnessing an internal chaos. By channeling this innate energy, they achieve an uncanny control over their own physical abilities , turning flesh and bone into a perfectly honed weapon. With a thought, they can also unleash this volatile power outward, channeling raw arcane force to shatter an adversary's mind or body with nothing but a silent, focused will.</p><p></p><h3>Suggested Traits</h3><p><strong>Mentalist and Psion</strong></p><p>Instinct: +1, Agility: 0, Presence: +1, Finesse: 0, Knowledge: 2, Strength: -1</p><p><strong>Maelstrom</strong></p><p>Instinct: +2, Agility: 0, Presence: +1, Finesse: 0, Knowledge: +1, Strength: -1</p><p></p><h3>Suggested Weapons</h3><p>@UUID[Compendium.daggerheart.weapons.Item.Yk8pTEmyLLi4095S]{Greatstaff}</p><p>Or</p><p>@UUID[Compendium.daggerheart.weapons.Item.ItWisJFNGMNWeaCV]{Wand} and @UUID[Compendium.daggerheart.weapons.Item.mxwWKDujgsRcZWPT]{Round Shield}</p><p></p><h3>Ravenna</h3><img src=\"modules/daggerheart-extra-content/assets/classes/psychic-iconic.webp\" height=\"400\" />",
+    "description": "<p>Psychics look inward, but their power is not found through quiet contemplation—it is unleashed. It is a raw, instinctual magic that has always been part of them, a volatile force waiting for a spark.</p><p>Where the Wizard deciphers external laws from tomes and the Seraph petitions distant gods, the Psychic is the source. They do not learn magic; they are the vessel for a raw, enigmatic power that fundamentally connects their mind to their very body.</p><p>Their path is not one of study, but of impulse; not of discipline, but of harnessing an internal chaos. By channeling this innate energy, they achieve an uncanny control over their own physical abilities , turning flesh and bone into a perfectly honed weapon. With a thought, they can also unleash this volatile power outward, channeling raw arcane force to shatter an adversary's mind or body with nothing but a silent, focused will.</p><p></p><h3>Suggested Traits</h3><p><strong>Mentalist and Psion</strong></p><p>Instinct: +1, Agility: 0, Presence: +1, Finesse: 0, Knowledge: 2, Strength: -1</p><p><strong>Maelstrom</strong></p><p>Instinct: +2, Agility: 0, Presence: +1, Finesse: 0, Knowledge: +1, Strength: -1</p><p></p><h3>Suggested Weapons</h3><p>@UUID[Compendium.daggerheart.weapons.Item.Yk8pTEmyLLi4095S]{Greatstaff}</p><p>Or</p><p>@UUID[Compendium.daggerheart.weapons.Item.ItWisJFNGMNWeaCV]{Wand} and @UUID[Compendium.daggerheart.weapons.Item.mxwWKDujgsRcZWPT]{Round Shield}</p><p></p><h3>Ravenna</h3><img src=\"modules/daggerheart-extra-content/assets/classes/psychic-iconic.webp\" height=\"400\">",
     "domains": [
       "bone",
       "arcana"
@@ -29,11 +30,6 @@
         "type": "class",
         "item": "Compendium.daggerheart-extra-content.classes.Item.zzaKRTPuYEahfilp"
       }
-    ],
-    "subclasses": [
-      "Compendium.daggerheart-extra-content.subclasses.Item.L1FgLT9yHV0SsVlS",
-      "Compendium.daggerheart-extra-content.subclasses.Item.oWFZxLUa6apOCBW6",
-      "Compendium.daggerheart-extra-content.subclasses.Item.bQMybQa340rpMCR8"
     ],
     "inventory": {
       "take": [
@@ -73,7 +69,13 @@
       "Another player character saw me push my mind past its limits to protect them from a threat. Do they understand the full price I paid, and do I now feel a strange sense of responsibility for them?",
       "Another player character possesses an object (a strange crystal, an old book, a family heirloom) that hums with a strange energy I can sense. I am convinced it's connected to my psionic abilities, but they are completely unaware of its true nature."
     ],
-    "isMulticlass": false
+    "isMulticlass": false,
+    "gmNotes": "",
+    "levelupOptionTiers": {
+      "2": {},
+      "3": {},
+      "4": {}
+    }
   },
   "effects": [],
   "folder": null,
@@ -87,12 +89,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1763145848492,
-    "modifiedTime": 1777382402691,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035678850,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "Kt7r1O7ZV2VguH8L",
   "sort": 500000,

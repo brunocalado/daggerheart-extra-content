@@ -3,7 +3,9 @@
   "type": "class",
   "img": "modules/daggerheart-extra-content/assets/classes/mundane/mundane.webp",
   "system": {
-    "attribution": {},
+    "attribution": {
+      "srd": false
+    },
     "description": "<p>You don't have magic. You don't have training. You don't have a destiny, a prophecy, or a mysterious past that explains why you're here. You have a job, a phone with a cracked screen, a vague memory of where you left your keys, and somehow that has to be enough. The world around you operates on rules you didn't study and powers you can't explain, and yet here you are — still standing, still thinking, still finding ways to make yourself useful in situations that were absolutely not designed for someone like you. Not because you're special. Because you refuse to be irrelevant.</p><p></p><p></p><h3>Survivor</h3><p>Agility +1, Strength +1, Finesse +0, Instinct +2, Presence -1, Knowledge +0</p><p></p><h3>People Expert</h3><p>Agility +0, Strength -1, Finesse +0, Instinct +1, Presence +2, Knowledge +1</p><p></p><h3>The Burnout</h3><p>Agility +0, Strength +2, Finesse -1, Instinct +1, Presence +0, Knowledge +1</p><p></p><h3>The Theorist</h3><p>Agility +0, Strength -1, Finesse +0, Instinct +1, Presence +0, Knowledge +2</p><p></p><h3>The Hypochondriac</h3><p>Agility +0, Strength -1, Finesse +1, Instinct +2, Presence +0, Knowledge +1</p><p></p><h3>The Courier</h3><p>Agility +2, Strength +0, Finesse +1, Instinct +1, Presence -1, Knowledge +0</p><p></p><p></p><p></p>",
     "domains": [
       "bone",
@@ -21,14 +23,6 @@
         "type": "class",
         "item": "Compendium.daggerheart-extra-content.classes.Item.EPQEZM0T7ULGR8lH"
       }
-    ],
-    "subclasses": [
-      "Compendium.daggerheart-extra-content.subclasses.Item.dV0Mlv4DWdBaaaQR",
-      "Compendium.daggerheart-extra-content.subclasses.Item.xuWYrNDMnTjUyezt",
-      "Compendium.daggerheart-extra-content.subclasses.Item.q0ZZDg7JeP4O19Mg",
-      "Compendium.daggerheart-extra-content.subclasses.Item.SBmO0Rz8WNTgxlq8",
-      "Compendium.daggerheart-extra-content.subclasses.Item.kVYCJoRDANYRUDFB",
-      "Compendium.daggerheart-extra-content.subclasses.Item.EGjql3gFSi4wcoYr"
     ],
     "inventory": {
       "take": [],
@@ -61,7 +55,13 @@
       "You tried to explain something from your life to [character name] and it didn't land the way you expected. What was it, and how did they react?",
       "[Character name] reminded you of someone you left behind. You haven't told them yet — but it changes how you treat them."
     ],
-    "isMulticlass": false
+    "isMulticlass": false,
+    "gmNotes": "",
+    "levelupOptionTiers": {
+      "2": {},
+      "3": {},
+      "4": {}
+    }
   },
   "effects": [],
   "folder": null,
@@ -74,12 +74,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.6",
+    "systemVersion": "2.14.1",
     "createdTime": 1777317944450,
-    "modifiedTime": 1777382465659,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035678853,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "qpl6vRA4pDeiqepk",
   "sort": 100000,

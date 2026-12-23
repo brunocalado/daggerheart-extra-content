@@ -4,7 +4,7 @@
   "type": "weapon",
   "img": "icons/weapons/guns/gun-pistol-brass.webp",
   "system": {
-    "description": "<p>Reload: After you make an attack, roll a [[/r 1d8]]. On a result of 1, you must mark a Stress to reload this weapon before you can fire it again.</p><p><br /></p><p>Advanced Piercing Shot: The shot continues in a straight line, targeting any other adversaries behind the initial within your weapon's range. The initial target takes full damage. Provided your attack roll also beats other targets' Difficulties, they are hit as well, also taking full damage.</p>",
+    "description": "<p>Reload: After you make an attack, roll a [[/r 1d8]]. On a result of 1, you must mark a Stress to reload this weapon before you can fire it again.</p><p><br></p><p>Advanced Piercing Shot: The shot continues in a straight line, targeting any other adversaries behind the initial within your weapon's range. The initial target takes full damage. Provided your attack roll also beats other targets' Difficulties, they are hit as well, also taking full damage.</p>",
     "actions": {
       "NeA9Dv5lfcGlSIXM": {
         "type": "effect",
@@ -20,7 +20,8 @@
             "value": 1,
             "step": null,
             "consumeOnSuccess": false,
-            "itemId": null
+            "itemId": null,
+            "isTag": false
           }
         ],
         "uses": {
@@ -41,7 +42,8 @@
         "originItem": {
           "type": "itemCollection"
         },
-        "triggers": []
+        "triggers": [],
+        "areas": []
       },
       "82uMbyP9Ci2L5zkP": {
         "type": "effect",
@@ -57,7 +59,8 @@
             "scalable": false,
             "step": null,
             "consumeOnSuccess": false,
-            "itemId": null
+            "itemId": null,
+            "isTag": false
           }
         ],
         "uses": {
@@ -78,15 +81,14 @@
         "originItem": {
           "type": "itemCollection"
         },
-        "triggers": []
+        "triggers": [],
+        "areas": []
       }
     },
-    "attached": [],
     "tier": 3,
     "equipped": false,
     "secondary": false,
     "burden": "oneHanded",
-    "weaponFeatures": [],
     "attack": {
       "name": "Attack",
       "img": "icons/skills/melee/blood-slash-foam-red.webp",
@@ -114,38 +116,39 @@
         "useDefault": false
       },
       "damage": {
-        "parts": [
-          {
-            "value": {
-              "dice": "d6",
-              "bonus": 8,
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "type": [
-              "physical"
-            ],
-            "applyTo": "hitPoints",
-            "resultBased": false,
-            "valueAlt": {
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "dice": "d6",
-              "bonus": null,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "base": false
-          }
-        ],
-        "includeBase": false,
-        "direct": false
+        "main": {
+          "value": {
+            "dice": "d6",
+            "bonus": 8,
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "type": [
+            "physical"
+          ],
+          "applyTo": "hitPoints",
+          "resultBased": false,
+          "valueAlt": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "bonus": null,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "base": false,
+          "includeBase": false,
+          "direct": false,
+          "itemId": null,
+          "fullRestore": false
+        },
+        "resources": {}
       },
       "description": "",
       "chatDisplay": true,
@@ -167,7 +170,8 @@
       "originItem": {
         "type": "itemCollection"
       },
-      "triggers": []
+      "triggers": [],
+      "areas": []
     },
     "rules": {
       "attack": {
@@ -179,8 +183,13 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
-    }
+      "artist": "",
+      "srd": false
+    },
+    "itemFeatures": {},
+    "gmNotes": "",
+    "resource": null,
+    "quantity": 1
   },
   "effects": [],
   "sort": 100000,
@@ -194,12 +203,12 @@
     "compendiumSource": "Item.HcTVSKfAkE8ZSQOo",
     "duplicateSource": "Item.0VKg9Rq2WSYMNg2U",
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827712435,
-    "modifiedTime": 1772827712435,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035662596,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "L2fr51LdzO0bWaln",
   "_key": "!items!L2fr51LdzO0bWaln"

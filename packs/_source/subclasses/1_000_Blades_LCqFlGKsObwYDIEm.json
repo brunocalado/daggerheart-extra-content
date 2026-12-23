@@ -8,13 +8,18 @@
     "description": "<p>Increase the number of tokens placed when you activate Hovering Blades by 1 (to 5 total).</p><p></p><p><span class=\"citation-142 citation-end-142\">Before you roll for an attack or spell, you can remove one token from Hovering Blades to add an additional target within Far range</span>.</p><p></p><pre><code>Foundry VTT Note: You need to manually edit Hovering Blades.</code></pre><div class=\"source-inline-chip-container ng-star-inserted\"><p></p></div><p></p><p></p>",
     "resource": null,
     "actions": {},
-    "originItemType": null,
-    "multiclassOrigin": false,
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
-    }
+      "artist": "",
+      "srd": false
+    },
+    "gmNotes": "",
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "sort": 150000,
@@ -27,12 +32,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1762779339853,
-    "modifiedTime": 1772710915031,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035681160,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!LCqFlGKsObwYDIEm"
 }

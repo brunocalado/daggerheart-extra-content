@@ -5,7 +5,8 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "description": "A sensor that projects a narrow infrared beam. It triggers the connected ordnance when the beam is broken by movement, making it ideal for securing doorways or narrow paths.",
     "quantity": 1,
@@ -28,7 +29,8 @@
             "value": 1,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -44,11 +46,12 @@
         },
         "name": "Spend Use",
         "range": "",
-        "_id": "RXmjV4HVwr22TSi3"
+        "_id": "RXmjV4HVwr22TSi3",
+        "areas": []
       }
     },
     "consumeOnUse": true,
-    "destroyOnEmpty": true
+    "gmNotes": ""
   },
   "img": "modules/daggerheart-extra-content/assets/modern/detonator.webp",
   "folder": "PYWdizjaeirrxs3t",
@@ -67,12 +70,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772712081559,
-    "modifiedTime": 1773426490225,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035672334,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "o3jMUJIXBxuRWrr1",
   "sort": 300000,

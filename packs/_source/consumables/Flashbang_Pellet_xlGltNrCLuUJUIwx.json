@@ -4,16 +4,17 @@
   "type": "consumable",
   "img": "icons/weapons/ammunition/shot-round-blue.webp",
   "system": {
-    "description": "<p>A small, brittle clay pellet that contains a volatile, pressurized mixture of alchemical salts. When it strikes a hard surface, it erupts in a blinding flash of white light and a deafening, bone-shaking bang.<br /><br /><strong>Feature:</strong> When thrown at a point within Close range, all targets within Very Close range of that point must make an Reaction Roll (13). On a failure, the target becomes temporally <strong>Vulnerable</strong>.<br /></p>",
+    "description": "<p>A small, brittle clay pellet that contains a volatile, pressurized mixture of alchemical salts. When it strikes a hard surface, it erupts in a blinding flash of white light and a deafening, bone-shaking bang.<br><br><strong>Feature:</strong> When thrown at a point within Close range, all targets within Very Close range of that point must make an Reaction Roll (13). On a failure, the target becomes temporally <strong>Vulnerable</strong>.<br></p>",
     "quantity": 1,
     "actions": {},
     "consumeOnUse": false,
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
-    "destroyOnEmpty": true
+    "gmNotes": ""
   },
   "effects": [],
   "sort": 1500000,
@@ -32,12 +33,12 @@
     "compendiumSource": null,
     "duplicateSource": "Item.OlUJXxiMppDKUYCa",
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827694627,
-    "modifiedTime": 1773426488883,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035667626,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "xlGltNrCLuUJUIwx",
   "_key": "!items!xlGltNrCLuUJUIwx"

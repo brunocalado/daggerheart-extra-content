@@ -7,8 +7,15 @@
     "description": "<p>Every spoken word of the cursed sounds mocking or deceitful, no matter their true intent.</p>",
     "resource": null,
     "actions": {},
-    "originItemType": null,
-    "multiclassOrigin": false
+    "attribution": {
+      "srd": false
+    },
+    "gmNotes": "",
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "sort": 0,
@@ -20,12 +27,12 @@
     "compendiumSource": "Item.oPeTRSnfxOYXfINi",
     "duplicateSource": "Item.FRvp8BWMA5EgJPDM",
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.1.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1757962607976,
-    "modifiedTime": 1757962621019,
-    "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+    "modifiedTime": 1798035673954,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "coiTT6utjUXkSOkD",
   "_key": "!items!coiTT6utjUXkSOkD"

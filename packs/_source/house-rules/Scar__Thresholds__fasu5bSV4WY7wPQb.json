@@ -7,34 +7,44 @@
     "description": "<p>@UUID[Compendium.daggerheart-extra-content.useful-journals.JournalEntry.39fmNJ0qCd7XcCtd.JournalEntryPage.Fq64nm1YpDOa8l1q]{Scar Alternative}</p>",
     "resource": null,
     "actions": {},
-    "originItemType": null,
-    "multiclassOrigin": false
+    "attribution": {
+      "srd": false
+    },
+    "gmNotes": "",
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [
     {
       "name": "Scar (Thresholds)",
       "type": "base",
       "system": {
-        "rangeDependence": {
-          "enabled": false,
-          "type": "withinRange",
-          "target": "hostile",
-          "range": "melee"
-        },
+        "rangeDependence": null,
         "changes": [
           {
             "key": "system.damageThresholds.major",
             "value": -2,
             "priority": null,
-            "type": "add"
+            "type": "add",
+            "phase": "initial"
           },
           {
             "key": "system.damageThresholds.severe",
             "value": -2,
             "priority": null,
-            "type": "add"
+            "type": "add",
+            "phase": "initial"
           }
-        ]
+        ],
+        "conditionals": [],
+        "duration": {
+          "description": ""
+        },
+        "stacking": null,
+        "targetDispositions": []
       },
       "_id": "fEFQJ0qRtN768tx8",
       "img": "icons/skills/wounds/injury-pain-body-orange.webp",
@@ -56,12 +66,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.371",
         "systemId": "daggerheart",
-        "systemVersion": "1.1.2",
-        "lastModifiedBy": "YUtlcC1DVzkirPaJ",
-        "modifiedTime": 1759250483416,
-        "createdTime": null
+        "systemVersion": "2.14.1",
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "modifiedTime": 1798035678246,
+        "createdTime": 1798035678246
       },
       "start": null,
       "showIcon": 1,
@@ -79,12 +89,12 @@
     "compendiumSource": "Item.GTUHLnDMjsMhK0ym",
     "duplicateSource": "Item.JFcjQwMNUeW0zwTG",
     "exportSource": null,
-    "coreVersion": "14.363",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.1.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1759085552439,
-    "modifiedTime": 1759085552439,
-    "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+    "modifiedTime": 1798035677762,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "fasu5bSV4WY7wPQb",
   "_key": "!items!fasu5bSV4WY7wPQb"

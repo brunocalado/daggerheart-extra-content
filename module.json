@@ -4,8 +4,8 @@
   "description": "Homebrew for Daggerheart",
   "version": "1.7.2",
   "compatibility": {
-    "minimum": "14",
-    "verified": "14"
+    "minimum": "14.364",
+    "verified": "14.371"
   },
   "relationships": {
     "systems": [
@@ -13,7 +13,8 @@
         "id": "daggerheart",
         "type": "system",
         "compatibility": {
-          "minimum": "2.2.6"
+          "minimum": "2.14.1",
+          "verified": "2.14.1"
         }
       }
     ]

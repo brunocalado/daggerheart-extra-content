@@ -3,7 +3,9 @@
   "type": "subclass",
   "img": "modules/daggerheart-extra-content/assets/classes/mundane/courier.webp",
   "system": {
-    "attribution": {},
+    "attribution": {
+      "srd": false
+    },
     "description": "<p>You know this city the way most people know their own living room — every shortcut, every gap in the fence, every door that's always unlocked at the right time. Years of moving through urban chaos at speed have given you a body that thinks faster than your brain and a instinct for exits that never turns off. You weren't trained for any of this. You just never stopped moving long enough to get caught.</p><p></p>",
     "spellcastingTrait": null,
     "features": [
@@ -22,7 +24,8 @@
     ],
     "featureState": 1,
     "isMulticlass": false,
-    "linkedClass": "Compendium.daggerheart-extra-content.classes.Item.qpl6vRA4pDeiqepk"
+    "linkedClass": "Compendium.daggerheart-extra-content.classes.Item.qpl6vRA4pDeiqepk",
+    "gmNotes": ""
   },
   "effects": [],
   "folder": "Khc1rDFbS9gXpba4",
@@ -35,12 +38,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.6",
+    "systemVersion": "2.14.1",
     "createdTime": 1777321549074,
-    "modifiedTime": 1777382465646,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035681158,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "EGjql3gFSi4wcoYr",
   "sort": 0,

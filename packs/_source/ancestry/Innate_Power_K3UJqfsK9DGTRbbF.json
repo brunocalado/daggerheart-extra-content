@@ -25,7 +25,8 @@
             "value": 1,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -40,17 +41,22 @@
           "amount": null
         },
         "name": "Mark Stress",
-        "range": "self"
+        "range": "self",
+        "areas": []
       }
     },
-    "originItemType": null,
-    "multiclassOrigin": false,
     "featureForm": "reaction",
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
-    }
+      "artist": "",
+      "srd": false
+    },
+    "gmNotes": "",
+    "granter": null,
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "folder": "DqGfWyZ6bkVLOqcw",
@@ -63,12 +69,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1758282321694,
-    "modifiedTime": 1772710896931,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035675694,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "K3UJqfsK9DGTRbbF",
   "sort": 1200000,

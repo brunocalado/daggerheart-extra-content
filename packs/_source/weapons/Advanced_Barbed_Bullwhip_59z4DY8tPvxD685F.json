@@ -4,7 +4,7 @@
   "type": "weapon",
   "img": "icons/weapons/misc/whip-red-yellow.webp",
   "system": {
-    "description": "<p><strong>Grappling:</strong> On a successful attack, you can spend a Hope to temporarily Restrain the target or pull them into Melee range with you.</p><p><br /></p><p><strong>Vicious Rend:</strong> On a successful attack with this weapon, mark 1 Stress to roll its damage with a +1 bonus to Proficiency.</p><p><br /></p><p><strong>Snapping Threat: </strong>As an action, you can mark a Stress to crack your whip menacingly. All adversaries within Very Close range must succeed on a Presence Reaction Roll (11). Those who fail must mark a Stress and cannot willingly move closer to you or attack you with a non-ranged attack during their next turn.</p><p></p>",
+    "description": "<p><strong>Grappling:</strong> On a successful attack, you can spend a Hope to temporarily Restrain the target or pull them into Melee range with you.</p><p><br></p><p><strong>Vicious Rend:</strong> On a successful attack with this weapon, mark 1 Stress to roll its damage with a +1 bonus to Proficiency.</p><p><br></p><p><strong>Snapping Threat: </strong>As an action, you can mark a Stress to crack your whip menacingly. All adversaries within Very Close range must succeed on a Presence Reaction Roll (11). Those who fail must mark a Stress and cannot willingly move closer to you or attack you with a non-ranged attack during their next turn.</p><p></p>",
     "actions": {
       "9S99MR7GcYvs7oj0": {
         "type": "effect",
@@ -20,7 +20,8 @@
             "value": 1,
             "step": null,
             "consumeOnSuccess": false,
-            "itemId": null
+            "itemId": null,
+            "isTag": false
           }
         ],
         "uses": {
@@ -41,43 +42,36 @@
         "originItem": {
           "type": "itemCollection"
         },
-        "triggers": []
+        "triggers": [],
+        "areas": []
       },
       "CVMZZh5BxwtRMDhv": {
         "type": "attack",
         "damage": {
-          "includeBase": true,
-          "parts": [
-            {
-              "resultBased": false,
-              "value": {
-                "custom": {
-                  "enabled": true,
-                  "formula": "1d8"
-                },
-                "multiplier": "prof",
-                "flatMultiplier": 1,
-                "dice": "d6",
-                "bonus": null
+          "main": {
+            "resultBased": false,
+            "value": {
+              "custom": {
+                "enabled": true,
+                "formula": "1d8"
               },
-              "applyTo": "hitPoints",
-              "type": [
-                "physical"
-              ],
-              "base": false,
-              "valueAlt": {
-                "multiplier": "prof",
-                "flatMultiplier": 1,
-                "dice": "d6",
-                "bonus": null,
-                "custom": {
-                  "enabled": false,
-                  "formula": ""
-                }
-              }
-            }
-          ],
-          "direct": false
+              "multiplier": "prof",
+              "flatMultiplier": 1,
+              "dice": "d6",
+              "bonus": null
+            },
+            "applyTo": "hitPoints",
+            "type": [
+              "physical"
+            ],
+            "base": false,
+            "valueAlt": null,
+            "includeBase": true,
+            "direct": false,
+            "itemId": null,
+            "fullRestore": false
+          },
+          "resources": {}
         },
         "range": "veryClose",
         "roll": {
@@ -107,7 +101,8 @@
             "key": "stress",
             "value": 1,
             "step": null,
-            "itemId": null
+            "itemId": null,
+            "isTag": false
           }
         ],
         "uses": {
@@ -132,14 +127,15 @@
         "originItem": {
           "type": "itemCollection"
         },
-        "triggers": []
+        "triggers": [],
+        "areas": []
       },
       "uTuZSipjtl7Ho4cJ": {
         "type": "attack",
         "damage": {
-          "includeBase": false,
-          "parts": [
-            {
+          "main": null,
+          "resources": {
+            "stress": {
               "value": {
                 "custom": {
                   "enabled": true,
@@ -151,22 +147,13 @@
                 "bonus": null
               },
               "applyTo": "stress",
-              "type": [],
               "base": false,
               "resultBased": false,
-              "valueAlt": {
-                "multiplier": "prof",
-                "flatMultiplier": 1,
-                "dice": "d6",
-                "bonus": null,
-                "custom": {
-                  "enabled": false,
-                  "formula": ""
-                }
-              }
+              "valueAlt": null,
+              "itemId": null,
+              "fullRestore": false
             }
-          ],
-          "direct": false
+          }
         },
         "range": "veryClose",
         "roll": {
@@ -196,7 +183,8 @@
             "key": "stress",
             "value": 1,
             "step": null,
-            "itemId": null
+            "itemId": null,
+            "isTag": false
           }
         ],
         "uses": {
@@ -221,15 +209,14 @@
         "originItem": {
           "type": "itemCollection"
         },
-        "triggers": []
+        "triggers": [],
+        "areas": []
       }
     },
-    "attached": [],
     "tier": 3,
     "equipped": false,
     "secondary": false,
     "burden": "oneHanded",
-    "weaponFeatures": [],
     "attack": {
       "name": "Attack",
       "img": "icons/skills/melee/blood-slash-foam-red.webp",
@@ -257,38 +244,39 @@
         "useDefault": false
       },
       "damage": {
-        "parts": [
-          {
-            "value": {
-              "dice": "d8",
-              "bonus": 6,
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "type": [
-              "physical"
-            ],
-            "applyTo": "hitPoints",
-            "resultBased": false,
-            "valueAlt": {
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "dice": "d6",
-              "bonus": null,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "base": false
-          }
-        ],
-        "includeBase": false,
-        "direct": false
+        "main": {
+          "value": {
+            "dice": "d8",
+            "bonus": 6,
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "type": [
+            "physical"
+          ],
+          "applyTo": "hitPoints",
+          "resultBased": false,
+          "valueAlt": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "bonus": null,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "base": false,
+          "includeBase": false,
+          "direct": false,
+          "itemId": null,
+          "fullRestore": false
+        },
+        "resources": {}
       },
       "description": "",
       "chatDisplay": true,
@@ -310,7 +298,8 @@
       "originItem": {
         "type": "itemCollection"
       },
-      "triggers": []
+      "triggers": [],
+      "areas": []
     },
     "rules": {
       "attack": {
@@ -322,8 +311,13 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
-    }
+      "artist": "",
+      "srd": false
+    },
+    "itemFeatures": {},
+    "gmNotes": "",
+    "resource": null,
+    "quantity": 1
   },
   "effects": [],
   "sort": 300000,
@@ -337,12 +331,12 @@
     "compendiumSource": "Item.TVk2olkEwKQUWkkI",
     "duplicateSource": "Item.BHQbteTumQH6JSCM",
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827712435,
-    "modifiedTime": 1772827712435,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035662594,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "59z4DY8tPvxD685F",
   "_key": "!items!59z4DY8tPvxD685F"

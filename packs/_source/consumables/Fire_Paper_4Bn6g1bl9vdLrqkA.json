@@ -4,7 +4,7 @@
   "type": "consumable",
   "img": "icons/tools/laboratory/powder-red.webp",
   "system": {
-    "description": "<p><strong>Fire Paper:</strong> A thin, chemically treated strip of parchment that ignites into a harmless, emerald flame when wrapped around the hilt of a blade. The heat is intense but localized, transferring its flickering energy directly into the steel.<br /><br /><strong>Feature:</strong> You can apply this to a Melee weapon to enchant it for the duration of the Scene. While enchanted, the weapon's damage type becomes Magic instead of Physical, and it deals Fire damage.<br /><br /> </p>",
+    "description": "<p><strong>Fire Paper:</strong> A thin, chemically treated strip of parchment that ignites into a harmless, emerald flame when wrapped around the hilt of a blade. The heat is intense but localized, transferring its flickering energy directly into the steel.<br><br><strong>Feature:</strong> You can apply this to a Melee weapon to enchant it for the duration of the Scene. While enchanted, the weapon's damage type becomes Magic instead of Physical, and it deals Fire damage.<br><br> </p>",
     "quantity": 1,
     "actions": {
       "4wXqHY4XmFr5hhMt": {
@@ -26,7 +26,8 @@
             "value": 1,
             "itemId": "4Bn6g1bl9vdLrqkA",
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -41,16 +42,18 @@
           "amount": null
         },
         "name": "Spend Item",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
     "consumeOnUse": true,
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
-    "destroyOnEmpty": true
+    "gmNotes": ""
   },
   "effects": [],
   "ownership": {
@@ -68,12 +71,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827694627,
-    "modifiedTime": 1773426488705,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035667620,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "4Bn6g1bl9vdLrqkA",
   "sort": 1700000,

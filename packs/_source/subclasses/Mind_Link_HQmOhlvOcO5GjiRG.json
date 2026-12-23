@@ -6,7 +6,8 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
     "description": "<p>Spend 1 Hope to establish a Mind Link with one willing ally you can touch. This link lasts until your next long rest.</p><p>While your <strong>Mind Link</strong> is active, you gain the following benefits:</p><ul><li><p>You and the linked ally can communicate telepathically at any distance.</p></li><li><p>You can use the <strong>Help an Ally</strong> action for your linked ally marking a Stress instead of Hope.</p></li><li><p><strong>Linked Channeling:</strong> When you use a domain card of the Spell type, you can mark a Stress to choose for its range to originate from your linked ally's space instead of your own, as long as you are within Far range of them.</p><p></p><p></p></li></ul><p></p>",
     "resource": null,
@@ -25,7 +26,8 @@
             "value": 1,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -41,7 +43,13 @@
         },
         "name": "Help an Ally",
         "img": "modules/daggerheart-extra-content/assets/classes/psychic-mentalist.webp",
-        "range": ""
+        "range": "",
+        "baseAction": false,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "triggers": [],
+        "areas": []
       },
       "r9LPOUyqiizsWPCe": {
         "type": "effect",
@@ -57,7 +65,8 @@
             "value": 1,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -73,11 +82,21 @@
         },
         "name": "Linked Channeling",
         "img": "modules/daggerheart-extra-content/assets/classes/psychic-mentalist.webp",
-        "range": ""
+        "range": "",
+        "baseAction": false,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "triggers": [],
+        "areas": []
       }
     },
-    "originItemType": null,
-    "multiclassOrigin": false
+    "gmNotes": "",
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "folder": "7IToqwoopFkBwlsE",
@@ -90,12 +109,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.7.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1762953684021,
-    "modifiedTime": 1772710915031,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035681159,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "HQmOhlvOcO5GjiRG",
   "sort": 0,

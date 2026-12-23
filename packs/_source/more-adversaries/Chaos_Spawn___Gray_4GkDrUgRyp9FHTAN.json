@@ -21,7 +21,6 @@
     "type": "skulk",
     "notes": "",
     "difficulty": 12,
-    "hordeHp": 1,
     "damageThresholds": {
       "major": 6,
       "severe": 11
@@ -29,13 +28,11 @@
     "resources": {
       "hitPoints": {
         "value": 0,
-        "max": 5,
-        "isReversed": true
+        "max": 5
       },
       "stress": {
         "value": 0,
-        "max": 3,
-        "isReversed": true
+        "max": 3
       }
     },
     "attack": {
@@ -54,7 +51,7 @@
         "type": "attack",
         "trait": null,
         "difficulty": null,
-        "bonus": 1,
+        "bonus": "1",
         "advState": "neutral",
         "diceRolling": {
           "multiplier": "prof",
@@ -66,38 +63,39 @@
         "useDefault": false
       },
       "damage": {
-        "parts": [
-          {
-            "value": {
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              },
-              "flatMultiplier": 1,
-              "dice": "d8",
-              "bonus": 4,
-              "multiplier": "flat"
+        "main": {
+          "value": {
+            "custom": {
+              "enabled": false,
+              "formula": ""
             },
-            "applyTo": "hitPoints",
-            "type": [
-              "physical"
-            ],
-            "resultBased": false,
-            "valueAlt": {
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "dice": "d6",
-              "bonus": null,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "base": false
-          }
-        ],
-        "includeBase": false,
-        "direct": false
+            "flatMultiplier": 1,
+            "dice": "d8",
+            "bonus": 4,
+            "multiplier": "flat"
+          },
+          "applyTo": "hitPoints",
+          "type": [
+            "physical"
+          ],
+          "resultBased": false,
+          "valueAlt": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "bonus": null,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "base": false,
+          "includeBase": false,
+          "direct": false,
+          "itemId": null,
+          "fullRestore": false
+        },
+        "resources": {}
       },
       "description": "",
       "actionType": "action",
@@ -118,7 +116,8 @@
       "originItem": {
         "type": "itemCollection"
       },
-      "triggers": []
+      "triggers": [],
+      "areas": []
     },
     "experiences": {
       "z6VLv6DXQDXWQ3tL": {
@@ -127,52 +126,17 @@
         "description": ""
       }
     },
-    "bonuses": {
-      "roll": {
-        "attack": {
-          "bonus": 0,
-          "dice": []
-        },
-        "action": {
-          "bonus": 0,
-          "dice": []
-        },
-        "reaction": {
-          "bonus": 0,
-          "dice": []
-        }
-      },
-      "damage": {
-        "physical": {
-          "bonus": 0,
-          "dice": []
-        },
-        "magical": {
-          "bonus": 0,
-          "dice": []
-        }
-      }
-    },
     "motivesAndTactics": "Flank, kite, hex, range/flyers first",
-    "attribution": {},
+    "attribution": {
+      "srd": false
+    },
     "size": "custom",
     "criticalThreshold": 20,
-    "rules": {
-      "conditionImmunities": {
-        "hidden": false,
-        "restrained": false,
-        "vulnerable": false
-      },
-      "damageReduction": {
-        "thresholdImmunities": {
-          "minor": false
-        },
-        "reduceSeverity": {
-          "magical": 0,
-          "physical": 0
-        }
-      }
-    }
+    "advantageSources": [],
+    "disadvantageSources": [],
+    "subTypes": {},
+    "typeData": null,
+    "tags": {}
   },
   "prototypeToken": {
     "name": "Chaos Spawn - Gray",
@@ -358,38 +322,30 @@
               "consumeOnSuccess": false
             },
             "damage": {
-              "parts": [
-                {
-                  "value": {
-                    "custom": {
-                      "enabled": false,
-                      "formula": ""
-                    },
-                    "flatMultiplier": 1,
-                    "dice": "d8",
-                    "bonus": 8,
-                    "multiplier": "flat"
+              "main": {
+                "value": {
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
                   },
-                  "applyTo": "hitPoints",
-                  "type": [
-                    "physical"
-                  ],
-                  "base": false,
-                  "resultBased": false,
-                  "valueAlt": {
-                    "multiplier": "prof",
-                    "flatMultiplier": 1,
-                    "dice": "d6",
-                    "bonus": null,
-                    "custom": {
-                      "enabled": false,
-                      "formula": ""
-                    }
-                  }
-                }
-              ],
-              "includeBase": false,
-              "direct": false
+                  "flatMultiplier": 1,
+                  "dice": "d8",
+                  "bonus": 8,
+                  "multiplier": "flat"
+                },
+                "applyTo": "hitPoints",
+                "type": [
+                  "physical"
+                ],
+                "base": false,
+                "resultBased": false,
+                "valueAlt": null,
+                "includeBase": false,
+                "direct": false,
+                "itemId": null,
+                "fullRestore": false
+              },
+              "resources": {}
             },
             "target": {
               "type": "any",
@@ -423,13 +379,19 @@
             "originItem": {
               "type": "itemCollection"
             },
-            "triggers": []
+            "triggers": [],
+            "areas": []
           }
         },
-        "originItemType": null,
-        "multiclassOrigin": false,
-        "attribution": {},
-        "featureForm": "passive"
+        "attribution": {
+          "srd": false
+        },
+        "featureForm": "passive",
+        "gmNotes": "",
+        "granter": null,
+        "actorResources": [],
+        "pools": [],
+        "variables": []
       },
       "effects": [],
       "folder": null,
@@ -439,12 +401,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.371",
         "systemId": "daggerheart",
-        "systemVersion": "1.5.4",
-        "lastModifiedBy": null,
-        "createdTime": null,
-        "modifiedTime": null
+        "systemVersion": "2.14.1",
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "createdTime": 1798035527090,
+        "modifiedTime": 1798035647418
       },
       "_id": "iBBdRLWzz4rt0uRZ",
       "ownership": {
@@ -491,13 +453,19 @@
             "originItem": {
               "type": "itemCollection"
             },
-            "triggers": []
+            "triggers": [],
+            "areas": []
           }
         },
-        "originItemType": null,
-        "multiclassOrigin": false,
-        "attribution": {},
-        "featureForm": "passive"
+        "attribution": {
+          "srd": false
+        },
+        "featureForm": "passive",
+        "gmNotes": "",
+        "granter": null,
+        "actorResources": [],
+        "pools": [],
+        "variables": []
       },
       "effects": [
         {
@@ -508,20 +476,22 @@
           "_id": "w5VTwlHmUjl8XCQ4",
           "type": "base",
           "system": {
-            "rangeDependence": {
-              "enabled": false,
-              "type": "withinRange",
-              "target": "hostile",
-              "range": "melee"
-            },
+            "rangeDependence": null,
             "changes": [
               {
                 "key": "system.advantageSources",
                 "value": "Attacks made while Hidden",
                 "priority": null,
-                "type": "add"
+                "type": "add",
+                "phase": "initial"
               }
-            ]
+            ],
+            "conditionals": [],
+            "duration": {
+              "description": ""
+            },
+            "stacking": null,
+            "targetDispositions": []
           },
           "disabled": false,
           "duration": {
@@ -541,12 +511,12 @@
             "compendiumSource": null,
             "duplicateSource": null,
             "exportSource": null,
-            "coreVersion": "14.363",
+            "coreVersion": "14.371",
             "systemId": "daggerheart",
-            "systemVersion": "1.5.4",
-            "lastModifiedBy": null,
-            "createdTime": null,
-            "modifiedTime": null
+            "systemVersion": "2.14.1",
+            "lastModifiedBy": "hf70GuynyltazAFd",
+            "createdTime": 1798035527173,
+            "modifiedTime": 1798035647571
           },
           "showIcon": 2,
           "start": null,
@@ -561,12 +531,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.371",
         "systemId": "daggerheart",
-        "systemVersion": "1.5.4",
-        "lastModifiedBy": null,
-        "createdTime": null,
-        "modifiedTime": null
+        "systemVersion": "2.14.1",
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "createdTime": 1798035527091,
+        "modifiedTime": 1798035647418
       },
       "_id": "eeqt9LAaOgZW0scI",
       "ownership": {
@@ -597,8 +567,9 @@
               "consumeOnSuccess": false
             },
             "damage": {
-              "parts": [
-                {
+              "main": null,
+              "resources": {
+                "armor": {
                   "value": {
                     "custom": {
                       "enabled": true,
@@ -612,21 +583,11 @@
                   "applyTo": "armor",
                   "base": false,
                   "resultBased": false,
-                  "valueAlt": {
-                    "multiplier": "prof",
-                    "flatMultiplier": 1,
-                    "dice": "d6",
-                    "bonus": null,
-                    "custom": {
-                      "enabled": false,
-                      "formula": ""
-                    }
-                  },
-                  "type": []
+                  "valueAlt": null,
+                  "itemId": null,
+                  "fullRestore": false
                 }
-              ],
-              "includeBase": false,
-              "direct": false
+              }
             },
             "target": {
               "type": "any",
@@ -640,13 +601,19 @@
             "originItem": {
               "type": "itemCollection"
             },
-            "triggers": []
+            "triggers": [],
+            "areas": []
           }
         },
-        "originItemType": null,
-        "multiclassOrigin": false,
-        "attribution": {},
-        "featureForm": "passive"
+        "attribution": {
+          "srd": false
+        },
+        "featureForm": "passive",
+        "gmNotes": "",
+        "granter": null,
+        "actorResources": [],
+        "pools": [],
+        "variables": []
       },
       "effects": [],
       "folder": null,
@@ -656,12 +623,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.371",
         "systemId": "daggerheart",
-        "systemVersion": "1.5.4",
-        "lastModifiedBy": null,
-        "createdTime": null,
-        "modifiedTime": null
+        "systemVersion": "2.14.1",
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "createdTime": 1798035527093,
+        "modifiedTime": 1798035647419
       },
       "_id": "HiMP2J8xgJrFSNvO",
       "ownership": {
@@ -676,12 +643,12 @@
     "compendiumSource": "Compendium.dh-actor-share.Actors-1.Actor.nCj6CGU6TAeMXFIG",
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "14.363",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.5.4",
+    "systemVersion": "2.14.1",
     "createdTime": 1768997619603,
-    "modifiedTime": 1768997619603,
-    "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+    "modifiedTime": 1798035644689,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "4GkDrUgRyp9FHTAN",
   "sort": 100000,

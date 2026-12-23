@@ -4,14 +4,18 @@
   "type": "loot",
   "img": "icons/tools/hand/lockpicks-steel-grey.webp",
   "system": {
-    "description": "<p>Tinker's Multi-tool: (Utility) This complex device of gears and lenses grants you advantage on rolls to disarm mechanical traps or analyze clockwork mechanisms. After each use, roll the Fear Die. On a result of 8 or higher, the item breaks and becomes unusable until repaired (requires a Work on a Project Downtime Move).<br /><br />[[/fr type=fear]]{Fear}</p>",
+    "description": "<p>Tinker's Multi-tool: (Utility) This complex device of gears and lenses grants you advantage on rolls to disarm mechanical traps or analyze clockwork mechanisms. After each use, roll the Fear Die. On a result of 8 or higher, the item breaks and becomes unusable until repaired (requires a Work on a Project Downtime Move).<br><br>[[/fr type=fear]]{Fear}</p>",
     "quantity": 1,
     "actions": {},
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
-    }
+      "artist": "",
+      "srd": false
+    },
+    "gmNotes": "",
+    "category": null,
+    "categoryData": {}
   },
   "effects": [],
   "sort": 0,
@@ -30,12 +34,12 @@
     "compendiumSource": null,
     "duplicateSource": "Item.KLbfpYKDihTius9p",
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827701479,
-    "modifiedTime": 1773426488974,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035668982,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "KkgJtoOB85O87XD6",
   "_key": "!items!KkgJtoOB85O87XD6"

@@ -5,9 +5,10 @@
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
-    "description": "<p>Small caliber ammunition used for the Pocket Derringer and small hunting rifles. Quiet and low recoil, but ineffective against ballistic protection. </p><p>Price: <br /></p>",
+    "description": "<p>Small caliber ammunition used for the Pocket Derringer and small hunting rifles. Quiet and low recoil, but ineffective against ballistic protection. </p><p>Price: <br></p>",
     "quantity": 1,
     "actions": {
       "Wsz8A8LMaq9381Bb": {
@@ -28,7 +29,8 @@
             "value": 1,
             "itemId": null,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -44,11 +46,12 @@
         },
         "name": "Spend Use",
         "range": "",
-        "_id": "Wsz8A8LMaq9381Bb"
+        "_id": "Wsz8A8LMaq9381Bb",
+        "areas": []
       }
     },
     "consumeOnUse": true,
-    "destroyOnEmpty": true
+    "gmNotes": ""
   },
   "img": "modules/daggerheart-extra-content/assets/modern/ammo.webp",
   "folder": "NBC4KY250a5SOZuU",
@@ -69,12 +72,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1771860641492,
-    "modifiedTime": 1773426489689,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035672322,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!Q3046fAUsVaDehrg"
 }

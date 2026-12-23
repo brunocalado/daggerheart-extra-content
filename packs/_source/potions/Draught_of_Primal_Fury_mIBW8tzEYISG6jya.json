@@ -4,7 +4,7 @@
   "type": "consumable",
   "img": "icons/magic/unholy/hand-claw-fog-green.webp",
   "system": {
-    "description": "<p><strong>Draught of Primal Fury:</strong> A thick, bubbling crimson liquid that smells of iron and raw musk.</p><p><strong>Feature:</strong> When you drink this potion, you gain a +3 bonus to Strength and a -3 penalty to Knowledge and Presence. This effect lasts until your next Rest or until you mark your last Stress slot. While under this effect, you become aggressive, cannot speak, and struggle with complex thoughts. <br /><br /> </p>",
+    "description": "<p><strong>Draught of Primal Fury:</strong> A thick, bubbling crimson liquid that smells of iron and raw musk.</p><p><strong>Feature:</strong> When you drink this potion, you gain a +3 bonus to Strength and a -3 penalty to Knowledge and Presence. This effect lasts until your next Rest or until you mark your last Stress slot. While under this effect, you become aggressive, cannot speak, and struggle with complex thoughts. <br><br> </p>",
     "quantity": 1,
     "actions": {
       "LNY20gJ5nbXNT3N1": {
@@ -26,7 +26,8 @@
             "value": 1,
             "itemId": "wKvU2MhNp1KJHAiu",
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -46,16 +47,18 @@
           "amount": null
         },
         "name": "Spend Item",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
     "consumeOnUse": true,
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
-    "destroyOnEmpty": true
+    "gmNotes": ""
   },
   "effects": [
     {
@@ -66,32 +69,36 @@
       "_id": "JrJKd8qfOPAFFxVF",
       "type": "base",
       "system": {
-        "rangeDependence": {
-          "enabled": false,
-          "type": "withinRange",
-          "target": "hostile",
-          "range": "melee"
-        },
+        "rangeDependence": null,
         "changes": [
           {
             "key": "system.traits.strength.value",
             "value": "+3",
             "priority": null,
-            "type": "add"
+            "type": "add",
+            "phase": "initial"
           },
           {
             "key": "system.traits.presence.value",
             "value": -3,
             "priority": null,
-            "type": "add"
+            "type": "add",
+            "phase": "initial"
           },
           {
             "key": "system.traits.knowledge.value",
             "value": -3,
             "priority": null,
-            "type": "add"
+            "type": "add",
+            "phase": "initial"
           }
-        ]
+        ],
+        "conditionals": [],
+        "duration": {
+          "description": ""
+        },
+        "stacking": null,
+        "targetDispositions": []
       },
       "disabled": true,
       "duration": {
@@ -109,12 +116,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.371",
         "systemId": "daggerheart",
-        "systemVersion": "1.7.2",
-        "lastModifiedBy": null,
-        "createdTime": null,
-        "modifiedTime": null
+        "systemVersion": "2.14.1",
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "createdTime": 1798035667394,
+        "modifiedTime": 1798035667394
       },
       "start": null,
       "showIcon": 1,
@@ -137,12 +144,12 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "14.363",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827706460,
-    "modifiedTime": 1773426488660,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035667227,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "mIBW8tzEYISG6jya",
   "sort": 200000,

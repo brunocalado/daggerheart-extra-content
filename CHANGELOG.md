@@ -1,6 +1,9 @@
 # Unreleased
 
+- [Breaking][Changed] Requires Daggerheart 2.14.1 or later.
 - [Changed] The code license is now GPLv3 instead of MIT.
+- [Fixed] Full damage of Legendary Pistol (Devastation Shot), Legendary Scythe (Mortal Edge), Gargoyle (Ambush) and Dissonant Resonance (Psychic Backlash). Use the refresh button on the sheet to update copies already in your world.
+- [Fixed] The Quaggoth Pack shows and uses its own horde damage (1d4+1) and size.
 
 # 1.7.2
 

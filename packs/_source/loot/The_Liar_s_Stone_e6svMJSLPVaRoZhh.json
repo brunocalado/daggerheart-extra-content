@@ -4,7 +4,7 @@
   "type": "loot",
   "img": "icons/commodities/gems/gem-faceted-teardrop-pink.webp",
   "system": {
-    "description": "<p>The Liar's Stone: (Held) Spend 1 Hope to activate this stone for the duration of the scene. While active, the stone grows warm in your hand whenever anyone within Close range speaks a direct lie. Once a lie is detected, the effect ends and the stone cannot be used again until you complete a Short Rest. It does not detect omissions or cleverly worded truths.<br /><br /><br /> </p>",
+    "description": "<p>The Liar's Stone: (Held) Spend 1 Hope to activate this stone for the duration of the scene. While active, the stone grows warm in your hand whenever anyone within Close range speaks a direct lie. Once a lie is detected, the effect ends and the stone cannot be used again until you complete a Short Rest. It does not detect omissions or cleverly worded truths.<br><br><br> </p>",
     "quantity": 1,
     "actions": {
       "8AaJDWJCDqnIAZQy": {
@@ -26,7 +26,8 @@
             "value": 1,
             "scalable": false,
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -41,14 +42,19 @@
           "amount": null
         },
         "name": "Use The Liar's Stone",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
-    }
+      "artist": "",
+      "srd": false
+    },
+    "gmNotes": "",
+    "category": null,
+    "categoryData": {}
   },
   "effects": [],
   "sort": 0,
@@ -67,12 +73,12 @@
     "compendiumSource": null,
     "duplicateSource": "Item.gDU1P4gIhOLClzIO",
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827701479,
-    "modifiedTime": 1773426489063,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035668984,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "e6svMJSLPVaRoZhh",
   "_key": "!items!e6svMJSLPVaRoZhh"

@@ -7,8 +7,15 @@
     "description": "<p>Describe your Negative Experience here: </p><p></p><p>@UUID[Compendium.daggerheart-extra-content.useful-journals.JournalEntry.39fmNJ0qCd7XcCtd.JournalEntryPage.Fq64nm1YpDOa8l1q]{Scar Alternative}</p>",
     "resource": null,
     "actions": {},
-    "originItemType": null,
-    "multiclassOrigin": false
+    "attribution": {
+      "srd": false
+    },
+    "gmNotes": "",
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": [],
+    "pools": [],
+    "variables": []
   },
   "effects": [],
   "sort": 0,
@@ -21,12 +28,12 @@
     "compendiumSource": "Item.GTUHLnDMjsMhK0ym",
     "duplicateSource": "Item.fasu5bSV4WY7wPQb",
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.1.2",
+    "systemVersion": "2.14.1",
     "createdTime": 1759085552439,
-    "modifiedTime": 1759085552439,
-    "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+    "modifiedTime": 1798035677762,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "UezliAmqqStH4eq4",
   "_key": "!items!UezliAmqqStH4eq4"

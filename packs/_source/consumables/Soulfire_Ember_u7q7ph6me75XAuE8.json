@@ -4,7 +4,7 @@
   "type": "consumable",
   "img": "icons/commodities/gems/pearl-brown-red.webp",
   "system": {
-    "description": "<p>Soulfire Ember: A small, perpetually warm coal that pulses with a rhythmic, golden light, echoing the heartbeat of its bearer. When held, it imparts a sense of profound peace and the courage to meet the end with an unyielding spirit.<br /><br /><strong>Feature:</strong> If you make the Death Move \"Risk It All\" and the result is that your character dies, you may crush this ember as your final act. Doing so allows your character to perform the Blaze of Glory move before they expire.<br /><br />  </p>",
+    "description": "<p>Soulfire Ember: A small, perpetually warm coal that pulses with a rhythmic, golden light, echoing the heartbeat of its bearer. When held, it imparts a sense of profound peace and the courage to meet the end with an unyielding spirit.<br><br><strong>Feature:</strong> If you make the Death Move \"Risk It All\" and the result is that your character dies, you may crush this ember as your final act. Doing so allows your character to perform the Blaze of Glory move before they expire.<br><br>  </p>",
     "quantity": 1,
     "actions": {
       "BQLpcV9i7xT32LQ9": {
@@ -26,7 +26,8 @@
             "value": 1,
             "itemId": "u7q7ph6me75XAuE8",
             "step": null,
-            "consumeOnSuccess": false
+            "consumeOnSuccess": false,
+            "isTag": false
           }
         ],
         "uses": {
@@ -41,16 +42,18 @@
           "amount": null
         },
         "name": "Spend Item",
-        "range": ""
+        "range": "",
+        "areas": []
       }
     },
     "consumeOnUse": true,
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
-      "artist": ""
+      "artist": "",
+      "srd": false
     },
-    "destroyOnEmpty": true
+    "gmNotes": ""
   },
   "effects": [],
   "sort": 1400000,
@@ -69,12 +72,12 @@
     "compendiumSource": null,
     "duplicateSource": "Item.TKRP6IYTLkrxf0BD",
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.9.1",
+    "systemVersion": "2.14.1",
     "createdTime": 1772827694627,
-    "modifiedTime": 1773426488871,
-    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+    "modifiedTime": 1798035667625,
+    "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "u7q7ph6me75XAuE8",
   "_key": "!items!u7q7ph6me75XAuE8"
