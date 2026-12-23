@@ -6,7 +6,8 @@
       "source": "Extra Content Module",
       "page": null,
       "artist": "",
-      "srd": false
+      "srd": false,
+      "campaignFrame": "Modern"
     },
     "description": "A precise electronic countdown device. It can be set to trigger an explosion after a specific duration, allowing for delayed or synchronized detonations without the need for a manual signal.",
     "quantity": 1,
@@ -74,7 +75,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1772712078909,
-    "modifiedTime": 1798035672313,
+    "modifiedTime": 1798036436375,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "25eT3F9UqwLOO5RW",

@@ -134,7 +134,8 @@
     },
     "motivesAndTactics": "Defend territory, Fight to the Last, overwhelm intruders with superior numbers",
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "size": "large",
     "criticalThreshold": 20,
@@ -619,7 +620,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1768997619603,
-    "modifiedTime": 1798035644715,
+    "modifiedTime": 1798036426338,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "sort": 100000,

@@ -4,7 +4,8 @@
   "img": "icons/skills/social/intimidation-impressing.webp",
   "system": {
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "description": "<p>You gain +1 permanently to your Evasion. Additionally, when you are Vulnerable, you may spend 1 Hope to immediately clear the condition and gain +2 to your next roll.</p><p></p>",
     "resource": null,
@@ -26,7 +27,7 @@
           {
             "key": "system.evasion",
             "type": "add",
-            "value": "1",
+            "value": 1,
             "phase": "initial"
           }
         ],
@@ -84,7 +85,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1777318152937,
-    "modifiedTime": 1798035681166,
+    "modifiedTime": 1798036441215,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "XAYgHiS3iJ0ZO5eA",

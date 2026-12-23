@@ -7,7 +7,8 @@
       "source": "Extra Content Module",
       "page": null,
       "artist": "",
-      "srd": false
+      "srd": false,
+      "campaignFrame": "Modern"
     },
     "description": "<p>Wrap around the wound and apply mechanical pressure to heal 1 Hit Point.</p><p>A specialized pressure dressing equipped with a built-in bar to apply direct mechanical pressure to a severe bleed.  </p>",
     "quantity": 1,
@@ -113,7 +114,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1771880466823,
-    "modifiedTime": 1798035672326,
+    "modifiedTime": 1798036436395,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "VAlSlh9PWnJUv2nm",

@@ -4,7 +4,8 @@
   "img": "modules/daggerheart-extra-content/assets/classes/mundane/mundane.webp",
   "system": {
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "description": "<p>You don't have magic. You don't have training. You don't have a destiny, a prophecy, or a mysterious past that explains why you're here. You have a job, a phone with a cracked screen, a vague memory of where you left your keys, and somehow that has to be enough. The world around you operates on rules you didn't study and powers you can't explain, and yet here you are — still standing, still thinking, still finding ways to make yourself useful in situations that were absolutely not designed for someone like you. Not because you're special. Because you refuse to be irrelevant.</p><p></p><p></p><h3>Survivor</h3><p>Agility +1, Strength +1, Finesse +0, Instinct +2, Presence -1, Knowledge +0</p><p></p><h3>People Expert</h3><p>Agility +0, Strength -1, Finesse +0, Instinct +1, Presence +2, Knowledge +1</p><p></p><h3>The Burnout</h3><p>Agility +0, Strength +2, Finesse -1, Instinct +1, Presence +0, Knowledge +1</p><p></p><h3>The Theorist</h3><p>Agility +0, Strength -1, Finesse +0, Instinct +1, Presence +0, Knowledge +2</p><p></p><h3>The Hypochondriac</h3><p>Agility +0, Strength -1, Finesse +1, Instinct +2, Presence +0, Knowledge +1</p><p></p><h3>The Courier</h3><p>Agility +2, Strength +0, Finesse +1, Instinct +1, Presence -1, Knowledge +0</p><p></p><p></p><p></p>",
     "domains": [
@@ -78,7 +79,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1777317944450,
-    "modifiedTime": 1798035678853,
+    "modifiedTime": 1798036439620,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "qpl6vRA4pDeiqepk",

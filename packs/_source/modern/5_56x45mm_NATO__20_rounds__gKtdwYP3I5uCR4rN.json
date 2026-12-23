@@ -6,7 +6,8 @@
       "source": "Extra Content Module",
       "page": null,
       "artist": "",
-      "srd": false
+      "srd": false,
+      "campaignFrame": "Modern"
     },
     "description": "<p>Military-grade rifle ammunition used for the Assault Rifle. Balanced for high velocity and accuracy at medium to long ranges. </p><p>Price: </p>",
     "quantity": 1,
@@ -76,7 +77,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1771860641492,
-    "modifiedTime": 1798035672330,
+    "modifiedTime": 1798036436403,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!gKtdwYP3I5uCR4rN"

@@ -6,7 +6,8 @@
       "source": "Extra Content Module",
       "page": null,
       "artist": "",
-      "srd": false
+      "srd": false,
+      "campaignFrame": "Modern"
     },
     "description": "A sensor that projects a narrow infrared beam. It triggers the connected ordnance when the beam is broken by movement, making it ideal for securing doorways or narrow paths.",
     "quantity": 1,
@@ -74,7 +75,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1772712081559,
-    "modifiedTime": 1798035672334,
+    "modifiedTime": 1798036436405,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "o3jMUJIXBxuRWrr1",

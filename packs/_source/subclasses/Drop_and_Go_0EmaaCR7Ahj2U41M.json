@@ -4,7 +4,8 @@
   "img": "icons/magic/movement/trail-streak-impact-blue.webp",
   "system": {
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "description": "<p>You are used to getting something from point A to point B without anyone noticing. Once per scene, you may move to any ally within Close range and pass them an item, clear 1 of their Stress, or give them a Hope — all without need to make an action roll or drawing attention to yourself. Describe how you slip through unnoticed.</p>",
     "resource": null,
@@ -31,7 +32,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1777321768724,
-    "modifiedTime": 1798035681148,
+    "modifiedTime": 1798036441212,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "0EmaaCR7Ahj2U41M",

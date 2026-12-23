@@ -7,7 +7,8 @@
       "source": "Extra Content Module",
       "page": null,
       "artist": "",
-      "srd": false
+      "srd": false,
+      "campaignFrame": "Modern"
     },
     "description": "<p>Crush the ampoule and inhale the vapors to clear 1 Stress.</p><p>A glass ampoule that, when crushed and inhaled, triggers an acute respiratory reflex, snapping the soldier out of shock or extreme exhaustion.  </p>",
     "quantity": 1,
@@ -113,7 +114,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1771880466823,
-    "modifiedTime": 1798035672340,
+    "modifiedTime": 1798036436410,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "x5vkwKVSIpMDs9K0",

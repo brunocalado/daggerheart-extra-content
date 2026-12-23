@@ -133,7 +133,8 @@
     },
     "motivesAndTactics": "ambush, blend in, capture prey, deceive",
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "size": "custom",
     "criticalThreshold": 20,
@@ -782,7 +783,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1768997619603,
-    "modifiedTime": 1798035644726,
+    "modifiedTime": 1798036426526,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "Uu7RvfCQnjz6CNhI",

@@ -4,7 +4,8 @@
   "img": "icons/containers/bags/case-simple-leather-brown.webp",
   "system": {
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "description": "<p>Useless currency, cards that work nowhere, and a photo of someone important.</p>",
     "quantity": 1,
@@ -28,7 +29,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1777382402675,
-    "modifiedTime": 1798035678847,
+    "modifiedTime": 1798036439619,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "9AjEkCq9HcDhXGWn",

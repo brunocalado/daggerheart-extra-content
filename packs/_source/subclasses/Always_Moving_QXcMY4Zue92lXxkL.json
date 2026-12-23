@@ -4,7 +4,8 @@
   "img": "icons/skills/movement/figure-running-gray.webp",
   "system": {
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "description": "<p>You have spent years navigating chaos on the move, and your body knows how to stay ahead of trouble. Once per rest, you may move up to Far range without making a roll, even in dangerous situations. No action is required and no consequence is triggered by the movement itself.</p>",
     "resource": null,
@@ -60,7 +61,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1777321646340,
-    "modifiedTime": 1798035681161,
+    "modifiedTime": 1798036441215,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "QXcMY4Zue92lXxkL",

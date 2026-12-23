@@ -6,7 +6,8 @@
       "source": "Extra Content Module",
       "page": null,
       "artist": "",
-      "srd": false
+      "srd": false,
+      "campaignFrame": "Modern"
     },
     "description": "<p>A semi-automatic revolving grenade launcher. It allows for rapid suppression of an area with high-explosive or fragmentation rounds.</p><p>Capacity: 6 Uses.</p><p><strong>Splash: On a success, deal damage to the target and all others within Very Close range.</strong></p>",
     "actions": {},
@@ -133,7 +134,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1771859328293,
-    "modifiedTime": 1798035672321,
+    "modifiedTime": 1798036436389,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!LQ6IIGTXgAwsRel7"

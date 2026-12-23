@@ -1,6 +1,7 @@
 # Unreleased
 
 - [Breaking][Changed] Requires Daggerheart 2.14.1 or later.
+- [Added] Attribution on every item and adversary, and a "Modern" campaign frame to filter modern items.
 - [Changed] The code license is now GPLv3 instead of MIT.
 - [Fixed] Full damage of Legendary Pistol (Devastation Shot), Legendary Scythe (Mortal Edge), Gargoyle (Ambush) and Dissonant Resonance (Psychic Backlash). Use the refresh button on the sheet to update copies already in your world.
 - [Fixed] The Quaggoth Pack shows and uses its own horde damage (1d4+1) and size.
@@ -9,6 +10,7 @@
 - [Fixed] Permanent Evasion bonuses of Silk-Lined Vestments and Nothing Shakes Me now apply on their own.
 - [Fixed] Hovering Blades recovers on a long rest and its bonus follows your tier.
 - [Fixed] Behir's Bite and Swallow applies the Restrained condition; wrong creature names in 13 adversaries.
+- [Fixed] The Browser Settings button of the Compendium Browser failed while this module was active.
 
 # 1.7.2
 

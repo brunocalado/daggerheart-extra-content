@@ -134,7 +134,8 @@
     },
     "motivesAndTactics": "Miss cues, play coy, make it awkward, seek validation, avoid confrontation",
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "size": "custom",
     "criticalThreshold": 20,
@@ -453,7 +454,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1768997619603,
-    "modifiedTime": 1798035644684,
+    "modifiedTime": 1798036426277,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!actors!3wZn34orKgheuXnE"

@@ -8,7 +8,8 @@
     "resource": null,
     "actions": {},
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "gmNotes": "",
     "granter": null,
@@ -85,7 +86,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1757962607976,
-    "modifiedTime": 1798035673953,
+    "modifiedTime": 1798036437902,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "MW03vlf372PB9cJA",

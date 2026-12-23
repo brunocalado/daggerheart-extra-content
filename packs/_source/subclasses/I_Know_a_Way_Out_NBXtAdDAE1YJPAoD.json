@@ -4,7 +4,8 @@
   "img": "icons/skills/movement/feet-bladed-boots-fire.webp",
   "system": {
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "description": "<p>You always find the exit. Once per session, when you and your allies are cornered, trapped, or surrounded with no clear escape, you may declare that you already scouted a way out. Describe the route. The entire group escapes the situation without rolls or consequences. The GM may introduce a complication after the escape, but the escape itself succeeds automatically.</p>",
     "resource": null,
@@ -31,7 +32,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1777321825855,
-    "modifiedTime": 1798035681161,
+    "modifiedTime": 1798036441214,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "NBXtAdDAE1YJPAoD",

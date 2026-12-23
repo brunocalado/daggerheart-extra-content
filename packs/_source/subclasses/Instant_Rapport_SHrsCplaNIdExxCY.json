@@ -4,7 +4,8 @@
   "img": "icons/skills/social/wave-halt-stop.webp",
   "system": {
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "description": "<p>When you spend at least 1 minute in conversation with someone and make a Presence Roll, you may choose one additional result on a success: the target NPC treats you as a trusted acquaintance for the next hour, granting you advantage on social interaction rolls with them during that time.</p>",
     "resource": null,
@@ -31,7 +32,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1777318852266,
-    "modifiedTime": 1798035681162,
+    "modifiedTime": 1798036441215,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "SHrsCplaNIdExxCY",

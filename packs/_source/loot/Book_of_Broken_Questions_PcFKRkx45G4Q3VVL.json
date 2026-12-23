@@ -4,7 +4,8 @@
   "img": "icons/sundries/books/book-eye-purple.webp",
   "system": {
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "description": "<p>Appearance: Grimoire / Tome</p><p>Description: A leather-bound journal with jagged, torn pages that seem to stitch themselves back together when closed. The ink inside bleeds and rearranges itself, forming half-written answers to questions that haven't been asked yet.</p><p>You must have: @UUID[Compendium.daggerheart.domains.Item.K8oFepK24UVsAX8B]{Divination}</p><p>When you cast the Divination spell, you may choose to ask up to 2 \"yes or no\" questions about the same subject or event, instead of the standard single question. Both questions must be asked during the same scene and share the exact same focus (e.g., \"the ritual\", \"this person\", \"this decision\"). The Hope cost remains 3 Hope.</p>",
     "quantity": 1,
@@ -34,7 +35,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1781292219981,
-    "modifiedTime": 1798035668982,
+    "modifiedTime": 1798036434280,
     "lastModifiedBy": "hf70GuynyltazAFd",
     "exportSource": null,
     "compendiumSource": null,

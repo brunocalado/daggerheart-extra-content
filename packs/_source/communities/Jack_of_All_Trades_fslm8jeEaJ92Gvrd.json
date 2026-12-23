@@ -5,7 +5,8 @@
   "img": "icons/tools/hand/hammer-simple-stone.webp",
   "system": {
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "description": "<p>You have a knack for picking up bits of knowledge and technique from various walks of life. Once per rest, when you make a roll for a task, you may mark a Stress to gain Advantage on that roll.</p>",
     "resource": null,
@@ -72,7 +73,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1777465854740,
-    "modifiedTime": 1798035676697,
+    "modifiedTime": 1798036438773,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!fslm8jeEaJ92Gvrd"

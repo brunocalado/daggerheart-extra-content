@@ -4,7 +4,8 @@
   "img": "modules/daggerheart-extra-content/assets/classes/mundane/survivor.webp",
   "system": {
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "description": "<p>Some people freeze when everything falls apart. You don't. Whether it's years of hard-won experience, a stubborn refusal to give up, or simply the fact that you've already hit rock bottom before and climbed back out, you have a knack for staying functional when everything around you stops making sense. You're not a fighter, not a healer, not a strategist — you're just someone who keeps moving when others can't, turning whatever is at hand into exactly what the moment needs.</p><p></p>",
     "spellcastingTrait": null,
@@ -42,7 +43,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1777318075640,
-    "modifiedTime": 1798035681168,
+    "modifiedTime": 1798036441217,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "dV0Mlv4DWdBaaaQR",

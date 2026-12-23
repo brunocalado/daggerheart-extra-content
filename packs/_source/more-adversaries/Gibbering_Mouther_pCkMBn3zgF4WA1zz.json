@@ -135,7 +135,8 @@
     "motivesAndTactics": "Climb, feed, scare",
     "size": "medium",
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "criticalThreshold": 20,
     "advantageSources": [],
@@ -722,7 +723,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1768997619603,
-    "modifiedTime": 1798035644770,
+    "modifiedTime": 1798036426537,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "sort": 200000,

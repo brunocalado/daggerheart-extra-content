@@ -6,7 +6,15 @@
  * it under the terms of the GNU General Public License version 3.
  */
 
+import { ATTRIBUTION_SOURCE, MODULE_ID } from "./constants.js";
+
 Hooks.on('init', () => {
+
+  // Lists our source under its own group in the attribution dialog and the Compendium Browser.
+  CONFIG.DH.GENERAL.attributionSources[MODULE_ID] = {
+    label: "Daggerheart - Extra Content",
+    values: [{ label: ATTRIBUTION_SOURCE }]
+  };
 
   // Scattershot
   CONFIG.DH.ITEM.weaponFeatures.scattershot = { 

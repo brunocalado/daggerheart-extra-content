@@ -103,7 +103,10 @@
       },
       "levelups": {}
     },
-    "companion": null
+    "companion": null,
+    "attribution": {
+      "source": "Extra Content Module"
+    }
   },
   "prototypeToken": {
     "name": "Arkady Menshikov",
@@ -1905,7 +1908,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1771968430592,
-    "modifiedTime": 1798035655230,
+    "modifiedTime": 1798036479732,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!actors!IIOCvXWeu4zFxPtk"

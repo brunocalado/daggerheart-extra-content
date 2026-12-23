@@ -93,7 +93,8 @@
       "source": "Extra Content Module",
       "page": null,
       "artist": "",
-      "srd": false
+      "srd": false,
+      "campaignFrame": "Modern"
     },
     "actions": {},
     "equipped": false,
@@ -138,7 +139,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1770063830500,
-    "modifiedTime": 1798036275870,
+    "modifiedTime": 1798036436411,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "xi2wck9nCiCgsNY2",

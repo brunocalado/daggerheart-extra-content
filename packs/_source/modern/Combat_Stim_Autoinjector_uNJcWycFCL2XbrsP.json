@@ -7,7 +7,8 @@
       "source": "Extra Content Module",
       "page": null,
       "artist": "",
-      "srd": false
+      "srd": false,
+      "campaignFrame": "Modern"
     },
     "description": "<p>Inject into a large muscle group to heal 2-4 Hit Point.</p><p>A pre-filled syringe containing a mix of potent analgesics and tranexamic acid to stabilize trauma and mask extreme pain.  </p>",
     "quantity": 1,
@@ -113,7 +114,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1771880466823,
-    "modifiedTime": 1798035672338,
+    "modifiedTime": 1798036436408,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "uNJcWycFCL2XbrsP",

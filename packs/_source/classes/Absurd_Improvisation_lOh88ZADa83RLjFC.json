@@ -4,7 +4,8 @@
   "img": "icons/commodities/tech/wire-spliced.webp",
   "system": {
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "description": "<p>Spend 3 Hope. You do something that absolutely should not work — but it does, because no one told you it wouldn't. Describe a creative, entirely improvised action using materials at hand (a belt used as a tourniquet, alcohol as a disinfectant, duct-taping a broken part back together, bluffing your way through with technical jargon). <br></p><p>The GM must treat the action as automatically successful, without a roll, once per long rest.</p>",
     "resource": null,
@@ -70,7 +71,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1777317963027,
-    "modifiedTime": 1798035678852,
+    "modifiedTime": 1798036439620,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "lOh88ZADa83RLjFC",

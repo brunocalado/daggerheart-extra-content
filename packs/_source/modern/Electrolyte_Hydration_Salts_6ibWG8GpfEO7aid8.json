@@ -7,7 +7,8 @@
       "source": "Extra Content Module",
       "page": null,
       "artist": "",
-      "srd": false
+      "srd": false,
+      "campaignFrame": "Modern"
     },
     "description": "<p>Dissolve in water and consume to clear 1 Stress and gain Advantage on your next Strength or Agility roll.</p><p>Medical-grade mineral salts and glucose. Restores hydration and prevents physical exhaustion in harsh environments.  </p>",
     "quantity": 1,
@@ -113,7 +114,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1771880466823,
-    "modifiedTime": 1798035672315,
+    "modifiedTime": 1798036436376,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "6ibWG8GpfEO7aid8",

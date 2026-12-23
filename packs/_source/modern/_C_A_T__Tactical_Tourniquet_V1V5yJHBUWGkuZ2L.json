@@ -7,7 +7,8 @@
       "source": "Extra Content Module",
       "page": null,
       "artist": "",
-      "srd": false
+      "srd": false,
+      "campaignFrame": "Modern"
     },
     "description": "<p>Secure and tighten around a bleeding limb to heal 1 Hit Point.</p><p>A windlass-based system used to completely occlude blood flow to a limb following catastrophic trauma.  </p>",
     "quantity": 1,
@@ -113,7 +114,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1771880466823,
-    "modifiedTime": 1798035672326,
+    "modifiedTime": 1798036436395,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "V1V5yJHBUWGkuZ2L",

@@ -4,7 +4,8 @@
   "img": "modules/daggerheart-extra-content/assets/classes/mundane/hypochondriac.webp",
   "system": {
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "description": "<p>You have spent an embarrassing amount of time convinced you were dying. The headache that was definitely a tumor, the fatigue that was clearly something serious, the mole you photographed and sent to three different doctors. What nobody expected — least of all you — is that all that obsessive research actually stuck. You know more about the human body, disease, poison, and injury than most people with actual medical degrees. You just also happen to be absolutely terrified of all of it.</p><p></p>",
     "spellcastingTrait": "knowledge",
@@ -42,7 +43,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1777320898511,
-    "modifiedTime": 1798035681170,
+    "modifiedTime": 1798036441217,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "kVYCJoRDANYRUDFB",

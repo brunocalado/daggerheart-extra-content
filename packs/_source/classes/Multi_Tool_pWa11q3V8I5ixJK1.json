@@ -4,7 +4,8 @@
   "img": "icons/tools/hand/lockpicks-steel-grey.webp",
   "system": {
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "description": "<p>A pocket knife with twelve functions you've never fully figured out.</p>",
     "quantity": 1,
@@ -28,7 +29,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1777382245053,
-    "modifiedTime": 1798035678853,
+    "modifiedTime": 1798036439620,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "pWa11q3V8I5ixJK1",

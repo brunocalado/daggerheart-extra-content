@@ -6,7 +6,8 @@
   "img": "modules/daggerheart-extra-content/assets/adversaries/Wraith-of-the-Grave.webp?1763067160993",
   "system": {
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "description": "<p>A spiteful apparition given form by pure, unending hatred, this wraith is supernaturally bound to the mortal world by its obsessive need to exact retribution on those who wronged it.</p>",
     "resistance": {
@@ -966,7 +967,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1768997619603,
-    "modifiedTime": 1798035644785,
+    "modifiedTime": 1798036426540,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!actors!vIg8wrnxr9VvbTmu"

@@ -129,7 +129,8 @@
     },
     "motivesAndTactics": "Detonate, Eradicate, Stalk, Ambush, Isolate",
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "size": "custom",
     "criticalThreshold": 20,
@@ -472,7 +473,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1768997619603,
-    "modifiedTime": 1798035644774,
+    "modifiedTime": 1798036426539,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!actors!sKqhR4Gzsc953DBq"

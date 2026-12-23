@@ -4,7 +4,8 @@
   "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
   "system": {
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "description": "<p>When you are both Vulnerable and have marked 2 or more Hit Points, you enter a state of absolute detachment. While in this state, once per scene you may automatically succeed on one action roll without rolling — simply describe what you do and it happens. You've stopped fearing failure because you've already accepted the worst. This state ends when you clear all your Stress or all your Hit Points.</p>",
     "resource": null,
@@ -31,7 +32,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1777320639468,
-    "modifiedTime": 1798035681169,
+    "modifiedTime": 1798036441217,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "gadzg7Nic9SbHppw",

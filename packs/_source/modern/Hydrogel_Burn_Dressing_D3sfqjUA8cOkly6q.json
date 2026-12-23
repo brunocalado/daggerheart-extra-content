@@ -7,7 +7,8 @@
       "source": "Extra Content Module",
       "page": null,
       "artist": "",
-      "srd": false
+      "srd": false,
+      "campaignFrame": "Modern"
     },
     "description": "<p>Apply to the affected area to heal 2 Hit Point.</p><p>A sterile, cooling gel-soaked pad used to treat high-degree thermal burns from explosives or incendiary devices.  </p>",
     "quantity": 1,
@@ -113,7 +114,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1771880466823,
-    "modifiedTime": 1798035672318,
+    "modifiedTime": 1798036436377,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "D3sfqjUA8cOkly6q",

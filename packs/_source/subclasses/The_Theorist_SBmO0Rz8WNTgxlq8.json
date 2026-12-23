@@ -4,7 +4,8 @@
   "img": "modules/daggerheart-extra-content/assets/classes/mundane/theorist.webp",
   "system": {
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "description": "<p>You have always been the person in the room who says \"I knew this was going to happen\" — and the infuriating part is that you're usually right. Your mind runs constantly, pulling threads from everything you've ever read, watched, or overheard, assembling them into patterns no one else bothered to look for. In a world full of chaos and unknowns, that habit of thinking three steps ahead isn't just an annoying personality trait anymore. It might be the only thing keeping everyone alive.</p><p></p>",
     "spellcastingTrait": "knowledge",
@@ -42,7 +43,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1777320079223,
-    "modifiedTime": 1798035681162,
+    "modifiedTime": 1798036441215,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "SBmO0Rz8WNTgxlq8",

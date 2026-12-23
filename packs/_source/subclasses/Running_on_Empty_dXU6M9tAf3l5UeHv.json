@@ -4,7 +4,8 @@
   "img": "icons/skills/melee/maneuver-sword-katana-yellow.webp",
   "system": {
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "description": "<p>When you mark your last Stress slot and become Vulnerable, you don't just survive it — you push through. Immediately gain 3 Hope and your next action roll will have advantage, regardless of the circumstances. Once this triggers, it can't trigger again until you make a rest.</p>",
     "resource": null,
@@ -31,7 +32,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1777320571320,
-    "modifiedTime": 1798035681169,
+    "modifiedTime": 1798036441217,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "dXU6M9tAf3l5UeHv",

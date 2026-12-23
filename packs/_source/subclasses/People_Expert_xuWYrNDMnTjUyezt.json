@@ -4,7 +4,8 @@
   "img": "modules/daggerheart-extra-content/assets/classes/mundane/people-expert.webp",
   "system": {
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "description": "<p>You have spent your entire life surrounded by people, and at some point you stopped just talking to them and started reading them. The way someone pauses before answering, the word they chose instead of the obvious one, the smile that doesn't quite reach their eyes — you notice all of it. You're not manipulative, necessarily. You just understand people better than they understand themselves, and that turns out to be one of the most useful things a person can be in any situation, in any world.</p><p></p>",
     "spellcastingTrait": "presence",
@@ -42,7 +43,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1777318643184,
-    "modifiedTime": 1798035681174,
+    "modifiedTime": 1798036441219,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "xuWYrNDMnTjUyezt",

@@ -4,7 +4,8 @@
   "img": "modules/daggerheart-extra-content/assets/classes/mundane/courier.webp",
   "system": {
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "description": "<p>You know this city the way most people know their own living room — every shortcut, every gap in the fence, every door that's always unlocked at the right time. Years of moving through urban chaos at speed have given you a body that thinks faster than your brain and a instinct for exits that never turns off. You weren't trained for any of this. You just never stopped moving long enough to get caught.</p><p></p>",
     "spellcastingTrait": null,
@@ -42,7 +43,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1777321549074,
-    "modifiedTime": 1798035681158,
+    "modifiedTime": 1798036441214,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "EGjql3gFSi4wcoYr",

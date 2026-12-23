@@ -6,7 +6,8 @@
       "source": "Extra Content Module",
       "page": null,
       "artist": "",
-      "srd": false
+      "srd": false,
+      "campaignFrame": "Modern"
     },
     "description": "<p>Heavy rifle ammunition used for High-Precision Sniper, Heavy Battle Rifle, and Semi-Auto Hunting Rifle. Excellent penetration and long-range stability. </p><p>Price: </p>",
     "quantity": 1,
@@ -76,7 +77,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1771860641492,
-    "modifiedTime": 1798035672313,
+    "modifiedTime": 1798036436374,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!11QdrkhMqJmHanSE"

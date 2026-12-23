@@ -103,7 +103,10 @@
       },
       "levelups": {}
     },
-    "companion": null
+    "companion": null,
+    "attribution": {
+      "source": "Extra Content Module"
+    }
   },
   "prototypeToken": {
     "name": "Sloane MacCready",
@@ -1828,7 +1831,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1771968430592,
-    "modifiedTime": 1798035655239,
+    "modifiedTime": 1798036479741,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!actors!pwTj5MY6FXlLxCJP"

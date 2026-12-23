@@ -4,7 +4,8 @@
   "img": "icons/magic/life/heart-shadow-red.webp",
   "system": {
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "description": "<p>You have read every symptom article, watched every medical documentary, and memorized more first aid procedures than most trained professionals. Once per rest, you may examining a creature. Ask the GM one of the following questions and receive an honest answer:</p><p>- *\"What is the most serious threat to this person's health right now?\"*</p><p>- *\"What would make this creature's condition worse?\"*</p><p>- *\"Is this creature carrying a disease, poison, or hidden condition?\"*</p><p>After asking your question, gain advantage on your next roll directly related to that creature's condition.</p>",
     "resource": null,
@@ -60,7 +61,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1777321140482,
-    "modifiedTime": 1798035681157,
+    "modifiedTime": 1798036441214,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "A5IIqDd0EzgfYZFw",

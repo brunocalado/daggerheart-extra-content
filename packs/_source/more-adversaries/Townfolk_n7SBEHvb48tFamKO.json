@@ -129,7 +129,8 @@
     },
     "motivesAndTactics": "Protect family, share gossip, avoid trouble, negotiate.",
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "size": "custom",
     "criticalThreshold": 20,
@@ -531,7 +532,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1768997619603,
-    "modifiedTime": 1798035644739,
+    "modifiedTime": 1798036426535,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "sort": 100000,

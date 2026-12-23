@@ -4,7 +4,8 @@
   "img": "icons/equipment/head/helm-barbute-brass-steel.webp",
   "system": {
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "description": "<p>Appearance: Headwear</p><p>Description: A polished, brass-trimmed helm lined with strange, glowing copper filaments that pulse whenever magical energy is nearby. It softly whirs with the sound of microscopic gears spinning, constantly analyzing the chaotic probabilities of the battlefield.</p><p>You must have: @UUID[Compendium.daggerheart.domains.Item.o62i0QdbUDIiAhSq]{Unleash Chaos}</p><p>When you roll damage for your Unleash Chaos domain card, you may reroll a number of damage dice up to your Proficiency. You must accept the new results.</p>",
     "quantity": 1,
@@ -34,7 +35,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1781291471792,
-    "modifiedTime": 1798035668981,
+    "modifiedTime": 1798036434280,
     "lastModifiedBy": "hf70GuynyltazAFd",
     "exportSource": null,
     "compendiumSource": null,

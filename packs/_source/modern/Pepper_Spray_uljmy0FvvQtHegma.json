@@ -6,7 +6,8 @@
       "source": "Extra Content Module",
       "page": null,
       "artist": "",
-      "srd": false
+      "srd": false,
+      "campaignFrame": "Modern"
     },
     "description": "<p>A small pressurized canister. While it deals almost no physical damage, the chemical irritation incapacitates the target's vision and breathing.</p><p>The target must spend an action to make a successful Strength Roll (Difficulty 15) to end Vulnerable and Restrained conditions.</p><p>Capacity: 1 Uses.</p><p><strong>Stun: On a success, the target becomes temporarily Vulnerable and Restrained.</strong></p>",
     "actions": {
@@ -186,7 +187,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1771859328293,
-    "modifiedTime": 1798035672339,
+    "modifiedTime": 1798036436409,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!uljmy0FvvQtHegma"

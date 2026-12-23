@@ -6,7 +6,8 @@
       "source": "Extra Content Module",
       "page": null,
       "artist": "",
-      "srd": false
+      "srd": false,
+      "campaignFrame": "Modern"
     },
     "description": "<p>A shoulder-fired anti-tank rocket launcher. In a modern setting, the raw explosive power is enough to vaporize infantry and disable armored vehicles.</p><p>Capacity: 1 Use.</p><p><strong>Splash: On a success, deal damage to the target and all others within Very Close range.</strong></p>",
     "actions": {},
@@ -133,7 +134,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1771859328293,
-    "modifiedTime": 1798035672314,
+    "modifiedTime": 1798036436375,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!48HZ0VYoiVQLzS7E"

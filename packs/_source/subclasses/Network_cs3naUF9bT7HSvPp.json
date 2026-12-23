@@ -4,7 +4,8 @@
   "img": "icons/skills/social/diplomacy-unity-alliance.webp",
   "system": {
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "description": "<p>Once per session, you may declare that you know someone in this city or region — a contact from your past (or one invented on the spot). Work with the GM to define who this person is and what they can offer. This contact always has at least one useful piece of information or one small favor available.</p>",
     "resource": null,
@@ -60,7 +61,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1777318835365,
-    "modifiedTime": 1798035681168,
+    "modifiedTime": 1798036441216,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "cs3naUF9bT7HSvPp",

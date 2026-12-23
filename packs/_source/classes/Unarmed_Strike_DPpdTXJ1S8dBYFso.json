@@ -4,7 +4,8 @@
   "img": "icons/skills/melee/unarmed-punch-fist-yellow-red.webp",
   "system": {
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "description": "",
     "actions": {},
@@ -123,7 +124,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1777382018275,
-    "modifiedTime": 1798035678848,
+    "modifiedTime": 1798036439619,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "DPpdTXJ1S8dBYFso",

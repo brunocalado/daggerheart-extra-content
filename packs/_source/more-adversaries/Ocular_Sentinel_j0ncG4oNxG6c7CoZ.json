@@ -138,7 +138,8 @@
     },
     "motivesAndTactics": "Observe, corrupt, unravel minds, dominate",
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "size": "custom",
     "criticalThreshold": 20,
@@ -1074,7 +1075,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1768997619603,
-    "modifiedTime": 1798035644738,
+    "modifiedTime": 1798036426534,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "j0ncG4oNxG6c7CoZ",

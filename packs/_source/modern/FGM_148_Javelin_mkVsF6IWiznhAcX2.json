@@ -6,7 +6,8 @@
       "source": "Extra Content Module",
       "page": null,
       "artist": "",
-      "srd": false
+      "srd": false,
+      "campaignFrame": "Modern"
     },
     "description": "<p>A sophisticated man-portable guided missile system. It uses advanced thermal imaging to track targets, making it almost impossible to dodge once a lock is achieved. Its damage is catastrophic against any target.</p><p>Capacity: 1 Use.</p><p><strong>Fire-and-Forget: Mark 1 Stress to automatically succeed on the attack roll (Success with Hope)</strong></p>",
     "actions": {
@@ -179,7 +180,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1771859328293,
-    "modifiedTime": 1798035672333,
+    "modifiedTime": 1798036436405,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!mkVsF6IWiznhAcX2"

@@ -6,7 +6,8 @@
       "source": "Extra Content Module",
       "page": null,
       "artist": "",
-      "srd": false
+      "srd": false,
+      "campaignFrame": "Modern"
     },
     "description": "<p>Traditional lever-action ammunition used for the Lever-Action Carbine. Reliable hunting rounds with a classic flat-nose profile. </p><p>Price: </p>",
     "quantity": 1,
@@ -76,7 +77,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1771860641492,
-    "modifiedTime": 1798035672338,
+    "modifiedTime": 1798036436408,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!tmuYbaf9z5HqtqFA"

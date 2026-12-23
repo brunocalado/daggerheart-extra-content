@@ -4,7 +4,8 @@
   "img": "icons/sundries/books/book-open-red.webp",
   "system": {
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "description": "<p>You carry practical knowledge from years of study, work, and lived experience. </p><p>When you attempt an action involving a field you know well (medicine, engineering, biology, psychology, cooking, law, etc.), describe how your character applies that knowledge and gain advantage on the roll. </p><p>Note up to two fields of expertise below; within those fields, you may also spend 1 Hope to reroll any die from that roll.</p><p>Fields of Expertise: </p>",
     "resource": null,
@@ -70,7 +71,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1777317960991,
-    "modifiedTime": 1798035678849,
+    "modifiedTime": 1798036439619,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "EPQEZM0T7ULGR8lH",

@@ -4,7 +4,8 @@
   "img": "icons/magic/symbols/runes-star-pentagon-orange.webp",
   "system": {
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "description": "<p>You have spent your life consuming information — news, fiction, documentaries, conspiracy threads — and your brain never stops connecting dots. Once per session, before an action takes place, you may ask the GM one of the following questions and receive an honest answer:</p><ul><li><p>\"What is the most likely thing to go wrong here?\"</p></li><li><p>\"What is this person, place, or situation hiding?\"</p></li><li><p>\"What would I need to do to make this go in my favor?\"</p></li></ul>",
     "resource": null,
@@ -60,7 +61,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1777320131768,
-    "modifiedTime": 1798035681166,
+    "modifiedTime": 1798036441216,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "YgwUt1DtrtNNk1Qs",

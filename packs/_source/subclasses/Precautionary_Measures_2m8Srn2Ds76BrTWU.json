@@ -4,7 +4,8 @@
   "img": "icons/magic/perception/orb-eye-scrying.webp",
   "system": {
     "attribution": {
-      "srd": false
+      "srd": false,
+      "source": "Extra Content Module"
     },
     "description": "<p>You are always prepared for the worst. Once per rest, when you or an ally would mark a Hit Point, you may declare that you already anticipated this exact injury and took precautions. Mark 1 Stress to reduce the severity by one threshold. Describe what you did ahead of time to prepare for it.</p>",
     "resource": null,
@@ -31,7 +32,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1777321240181,
-    "modifiedTime": 1798035681152,
+    "modifiedTime": 1798036441213,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "2m8Srn2Ds76BrTWU",
