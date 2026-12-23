@@ -6,6 +6,7 @@
 - [Added] Rapid Fire, Snap Shot, Fire-and-Forget, Suppressive Fire, Staggering, Stun and Patient Hunter now spend their cost, apply their conditions or offer their bonus.
 - [Added] Gritstone Charm and Ring of Swift Reflexes apply on their own when their condition is met; Reinforced Hide and Dance of Storms are offered in the roll.
 - [Added] Actions for the Hope cost of Flow and Nothing Shakes Me.
+- [Added] Adversary actions: Relentless spends Fear, Momentum grants it, countdowns for Rampage and Your Life Is Mine, summons for The Hunt Is On and Chaotic Surge.
 - [Changed] The code license is now GPLv3 instead of MIT.
 - [Changed] M26 Taser, Pepper Spray, M32 Grenade Launcher and RPG-7 have Stun and Splash as features.
 - [Changed] Stone Wings, Hooved Charge, Potent Stinger, Spellstrike, Focus the Pain and Maelstrom's Fury add their dice to the attack's damage roll instead of rolling separate damage.
@@ -20,6 +21,7 @@
 - [Fixed] Reliable, Deadly, Brutal and Piercing work again on the system's own weapons while this module is active.
 - [Fixed] Patient Hunter's +2 was always active.
 - [Fixed] Leftover price markers in the item descriptions of the pre-generated characters.
+- [Fixed] Chicken's Group Attack had no damage; Oculorb's Reaper only spent the Stress.
 
 # 1.7.2
 

@@ -603,11 +603,14 @@
         "resource": null,
         "actions": {
           "Gd70IsPckAFOw0ha": {
-            "type": "effect",
+            "type": "countdown",
             "_id": "Gd70IsPckAFOw0ha",
             "systemPath": "actions",
-            "description": "<p><span style=\"color: rgb(239, 230, 216); font-family: Montserrat, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgba(24, 22, 46, 0.376); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none\">Countdown (Loop 2d6). When the Necromancer has marked 6 or more of their HP, activate the countdown.</span></p>",
+            "description": "<p><em>Countdown (Loop 2d6)</em>. When the @Lookup[@name] has marked 6 or more of their HP, activate the countdown.</p>",
             "chatDisplay": true,
+            "originItem": {
+              "type": "itemCollection"
+            },
             "actionType": "action",
             "cost": [],
             "uses": {
@@ -616,18 +619,26 @@
               "recovery": null,
               "consumeOnSuccess": false
             },
-            "effects": [],
-            "target": {
-              "type": "any",
-              "amount": null
-            },
-            "name": "Countdown",
+            "countdown": [
+              {
+                "name": "Your Life Is Mine",
+                "type": "encounter",
+                "img": "icons/magic/unholy/hand-claw-fire-green.webp",
+                "progress": {
+                  "looping": "looping",
+                  "type": "actionRoll",
+                  "start": 1,
+                  "startFormula": "2d6",
+                  "current": 1
+                },
+                "ownership": {},
+                "hidden": null
+              }
+            ],
+            "name": "Start Countdown",
             "img": "icons/magic/unholy/hand-claw-fire-green.webp",
             "range": "",
             "baseAction": false,
-            "originItem": {
-              "type": "itemCollection"
-            },
             "triggers": [],
             "areas": []
           },
@@ -665,7 +676,7 @@
                 "resultBased": false,
                 "valueAlt": null,
                 "includeBase": false,
-                "direct": false,
+                "direct": true,
                 "itemId": null,
                 "fullRestore": false
               },
@@ -712,7 +723,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035525878,
-        "modifiedTime": 1798036270623
+        "modifiedTime": 1798037182248
       },
       "ownership": {
         "default": 0
@@ -1025,11 +1036,15 @@
         "resource": null,
         "actions": {
           "5Q6RMUTiauKw0tDj": {
-            "type": "effect",
+            "type": "summon",
             "_id": "5Q6RMUTiauKw0tDj",
             "systemPath": "actions",
-            "description": "<p><strong>Spend 2 Fear</strong> to summon [[/r 1d4]] @UUID[Compendium.daggerheart.adversaries.Actor.WWyUp6Mxl1S3KYUG]{Vampires}, who appear at Far range and immediately take the spotlight.</p>",
+            "baseAction": false,
+            "description": "",
             "chatDisplay": true,
+            "originItem": {
+              "type": "itemCollection"
+            },
             "actionType": "action",
             "cost": [
               {
@@ -1048,20 +1063,17 @@
               "recovery": null,
               "consumeOnSuccess": false
             },
-            "effects": [],
-            "target": {
-              "type": "any",
-              "amount": null
-            },
+            "summon": [
+              {
+                "actorUUID": "Compendium.daggerheart.adversaries.Actor.WWyUp6Mxl1S3KYUG",
+                "count": "1d4"
+              }
+            ],
             "name": "Summon Vampires",
-            "img": "icons/creatures/mammals/bat-giant-tattered-purple.webp",
             "range": "",
-            "baseAction": false,
-            "originItem": {
-              "type": "itemCollection"
-            },
             "triggers": [],
-            "areas": []
+            "areas": [],
+            "img": "icons/creatures/mammals/bat-giant-tattered-purple.webp"
           }
         },
         "attribution": {
@@ -1088,7 +1100,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035525890,
-        "modifiedTime": 1798035646916
+        "modifiedTime": 1798037182320
       },
       "_id": "7ytOMi3fTxwUh4cU",
       "ownership": {
@@ -1371,7 +1383,47 @@
       "system": {
         "description": "<p>The Lord of Night can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>",
         "resource": null,
-        "actions": {},
+        "actions": {
+          "YV22tnqRr5njuzix": {
+            "type": "effect",
+            "_id": "YV22tnqRr5njuzix",
+            "systemPath": "actions",
+            "description": "",
+            "chatDisplay": false,
+            "actionType": "passive",
+            "cost": [
+              {
+                "scalable": false,
+                "key": "fear",
+                "value": 1,
+                "step": null,
+                "consumeOnSuccess": false,
+                "itemId": null,
+                "isTag": false
+              }
+            ],
+            "uses": {
+              "value": 0,
+              "max": "2",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "effects": [],
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "name": "Spotlight: Relentless",
+            "img": "icons/magic/unholy/silhouette-evil-horned-giant.webp",
+            "range": "",
+            "baseAction": false,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "triggers": [],
+            "areas": []
+          }
+        },
         "attribution": {
           "srd": false
         },
@@ -1395,7 +1447,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035525892,
-        "modifiedTime": 1798035646917
+        "modifiedTime": 1798037176778
       },
       "sort": 0,
       "ownership": {

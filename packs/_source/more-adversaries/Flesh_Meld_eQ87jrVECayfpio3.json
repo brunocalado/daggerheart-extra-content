@@ -639,11 +639,14 @@
         "resource": null,
         "actions": {
           "JGGTfZWI65nywjSu": {
-            "type": "effect",
+            "type": "countdown",
             "_id": "JGGTfZWI65nywjSu",
             "systemPath": "actions",
-            "description": "<p>Countdown (Loop 1d6). When the Flesh Meld is in the spotlight for the first time, activate the countdown.</p>",
+            "description": "<p><em>Countdown (Loop 1d6)</em>. When the @Lookup[@name] is in the spotlight for the first time, activate the countdown.</p>",
             "chatDisplay": true,
+            "originItem": {
+              "type": "itemCollection"
+            },
             "actionType": "action",
             "cost": [],
             "uses": {
@@ -652,18 +655,26 @@
               "recovery": null,
               "consumeOnSuccess": false
             },
-            "effects": [],
-            "target": {
-              "type": "any",
-              "amount": null
-            },
-            "name": "Countdown",
+            "countdown": [
+              {
+                "name": "Rampage",
+                "type": "encounter",
+                "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+                "progress": {
+                  "looping": "looping",
+                  "type": "actionRoll",
+                  "start": 1,
+                  "startFormula": "1d6",
+                  "current": 1
+                },
+                "ownership": {},
+                "hidden": null
+              }
+            ],
+            "name": "Start Countdown",
             "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
             "range": "",
             "baseAction": false,
-            "originItem": {
-              "type": "itemCollection"
-            },
             "triggers": [],
             "areas": []
           },
@@ -767,7 +778,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035650554,
-        "modifiedTime": 1798035650554
+        "modifiedTime": 1798037181890
       },
       "_id": "NoRh02YqPcFzYeJk",
       "ownership": {

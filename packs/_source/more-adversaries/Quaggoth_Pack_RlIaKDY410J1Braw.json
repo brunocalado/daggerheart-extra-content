@@ -548,6 +548,12 @@
                   "attack"
                 ],
                 "traits": []
+              },
+              {
+                "type": "dataCompare",
+                "key": "system.resources.hitPoints.value",
+                "comparator": "greaterEquals",
+                "value": "@system.resources.hitPoints.max / 2"
               }
             ],
             "duration": {
@@ -558,7 +564,7 @@
           },
           "_id": "lwGFEEsuG9zDDOJB",
           "img": "icons/magic/life/heart-cross-blue.webp",
-          "disabled": true,
+          "disabled": false,
           "duration": {
             "value": null,
             "units": "seconds",
@@ -581,7 +587,7 @@
             "systemVersion": "2.14.1",
             "lastModifiedBy": "hf70GuynyltazAFd",
             "createdTime": 1798035649435,
-            "modifiedTime": 1798035649435
+            "modifiedTime": 1798037182556
           },
           "start": null,
           "showIcon": 1,

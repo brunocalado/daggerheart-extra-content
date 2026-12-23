@@ -503,7 +503,75 @@
       "system": {
         "description": "<p>When the @Lookup[@name] makes a successful attack against a PC, you gain a Fear.</p>",
         "resource": null,
-        "actions": {},
+        "actions": {
+          "3tYtnOzyfuZ5KXy6": {
+            "type": "healing",
+            "_id": "3tYtnOzyfuZ5KXy6",
+            "systemPath": "actions",
+            "description": "",
+            "chatDisplay": true,
+            "actionType": "reaction",
+            "cost": [],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "damage": {
+              "main": null,
+              "resources": {
+                "fear": {
+                  "value": {
+                    "custom": {
+                      "enabled": true,
+                      "formula": "1"
+                    },
+                    "multiplier": "flat",
+                    "flatMultiplier": 1,
+                    "dice": "d6",
+                    "bonus": null
+                  },
+                  "applyTo": "fear",
+                  "base": false,
+                  "resultBased": false,
+                  "valueAlt": null,
+                  "fullRestore": false,
+                  "itemId": null
+                }
+              }
+            },
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "effects": [],
+            "roll": {
+              "type": null,
+              "trait": null,
+              "difficulty": null,
+              "bonus": null,
+              "advState": "neutral",
+              "diceRolling": {
+                "multiplier": "prof",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "compare": null,
+                "treshold": null
+              },
+              "useDefault": false
+            },
+            "name": "Gain Fear",
+            "img": "icons/skills/melee/strike-weapons-orange.webp",
+            "range": "",
+            "baseAction": false,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "triggers": [],
+            "areas": []
+          }
+        },
         "attribution": {
           "srd": false
         },
@@ -527,7 +595,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035649713,
-        "modifiedTime": 1798036274302
+        "modifiedTime": 1798037179647
       },
       "sort": 0,
       "ownership": {
@@ -583,7 +651,47 @@
       "system": {
         "description": "<p>The @Lookup[@name] can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>",
         "resource": null,
-        "actions": {},
+        "actions": {
+          "V30KKb4g7JCDHf4f": {
+            "type": "effect",
+            "_id": "V30KKb4g7JCDHf4f",
+            "systemPath": "actions",
+            "description": "",
+            "chatDisplay": false,
+            "actionType": "passive",
+            "cost": [
+              {
+                "scalable": false,
+                "key": "fear",
+                "value": 1,
+                "step": null,
+                "consumeOnSuccess": false,
+                "itemId": null,
+                "isTag": false
+              }
+            ],
+            "uses": {
+              "value": 0,
+              "max": "2",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "effects": [],
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "name": "Spotlight: Relentless",
+            "img": "icons/magic/unholy/silhouette-evil-horned-giant.webp",
+            "range": "",
+            "baseAction": false,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "triggers": [],
+            "areas": []
+          }
+        },
         "attribution": {
           "srd": false
         },
@@ -613,7 +721,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035649714,
-        "modifiedTime": 1798036274452
+        "modifiedTime": 1798037179867
       },
       "_id": "T7d8PKqeKkj0dDO7",
       "_key": "!actors.items!Uu7RvfCQnjz6CNhI.T7d8PKqeKkj0dDO7"

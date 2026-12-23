@@ -459,7 +459,47 @@
       "system": {
         "description": "<p>The Gargoyle can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>",
         "resource": null,
-        "actions": {},
+        "actions": {
+          "aKtSvRydMdWMq35D": {
+            "type": "effect",
+            "_id": "aKtSvRydMdWMq35D",
+            "systemPath": "actions",
+            "description": "",
+            "chatDisplay": false,
+            "actionType": "passive",
+            "cost": [
+              {
+                "scalable": false,
+                "key": "fear",
+                "value": 1,
+                "step": null,
+                "consumeOnSuccess": false,
+                "itemId": null,
+                "isTag": false
+              }
+            ],
+            "uses": {
+              "value": 0,
+              "max": "1",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "effects": [],
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "name": "Spotlight: Relentless",
+            "img": "icons/magic/unholy/silhouette-evil-horned-giant.webp",
+            "range": "",
+            "baseAction": false,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "triggers": [],
+            "areas": []
+          }
+        },
         "attribution": {
           "srd": false
         },
@@ -488,7 +528,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035450996,
-        "modifiedTime": 1798035648437
+        "modifiedTime": 1798037178417
       },
       "_id": "5FsyXN7mVRVXWS48",
       "_key": "!actors.items!GZeCYbWDzYS2iCF9.5FsyXN7mVRVXWS48"

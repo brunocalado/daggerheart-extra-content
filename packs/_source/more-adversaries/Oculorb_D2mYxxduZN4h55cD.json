@@ -318,7 +318,47 @@
       "system": {
         "description": "<p>The Oculorb can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>",
         "resource": null,
-        "actions": {},
+        "actions": {
+          "rKNc55rwU3bgzZfS": {
+            "type": "effect",
+            "_id": "rKNc55rwU3bgzZfS",
+            "systemPath": "actions",
+            "description": "",
+            "chatDisplay": false,
+            "actionType": "passive",
+            "cost": [
+              {
+                "scalable": false,
+                "key": "fear",
+                "value": 1,
+                "step": null,
+                "consumeOnSuccess": false,
+                "itemId": null,
+                "isTag": false
+              }
+            ],
+            "uses": {
+              "value": 0,
+              "max": "1",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "effects": [],
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "name": "Spotlight: Relentless",
+            "img": "icons/magic/unholy/silhouette-evil-horned-giant.webp",
+            "range": "",
+            "baseAction": false,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "triggers": [],
+            "areas": []
+          }
+        },
         "attribution": {
           "srd": false
         },
@@ -342,7 +382,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035527945,
-        "modifiedTime": 1798035648219
+        "modifiedTime": 1798037177717
       },
       "_id": "teV2QEpm0YMrks2X",
       "ownership": {
@@ -576,20 +616,53 @@
         "resource": null,
         "actions": {
           "vZq3iaJrMzLYbqQN": {
-            "type": "effect",
+            "type": "damage",
+            "damage": {
+              "main": {
+                "base": false,
+                "applyTo": "hitPoints",
+                "resultBased": false,
+                "fullRestore": false,
+                "value": {
+                  "multiplier": "flat",
+                  "flatMultiplier": 1,
+                  "dice": "d6",
+                  "bonus": null,
+                  "custom": {
+                    "enabled": true,
+                    "formula": "@system.resources.hitPoints.value * 2"
+                  }
+                },
+                "valueAlt": null,
+                "includeBase": true,
+                "direct": false,
+                "type": [
+                  "magical"
+                ],
+                "groupAttack": "",
+                "itemId": null
+              },
+              "resources": {}
+            },
             "_id": "vZq3iaJrMzLYbqQN",
             "systemPath": "actions",
-            "description": "<p>Before rolling damage for the Oculorb’s attack, you can <strong>mark a Stress</strong> to gain a bonus to the damage roll equal to the Oculorb’s current number of marked HP.</p>",
+            "baseAction": false,
+            "description": "",
             "chatDisplay": true,
+            "originItem": {
+              "type": "itemCollection"
+            },
             "actionType": "action",
+            "triggers": [],
+            "areas": [],
             "cost": [
               {
                 "scalable": false,
                 "key": "stress",
                 "value": 1,
+                "itemId": null,
                 "step": null,
                 "consumeOnSuccess": false,
-                "itemId": null,
                 "isTag": false
               }
             ],
@@ -599,13 +672,114 @@
               "recovery": null,
               "consumeOnSuccess": false
             },
-            "effects": [],
             "target": {
-              "type": "self",
+              "type": "any",
               "amount": null
             },
+            "effects": [],
             "name": "Mark Stress",
-            "img": "icons/magic/death/skull-energy-light-white.webp",
+            "range": "",
+            "img": "icons/magic/death/skull-energy-light-white.webp"
+          }
+        },
+        "attribution": {
+          "srd": false
+        },
+        "featureForm": "passive",
+        "gmNotes": "",
+        "granter": null,
+        "actorResources": [],
+        "pools": [],
+        "variables": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "daggerheart",
+        "systemVersion": "2.14.1",
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "createdTime": 1798035528042,
+        "modifiedTime": 1798037181756
+      },
+      "_id": "EXQF02pHiM5goVDo",
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!D2mYxxduZN4h55cD.EXQF02pHiM5goVDo"
+    },
+    {
+      "name": "Momentum",
+      "type": "feature",
+      "img": "icons/skills/melee/strike-weapons-orange.webp",
+      "system": {
+        "description": "<p>When the Oculorb makes a successful attack against a PC, you gain a Fear.</p>",
+        "resource": null,
+        "actions": {
+          "i3T1TPF3ieaCQz00": {
+            "type": "healing",
+            "_id": "i3T1TPF3ieaCQz00",
+            "systemPath": "actions",
+            "description": "",
+            "chatDisplay": true,
+            "actionType": "reaction",
+            "cost": [],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "damage": {
+              "main": null,
+              "resources": {
+                "fear": {
+                  "value": {
+                    "custom": {
+                      "enabled": true,
+                      "formula": "1"
+                    },
+                    "multiplier": "flat",
+                    "flatMultiplier": 1,
+                    "dice": "d6",
+                    "bonus": null
+                  },
+                  "applyTo": "fear",
+                  "base": false,
+                  "resultBased": false,
+                  "valueAlt": null,
+                  "fullRestore": false,
+                  "itemId": null
+                }
+              }
+            },
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "effects": [],
+            "roll": {
+              "type": null,
+              "trait": null,
+              "difficulty": null,
+              "bonus": null,
+              "advState": "neutral",
+              "diceRolling": {
+                "multiplier": "prof",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "compare": null,
+                "treshold": null
+              },
+              "useDefault": false
+            },
+            "name": "Gain Fear",
+            "img": "icons/skills/melee/strike-weapons-orange.webp",
             "range": "",
             "baseAction": false,
             "originItem": {
@@ -637,47 +811,8 @@
         "systemId": "daggerheart",
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
-        "createdTime": 1798035528042,
-        "modifiedTime": 1798035648259
-      },
-      "_id": "EXQF02pHiM5goVDo",
-      "ownership": {
-        "default": 0
-      },
-      "_key": "!actors.items!D2mYxxduZN4h55cD.EXQF02pHiM5goVDo"
-    },
-    {
-      "name": "Momentum",
-      "type": "feature",
-      "img": "icons/skills/melee/strike-weapons-orange.webp",
-      "system": {
-        "description": "<p>When the Oculorb makes a successful attack against a PC, you gain a Fear.</p>",
-        "resource": null,
-        "actions": {},
-        "attribution": {
-          "srd": false
-        },
-        "featureForm": "passive",
-        "gmNotes": "",
-        "granter": null,
-        "actorResources": [],
-        "pools": [],
-        "variables": []
-      },
-      "effects": [],
-      "folder": null,
-      "sort": 0,
-      "flags": {},
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "14.371",
-        "systemId": "daggerheart",
-        "systemVersion": "2.14.1",
-        "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035528046,
-        "modifiedTime": 1798035648261
+        "modifiedTime": 1798037178179
       },
       "_id": "jJgI0f8ld9P7pn9X",
       "ownership": {

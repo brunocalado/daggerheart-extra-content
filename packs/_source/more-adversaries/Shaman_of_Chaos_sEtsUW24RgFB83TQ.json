@@ -244,7 +244,38 @@
       "system": {
         "description": "<p>Chaotic Surge</p><p></p><p>When the Shaman marks Stress, roll [[/r 1d4]] and apply the effect:</p><ul><li><p>The Shaman or an ally gain Advantage to the next attack.</p></li><li><p>The Shaman or an ally within Close range recovers 1 HP.</p></li><li><p>Summon a flicker of chaos — a minor elemental or spirit (1 HP, disappears after acting once). @UUID[Compendium.daggerheart.adversaries.Actor.sRn4bqerfARvhgSV]{Minor Chaos Elemental}</p></li><li><p>A random PC within Close range must mark a Stress.</p></li></ul>",
         "resource": null,
-        "actions": {},
+        "actions": {
+          "ua0n3bY6RU6WwAWm": {
+            "type": "summon",
+            "_id": "ua0n3bY6RU6WwAWm",
+            "systemPath": "actions",
+            "baseAction": false,
+            "description": "",
+            "chatDisplay": true,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "actionType": "action",
+            "cost": [],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "summon": [
+              {
+                "actorUUID": "Compendium.daggerheart.adversaries.Actor.sRn4bqerfARvhgSV",
+                "count": "1"
+              }
+            ],
+            "name": "Summon",
+            "range": "",
+            "triggers": [],
+            "areas": [],
+            "img": "icons/magic/symbols/squares-3d-green.webp"
+          }
+        },
         "featureForm": "reaction",
         "attribution": {
           "srd": false
@@ -274,7 +305,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035653031,
-        "modifiedTime": 1798035653031
+        "modifiedTime": 1798037182425
       },
       "_key": "!actors.items!sEtsUW24RgFB83TQ.ue6c5WQr1opuAvhc"
     },
@@ -490,7 +521,75 @@
       "system": {
         "description": "<p>When the @Lookup[@name] makes a successful attack against a PC, you gain a Fear.</p>",
         "resource": null,
-        "actions": {},
+        "actions": {
+          "pcdZ4s0yAfooyUjn": {
+            "type": "healing",
+            "_id": "pcdZ4s0yAfooyUjn",
+            "systemPath": "actions",
+            "description": "",
+            "chatDisplay": true,
+            "actionType": "reaction",
+            "cost": [],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "damage": {
+              "main": null,
+              "resources": {
+                "fear": {
+                  "value": {
+                    "custom": {
+                      "enabled": true,
+                      "formula": "1"
+                    },
+                    "multiplier": "flat",
+                    "flatMultiplier": 1,
+                    "dice": "d6",
+                    "bonus": null
+                  },
+                  "applyTo": "fear",
+                  "base": false,
+                  "resultBased": false,
+                  "valueAlt": null,
+                  "fullRestore": false,
+                  "itemId": null
+                }
+              }
+            },
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "effects": [],
+            "roll": {
+              "type": null,
+              "trait": null,
+              "difficulty": null,
+              "bonus": null,
+              "advState": "neutral",
+              "diceRolling": {
+                "multiplier": "prof",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "compare": null,
+                "treshold": null
+              },
+              "useDefault": false
+            },
+            "name": "Gain Fear",
+            "img": "icons/skills/melee/strike-weapons-orange.webp",
+            "range": "",
+            "baseAction": false,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "triggers": [],
+            "areas": []
+          }
+        },
         "attribution": {
           "srd": false
         },
@@ -514,7 +613,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035653033,
-        "modifiedTime": 1798036275127
+        "modifiedTime": 1798037181045
       },
       "sort": 0,
       "ownership": {

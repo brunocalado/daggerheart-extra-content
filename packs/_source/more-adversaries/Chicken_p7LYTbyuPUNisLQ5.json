@@ -357,9 +357,14 @@
             "type": "attack",
             "_id": "q8chow47nQLR9qeF",
             "systemPath": "actions",
-            "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all @Lookup[@name]s within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 1 physical damage each. Combine this damage.</p>",
+            "baseAction": false,
+            "description": "",
             "chatDisplay": true,
+            "originItem": {
+              "type": "itemCollection"
+            },
             "actionType": "action",
+            "triggers": [],
             "cost": [
               {
                 "scalable": false,
@@ -378,7 +383,30 @@
               "consumeOnSuccess": false
             },
             "damage": {
-              "main": null,
+              "main": {
+                "applyTo": "hitPoints",
+                "resultBased": false,
+                "value": {
+                  "multiplier": "flat",
+                  "flatMultiplier": 1,
+                  "dice": "d6",
+                  "bonus": null,
+                  "custom": {
+                    "enabled": true,
+                    "formula": "1"
+                  }
+                },
+                "valueAlt": null,
+                "base": false,
+                "type": [
+                  "physical"
+                ],
+                "includeBase": false,
+                "direct": false,
+                "groupAttack": "close",
+                "fullRestore": false,
+                "itemId": null
+              },
               "resources": {}
             },
             "target": {
@@ -407,14 +435,9 @@
               "damageMod": "none"
             },
             "name": "Attack",
-            "img": "icons/creatures/abilities/tail-strike-bone-orange.webp",
-            "range": "",
-            "baseAction": false,
-            "originItem": {
-              "type": "itemCollection"
-            },
-            "triggers": [],
-            "areas": []
+            "range": "melee",
+            "areas": [],
+            "img": "icons/creatures/abilities/tail-strike-bone-orange.webp"
           }
         },
         "featureForm": "action",
@@ -445,7 +468,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035652410,
-        "modifiedTime": 1798036274916
+        "modifiedTime": 1798037181404
       },
       "_id": "XkTnQzGRf6hw6mm2",
       "_key": "!actors.items!p7LYTbyuPUNisLQ5.XkTnQzGRf6hw6mm2"
