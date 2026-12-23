@@ -14,7 +14,7 @@ Community-built adversaries! Share yours too at this [link](https://github.com/b
 
 ## More Items Compendium
 
-Includes Armors, Weapons, Loot, and Consumables.
+Includes Armors, Weapons, Loot, Potions, and Consumables.
 
 <p align="center">
   <img width="600" src="docs/more-items.webp" alt="More Items">
@@ -26,9 +26,23 @@ Includes Armors, Weapons, Loot, and Consumables.
   <img width="600" src="docs/ancestry.webp" alt="Ancestries">
 </p>
 
+## Communities Compendium
+
+Two new communities: Tradeborne and Warborne.
+
 ## Curses Compendium
 
 A comprehensive collection of curses.
+
+## Modern Compendium
+
+Firearms, ammunition, armor, medical gear and gadgets for games set in the present day. In the system's Compendium Browser, the "Modern" campaign frame shows only these items.
+
+The Pre-Generated compendium has four modern soldiers ready to play.
+
+## House Rules
+
+Optional rules for scars and death moves, explained in a journal. The alternative scars come as features to drop on the character sheet.
 
 ## New Classes
 
@@ -44,13 +58,27 @@ A comprehensive collection of curses.
   <img width="500" src="docs/psychic.webp" alt="Psychic Class">
 </p>
 
+### Soldier
+
+A professional of modern warfare, who fights best as part of a unit.
+
+### Mundane
+
+An ordinary person with no magic and no training.
+
 ## Assets
 
 - [Turn Marker](turn-markers)
 - [Token Frame](token-frames)
 - [Bar Brawl](bar-brawl)
 
+## Updating items already in your world
+
+An update changes the compendiums, not the copies already on your actors. To bring a copy up to date, open its sheet and choose **Refresh From Compendium** in the menu of the window header. Ancestries don't have that option, so drag the new version from the compendium instead.
+
 # Installation
+
+It needs Foundry VTT v14 and the Daggerheart system 2.14.1 or later.
 
 ## Automatic Installation
 
