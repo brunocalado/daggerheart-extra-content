@@ -1,0 +1,23 @@
+{
+  "name": "Special Weapons",
+  "type": "Item",
+  "color": "#002b3d",
+  "folder": null,
+  "_id": "eu2WFlG2k22SvfVE",
+  "description": "",
+  "sorting": "a",
+  "sort": 400000,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.1",
+    "createdTime": 1771859328263,
+    "modifiedTime": 1771859328319,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!folders!eu2WFlG2k22SvfVE"
+}

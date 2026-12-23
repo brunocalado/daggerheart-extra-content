@@ -1,0 +1,42 @@
+{
+  "folder": "m6CQftWOP7WA2rLI",
+  "name": "Ever-full Waterskin",
+  "type": "loot",
+  "img": "icons/equipment/neck/amulet-carved-stone-bottle.webp",
+  "system": {
+    "description": "<p>Ever-full Waterskin: (Utility) This humble waterskin magically refills with clean, cool water each day at dawn, providing enough water for one person for one day.<br /><br /> </p>",
+    "quantity": 1,
+    "actions": {},
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 65,
+      "tier": 1
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": "Item.KLbfpYKDihTius9p",
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827701479,
+    "modifiedTime": 1773426489148,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "ocFC7ll7Xkys2h7b",
+  "_key": "!items!ocFC7ll7Xkys2h7b"
+}

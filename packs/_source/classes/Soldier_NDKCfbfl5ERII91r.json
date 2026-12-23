@@ -1,0 +1,21 @@
+{
+  "type": "Item",
+  "folder": "kCQEWchLpZ00gaWE",
+  "name": "Soldier",
+  "color": null,
+  "sorting": "a",
+  "_id": "NDKCfbfl5ERII91r",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.1",
+    "lastModifiedBy": null
+  },
+  "_key": "!folders!NDKCfbfl5ERII91r"
+}

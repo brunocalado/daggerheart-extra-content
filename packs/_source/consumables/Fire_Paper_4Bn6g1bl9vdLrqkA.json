@@ -1,0 +1,81 @@
+{
+  "folder": "fsfPYPvNvqaupTct",
+  "name": "Fire Paper",
+  "type": "consumable",
+  "img": "icons/tools/laboratory/powder-red.webp",
+  "system": {
+    "description": "<p><strong>Fire Paper:</strong> A thin, chemically treated strip of parchment that ignites into a harmless, emerald flame when wrapped around the hilt of a blade. The heat is intense but localized, transferring its flickering energy directly into the steel.<br /><br /><strong>Feature:</strong> You can apply this to a Melee weapon to enchant it for the duration of the Scene. While enchanted, the weapon's damage type becomes Magic instead of Physical, and it deals Fire damage.<br /><br /> </p>",
+    "quantity": 1,
+    "actions": {
+      "4wXqHY4XmFr5hhMt": {
+        "type": "effect",
+        "_id": "4wXqHY4XmFr5hhMt",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "quantity",
+            "value": 1,
+            "itemId": "4Bn6g1bl9vdLrqkA",
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Item",
+        "range": ""
+      }
+    },
+    "consumeOnUse": true,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "destroyOnEmpty": true
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 30,
+      "tier": 1
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827694627,
+    "modifiedTime": 1773426488705,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "4Bn6g1bl9vdLrqkA",
+  "sort": 1700000,
+  "_key": "!items!4Bn6g1bl9vdLrqkA"
+}

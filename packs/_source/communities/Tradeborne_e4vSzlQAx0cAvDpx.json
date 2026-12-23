@@ -1,0 +1,33 @@
+{
+  "name": "Tradeborne",
+  "type": "community",
+  "_id": "e4vSzlQAx0cAvDpx",
+  "img": "modules/daggerheart-extra-content/assets/communities/tradeborne.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>You come from the heart of the working class, representing the people who keep the world running through sweat, service, and skill. You might have been a street sweeper, a dedicated surgeon, a local baker, or a clerk in a massive bureaucracy. Your life has been defined by the practical reality of a job well done, giving you a grounded perspective and a surprising variety of minor skills picked up along the way.</p><p>Adjectives: Hardworking, Versatile, Observant, Practical, Grounded, Resourceful.</p>",
+    "features": [
+      "Compendium.daggerheart-extra-content.communities.Item.fslm8jeEaJ92Gvrd"
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.11",
+    "createdTime": 1777465818825,
+    "modifiedTime": 1777466148796,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!e4vSzlQAx0cAvDpx"
+}

@@ -1,0 +1,71 @@
+{
+  "name": "Winged Flight",
+  "type": "feature",
+  "img": "icons/creatures/claws/claw-talons-glowing-orange.webp",
+  "system": {
+    "description": "<p>You can transform your arms into powerful wings, allowing you to fly. While in this winged form, you cannot hold or use items with your hands, including weapons.</p><p></p><p>Additionally, when an adversary makes an attack against you while you are flying, you can mark a Stress to impose disadvantage on their attack roll.</p>",
+    "resource": null,
+    "actions": {
+      "d1PlUK9E0MItS3S6": {
+        "type": "effect",
+        "_id": "d1PlUK9E0MItS3S6",
+        "systemPath": "actions",
+        "description": "",
+        "chatDisplay": true,
+        "actionType": "action",
+        "cost": [
+          {
+            "scalable": false,
+            "key": "stress",
+            "value": 1,
+            "keyIsID": false,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Mark Stress",
+        "img": "icons/creatures/claws/claw-talons-glowing-orange.webp",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "folder": "DqGfWyZ6bkVLOqcw",
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758235644283,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "TZkiJuo0GJUjmCWh",
+  "sort": 2600000,
+  "_key": "!items!TZkiJuo0GJUjmCWh"
+}

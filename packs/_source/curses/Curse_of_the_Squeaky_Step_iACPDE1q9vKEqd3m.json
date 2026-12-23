@@ -1,0 +1,32 @@
+{
+  "folder": null,
+  "name": "Curse of the Squeaky Step",
+  "type": "feature",
+  "img": "icons/equipment/feet/shoes-leather-simple-brown.webp",
+  "system": {
+    "description": "<p>No matter how stealthy you try to be, one of your footsteps always squeaks loudly.</p>",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "Item.oPeTRSnfxOYXfINi",
+    "duplicateSource": "Item.gUOciV2RU7n43GQV",
+    "exportSource": null,
+    "coreVersion": "13.348",
+    "systemId": "daggerheart",
+    "systemVersion": "1.1.2",
+    "createdTime": 1757962607976,
+    "modifiedTime": 1757962621019,
+    "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+  },
+  "_id": "iACPDE1q9vKEqd3m",
+  "_key": "!items!iACPDE1q9vKEqd3m"
+}

@@ -1,0 +1,80 @@
+{
+  "folder": "A2Nmg0zNj6IOVJb9",
+  "name": "The Unfaltering Voice",
+  "type": "loot",
+  "_id": "1wmOtxPnlGrVStFr",
+  "img": "icons/equipment/neck/amulet-simple-rough-teal.webp",
+  "system": {
+    "description": "<p>The Unfaltering Voice is a teardrop of polished turquoise encased in gold that pulses with a faint, rhythmic glow when its wearer speaks words of conviction. It acts as an anchor in the chaos of battle, allowing you to seize a moment of impending failure and rewrite it with a single, resonant command that forces fate itself to yield to your ally’s second chance.<br /><br />You must have: @UUID[Compendium.daggerheart.domains.Item.iYNVTB7uAD1FTCZu]{Reassurance}<br /><br />Feature: After using your Reassurance ability, you may spend 2 Hope to refresh its use.<br /><br /> </p>",
+    "quantity": 1,
+    "actions": {
+      "lj6POZheGzjD6m9M": {
+        "type": "effect",
+        "_id": "lj6POZheGzjD6m9M",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "hope",
+            "value": 2,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend 2 Hope",
+        "range": ""
+      }
+    },
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 150,
+      "tier": 2,
+      "header": "Domain Loot"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827700238,
+    "modifiedTime": 1781292225170,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!1wmOtxPnlGrVStFr"
+}

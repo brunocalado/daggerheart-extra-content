@@ -1,0 +1,71 @@
+{
+  "folder": "7IToqwoopFkBwlsE",
+  "name": "Unbreakable Will",
+  "type": "feature",
+  "_id": "RMv4vfeJZM66DdWW",
+  "img": "modules/daggerheart-extra-content/assets/classes/psychic-psion.webp",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "<p>When the GM would spend 1 Fear to end one of your temporary spell effects, you can mark 1 Stress to increase the cost to 2 Fear. The GM can then choose to pay the new cost or not. You mark the Stress regardless of the GM's choice.</p>",
+    "resource": null,
+    "actions": {
+      "25pPl52qacqke0mv": {
+        "type": "effect",
+        "_id": "25pPl52qacqke0mv",
+        "systemPath": "actions",
+        "description": "",
+        "chatDisplay": true,
+        "actionType": "reaction",
+        "cost": [
+          {
+            "scalable": false,
+            "key": "stress",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Unbreakable Will",
+        "img": "modules/daggerheart-extra-content/assets/classes/psychic-psion.webp",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1763141199291,
+    "modifiedTime": 1772710915031,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!RMv4vfeJZM66DdWW"
+}

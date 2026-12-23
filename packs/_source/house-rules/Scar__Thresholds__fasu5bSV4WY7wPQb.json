@@ -1,0 +1,91 @@
+{
+  "folder": "O2L0zPWmRAyfIGsn",
+  "name": "Scar (Thresholds)",
+  "type": "feature",
+  "img": "icons/skills/wounds/injury-pain-body-orange.webp",
+  "system": {
+    "description": "<p>@UUID[Compendium.daggerheart-extra-content.useful-journals.JournalEntry.39fmNJ0qCd7XcCtd.JournalEntryPage.Fq64nm1YpDOa8l1q]{Scar Alternative}</p>",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "effects": [
+    {
+      "name": "Scar (Thresholds)",
+      "type": "base",
+      "system": {
+        "rangeDependence": {
+          "enabled": false,
+          "type": "withinRange",
+          "target": "hostile",
+          "range": "melee"
+        },
+        "changes": [
+          {
+            "key": "system.damageThresholds.major",
+            "value": -2,
+            "priority": null,
+            "type": "add"
+          },
+          {
+            "key": "system.damageThresholds.severe",
+            "value": -2,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "_id": "fEFQJ0qRtN768tx8",
+      "img": "icons/skills/wounds/injury-pain-body-orange.webp",
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.1.2",
+        "lastModifiedBy": "YUtlcC1DVzkirPaJ",
+        "modifiedTime": 1759250483416,
+        "createdTime": null
+      },
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!fasu5bSV4WY7wPQb.fEFQJ0qRtN768tx8"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "Item.GTUHLnDMjsMhK0ym",
+    "duplicateSource": "Item.JFcjQwMNUeW0zwTG",
+    "exportSource": null,
+    "coreVersion": "14.363",
+    "systemId": "daggerheart",
+    "systemVersion": "1.1.2",
+    "createdTime": 1759085552439,
+    "modifiedTime": 1759085552439,
+    "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+  },
+  "_id": "fasu5bSV4WY7wPQb",
+  "_key": "!items!fasu5bSV4WY7wPQb"
+}

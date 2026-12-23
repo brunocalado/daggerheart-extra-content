@@ -1,0 +1,44 @@
+{
+  "folder": null,
+  "name": "Naga",
+  "type": "ancestry",
+  "img": "modules/daggerheart-extra-content/assets/ancestry/Naga.webp",
+  "system": {
+    "description": "<p>Naga possess the upper body of a humanoid and the long, scaled tail of a great serpent, offering a unique silhouette. Their scale patterns are often intricate, and their eyes possess a captivating quality. While legends might depict them differently, individual Naga pursue all manner of paths. Many take to adventuring, where their distinct presence, natural hardiness, and serpentine form offer unique advantages when facing the world's challenges.</p>",
+    "features": [
+      {
+        "type": "primary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.WOHi9gvF8Ha10EnF"
+      },
+      {
+        "type": "secondary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.04I86qVoEQ310sCR"
+      }
+    ],
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758236865051,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "y4tOp4lUYpyC7YJW",
+  "sort": 2400000,
+  "_key": "!items!y4tOp4lUYpyC7YJW"
+}

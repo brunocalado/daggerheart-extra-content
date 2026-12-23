@@ -1,0 +1,46 @@
+{
+  "folder": "eTxMNlgccMNCp8Cl",
+  "name": "Demolitions",
+  "type": "subclass",
+  "img": "modules/daggerheart-extra-content/assets/classes/soldier/soldier-demolitions.webp",
+  "system": {
+    "description": "<p>The Demolitions expert deals in controlled chaos. They are highly trained in the handling, disarmament, and deployment of high explosives. They use ordnance to reshape the physical battlefield, destroy fortified positions, and deny areas to the enemy with destructive force.</p>",
+    "spellcastingTrait": "knowledge",
+    "features": [
+      {
+        "type": "foundation",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.ZwZBzU624AdOYtLI"
+      }
+    ],
+    "featureState": 1,
+    "isMulticlass": false,
+    "linkedClass": "Compendium.daggerheart-extra-content.classes.Item.Yg4NNUi5STlm5NS8",
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3,
+    "ex4Lb2ZDnUxamrLl": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1771866895502,
+    "modifiedTime": 1772710915031,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "zbl6KdrDc7oMx8bX",
+  "sort": 0,
+  "_key": "!items!zbl6KdrDc7oMx8bX"
+}

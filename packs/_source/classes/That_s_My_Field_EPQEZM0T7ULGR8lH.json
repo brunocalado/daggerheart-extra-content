@@ -1,0 +1,72 @@
+{
+  "name": "That's My Field",
+  "type": "feature",
+  "img": "icons/sundries/books/book-open-red.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>You carry practical knowledge from years of study, work, and lived experience. </p><p>When you attempt an action involving a field you know well (medicine, engineering, biology, psychology, cooking, law, etc.), describe how your character applies that knowledge and gain advantage on the roll. </p><p>Note up to two fields of expertise below; within those fields, you may also spend 1 Hope to reroll any die from that roll.</p><p>Fields of Expertise: </p>",
+    "resource": null,
+    "actions": {
+      "mKCVUuFcVJJGM0bW": {
+        "type": "effect",
+        "_id": "mKCVUuFcVJJGM0bW",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "itemId": null,
+            "key": "hope",
+            "value": 1,
+            "scalable": false,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Hope",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "featureForm": "passive"
+  },
+  "effects": [],
+  "folder": "UqVEZZmYKqy4ETqV",
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.6",
+    "createdTime": 1777317960991,
+    "modifiedTime": 1777322625373,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "EPQEZM0T7ULGR8lH",
+  "sort": 0,
+  "_key": "!items!EPQEZM0T7ULGR8lH"
+}

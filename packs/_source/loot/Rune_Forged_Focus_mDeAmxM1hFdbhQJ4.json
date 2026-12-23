@@ -1,0 +1,43 @@
+{
+  "folder": "xJlMbW0iMHAxajJX",
+  "name": "Rune-Forged Focus",
+  "type": "loot",
+  "_id": "mDeAmxM1hFdbhQJ4",
+  "img": "icons/commodities/gems/gem-rough-round-pink.webp",
+  "system": {
+    "description": "<p>Description: This item appears as a small, smooth stone of polished obsidian etched with a faint, shimmering symbol. When you channel your magic through it, the symbol glows, empowering your protective wards with the precision and strength of your combat experience.<br /><br />You must have: @UUID[Compendium.daggerheart.domains.Item.GEhBUmv9Bj7oJfHk]<br /></p><p><strong>Feature:</strong> When you use your <strong>Rune Ward</strong>, you can spend any number of Hope to roll that many dice (d8s) instead of a single die. If this reduces the number of Hit Points marked by at least 1, you must mark a Stress. This cannot be used with any Sodalite.</p><p><br /></p>",
+    "quantity": 1,
+    "actions": {},
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "sort": 400000,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 230,
+      "tier": 2,
+      "header": "Domain Loot"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.2",
+    "createdTime": 1772827700238,
+    "modifiedTime": 1781291244603,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!mDeAmxM1hFdbhQJ4"
+}

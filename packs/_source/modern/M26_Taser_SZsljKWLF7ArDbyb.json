@@ -1,0 +1,188 @@
+{
+  "name": "M26 Taser",
+  "type": "weapon",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "<p>A standard-issue non-lethal electronic weapon. It uses compressed nitrogen to fire two probes that deliver a high-voltage shock to override muscle control.</p><p>The target must spend an action to make a successful Strength Roll (Difficulty 15) to end Vulnerable and Restrained conditions.</p><p>Capacity: 2 Uses.</p><p><strong>Stun: On a success, the target becomes temporarily Vulnerable and Restrained.</strong></p>",
+    "actions": {
+      "lbl4Es99xaJFCvSI": {
+        "type": "attack",
+        "damage": {
+          "includeBase": true,
+          "parts": [],
+          "direct": false
+        },
+        "range": "veryClose",
+        "roll": {
+          "useDefault": true,
+          "type": null,
+          "trait": null,
+          "difficulty": null,
+          "bonus": null,
+          "advState": "neutral",
+          "diceRolling": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "compare": null,
+            "treshold": null
+          }
+        },
+        "_id": "lbl4Es99xaJFCvSI",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "effects": [],
+        "save": {
+          "trait": "strength",
+          "difficulty": 15,
+          "damageMod": "none"
+        },
+        "name": "Strength Reaction Roll"
+      }
+    },
+    "attached": [],
+    "tier": 1,
+    "equipped": false,
+    "secondary": false,
+    "burden": "oneHanded",
+    "weaponFeatures": [],
+    "attack": {
+      "name": "Attack",
+      "img": "icons/skills/melee/blood-slash-foam-red.webp",
+      "_id": "CKoeLc4XMCYBYTea",
+      "baseAction": true,
+      "chatDisplay": false,
+      "systemPath": "attack",
+      "type": "attack",
+      "range": "veryClose",
+      "target": {
+        "type": "any",
+        "amount": 1
+      },
+      "roll": {
+        "trait": "finesse",
+        "type": "attack",
+        "difficulty": null,
+        "bonus": null,
+        "advState": "neutral",
+        "diceRolling": {
+          "multiplier": "prof",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "compare": null,
+          "treshold": null
+        },
+        "useDefault": false
+      },
+      "damage": {
+        "parts": [
+          {
+            "type": [
+              "physical"
+            ],
+            "value": {
+              "multiplier": "prof",
+              "dice": "d4",
+              "flatMultiplier": 1,
+              "bonus": null,
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              }
+            },
+            "applyTo": "hitPoints",
+            "resultBased": false,
+            "valueAlt": {
+              "multiplier": "prof",
+              "flatMultiplier": 1,
+              "dice": "d6",
+              "bonus": null,
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              }
+            },
+            "base": false
+          }
+        ],
+        "includeBase": false,
+        "direct": false
+      },
+      "description": "",
+      "originItem": {
+        "type": "itemCollection"
+      },
+      "actionType": "action",
+      "triggers": [],
+      "cost": [],
+      "uses": {
+        "value": null,
+        "max": null,
+        "recovery": null,
+        "consumeOnSuccess": false
+      },
+      "effects": [],
+      "save": {
+        "trait": null,
+        "difficulty": null,
+        "damageMod": "none"
+      }
+    },
+    "rules": {
+      "attack": {
+        "roll": {
+          "trait": null
+        }
+      }
+    }
+  },
+  "img": "modules/daggerheart-extra-content/assets/modern/M26Taser.webp",
+  "folder": "eu2WFlG2k22SvfVE",
+  "_id": "SZsljKWLF7ArDbyb",
+  "effects": [],
+  "sort": 300000,
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 550,
+      "header": "Special Weapons"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1771859328293,
+    "modifiedTime": 1773426489753,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!SZsljKWLF7ArDbyb"
+}

@@ -1,0 +1,111 @@
+{
+  "name": "Tactical Ballistic Vest",
+  "type": "armor",
+  "system": {
+    "tier": 1,
+    "baseScore": 4,
+    "baseThresholds": {
+      "major": 8,
+      "severe": 17
+    },
+    "description": "<p><strong>Heavy: -1 to Evasion.</strong></p><p>A rugged vest reinforced with ceramic or steel plates. Standard issue for SWAT units and frontline military personnel, this armor is designed to stop high-velocity rounds but its bulk makes the wearer a slightly easier target.</p>",
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "actions": {},
+    "attached": [],
+    "equipped": false,
+    "armorFeatures": [
+      {
+        "value": "heavy",
+        "effectIds": [
+          "ZpdITIbLYWwF089T"
+        ],
+        "actionIds": []
+      }
+    ],
+    "marks": {
+      "value": 0
+    }
+  },
+  "img": "modules/daggerheart-extra-content/assets/modern/TacticalBallisticVest.webp",
+  "folder": "A2GX12WQxsrqdcjQ",
+  "_id": "gxOsjYsDU3hrJ1SG",
+  "effects": [
+    {
+      "name": "Heavy",
+      "description": "-1 to Evasion",
+      "img": "icons/commodities/metal/ingot-worn-iron.webp",
+      "_id": "ZpdITIbLYWwF089T",
+      "type": "base",
+      "system": {
+        "rangeDependence": {
+          "enabled": false,
+          "type": "withinRange",
+          "target": "hostile",
+          "range": "melee"
+        },
+        "changes": [
+          {
+            "key": "system.evasion",
+            "value": -1,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.7.1",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!gxOsjYsDU3hrJ1SG.ZpdITIbLYWwF089T"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 2200,
+      "header": "Armors"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.363",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1771859335365,
+    "modifiedTime": 1773426490059,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!gxOsjYsDU3hrJ1SG"
+}

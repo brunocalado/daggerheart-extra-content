@@ -1,0 +1,59 @@
+{
+  "name": "Resourceful Scavenger",
+  "type": "feature",
+  "img": "icons/creatures/mammals/rodent-rat-diseaed-gray.webp",
+  "system": {
+    "description": "<p>Once per session, you can scrounge for a mundane item or common consumable. Propose what you find and where to the GM. If your proposal is not plausible, the GM may offer an alternative. You can accept the alternative or choose not to expend this feature's use.</p>",
+    "resource": null,
+    "actions": {
+      "oyurYYTFPRK3bhA7": {
+        "type": "effect",
+        "_id": "oyurYYTFPRK3bhA7",
+        "systemPath": "actions",
+        "description": "",
+        "chatDisplay": true,
+        "actionType": "action",
+        "cost": [],
+        "uses": {
+          "value": null,
+          "max": null,
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        }
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "folder": "DqGfWyZ6bkVLOqcw",
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1759319200635,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "qnxTa8w6BznDagDX",
+  "sort": 112500,
+  "_key": "!items!qnxTa8w6BznDagDX"
+}

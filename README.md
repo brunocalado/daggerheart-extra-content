@@ -66,7 +66,7 @@ Search for **Daggerheart - Extra Content** in the Foundry VTT module browser.
 **Link:** 
 
 ```
-https://raw.githubusercontent.com/brunocalado/daggerheart-extra-content/main/module.json
+https://github.com/brunocalado/daggerheart-extra-content/releases/latest/download/module.json
 ```
 
 # Acknowledgments

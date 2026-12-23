@@ -1,0 +1,104 @@
+{
+  "name": "Greater Studded Robes",
+  "type": "armor",
+  "system": {
+    "tier": 2,
+    "baseScore": 3,
+    "baseThresholds": {
+      "major": 7,
+      "severe": 16
+    },
+    "description": "<p><strong>Arcane Channeling: +1 to Spellcast Rolls.</strong></p><p>Lightweight garments reinforced with metal studs, ideal for magic users seeking to channel energy without sacrificing mobility. </p>",
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "actions": {},
+    "attached": [],
+    "equipped": false,
+    "armorFeatures": [],
+    "marks": {
+      "value": 0
+    }
+  },
+  "img": "icons/equipment/chest/robe-layered-purple.webp",
+  "folder": "kORzRdh2KgxH8suD",
+  "effects": [
+    {
+      "name": "Rugged: +1 to Strength Rolls to resist being moved or the Restrained condition.  Hardened leather and treated pelts offering balanced protection with a focus on physical stability.  Brigandine Vest Cumbersome: -1 to Finesse.  A vest of metal plates riveted between layers of heavy fabric, providing solid protection but limiting precision.  Silk-Lined Vestments Nimble: +2 to Evasion.  Enchanted silk garments that prioritize total avoidance over impact absorption.  Spiked Gambeson Sharp: When a melee attacker deals damage to you, they take 1 physical damage.  A padded gambeson with integrated metal spikes designed to punish close-quarters combatants.  Studded Robes Arcane Channeling: +1 to Spellcast Rolls.  Lightweight garments reinforced with metal studs, ideal for magic users seeking to channel energy without sacrificing mobility.  Studded Robes Arcane Channeling",
+      "type": "base",
+      "system": {
+        "rangeDependence": {
+          "enabled": false,
+          "type": "withinRange",
+          "target": "hostile",
+          "range": "melee"
+        },
+        "changes": [
+          {
+            "key": "system.bonuses.roll.spellcast.bonus",
+            "value": "+1",
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "_id": "2DH3Lp7Q2CFoGlBM",
+      "img": "icons/equipment/chest/robe-layered-purple.webp",
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.7.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!zUvcaBE8p2xjX7dX.2DH3Lp7Q2CFoGlBM"
+    }
+  ],
+  "sort": 187500,
+  "ownership": {
+    "default": 0,
+    "zWDd1mciIe4rp82O": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 320
+    }
+  },
+  "_stats": {
+    "compendiumSource": "Item.zUvcaBE8p2xjX7dX",
+    "duplicateSource": "Item.qzaU1RnnjoZVAtAU",
+    "exportSource": null,
+    "coreVersion": "14.363",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827690122,
+    "modifiedTime": 1773426488575,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "zUvcaBE8p2xjX7dX",
+  "_key": "!items!zUvcaBE8p2xjX7dX"
+}

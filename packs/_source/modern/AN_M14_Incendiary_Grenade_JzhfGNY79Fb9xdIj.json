@@ -1,0 +1,213 @@
+{
+  "name": "AN-M14 Incendiary Grenade",
+  "type": "consumable",
+  "system": {
+    "description": "<p>Commonly known as a thermite grenade, it generates intense heat reaching 2,204°C, capable of melting through steel or destroying sensitive equipment. The fire burns for 3 rotations (approx. 40 seconds).</p><p>All creatures within Melee range must make an Agility Reaction Roll (Difficulty 16) or Reaction Roll (16). On a failure, take 3d20+15 direct physical damage. On a success, take half damage. Any creature that moves through it while it is still burning must make a Reaction Roll again.</p><p><strong>Throwing Rule:</strong> To throw a grenade, make an Agility roll: you reach Close range on a 10+ and Far range on a 14+.</p>",
+    "actions": {
+      "aSleeffktiX9B5ek": {
+        "type": "effect",
+        "_id": "aSleeffktiX9B5ek",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "quantity",
+            "value": 1,
+            "itemId": "JzhfGNY79Fb9xdIj",
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Item",
+        "range": ""
+      },
+      "4gNMcy7XOlZj6KVo": {
+        "type": "attack",
+        "_id": "4gNMcy7XOlZj6KVo",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "damage": {
+          "parts": [],
+          "includeBase": false,
+          "direct": false
+        },
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "effects": [],
+        "roll": {
+          "type": "attack",
+          "trait": "agility",
+          "difficulty": null,
+          "bonus": null,
+          "advState": "neutral",
+          "diceRolling": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "compare": null,
+            "treshold": null
+          },
+          "useDefault": false
+        },
+        "save": {
+          "trait": null,
+          "difficulty": null,
+          "damageMod": "none"
+        },
+        "name": "Throw",
+        "range": ""
+      },
+      "oxAB4ixqlMbRylK8": {
+        "type": "attack",
+        "_id": "oxAB4ixqlMbRylK8",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "damage": {
+          "parts": [
+            {
+              "value": {
+                "custom": {
+                  "enabled": true,
+                  "formula": "3d20+15"
+                },
+                "multiplier": "prof",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "bonus": null
+              },
+              "applyTo": "hitPoints",
+              "type": [
+                "physical"
+              ],
+              "base": false,
+              "resultBased": false,
+              "valueAlt": {
+                "multiplier": "prof",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "bonus": null,
+                "custom": {
+                  "enabled": false,
+                  "formula": ""
+                }
+              }
+            }
+          ],
+          "includeBase": false,
+          "direct": true
+        },
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "effects": [],
+        "roll": {
+          "type": null,
+          "trait": null,
+          "difficulty": null,
+          "bonus": null,
+          "advState": "neutral",
+          "diceRolling": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "compare": null,
+            "treshold": null
+          },
+          "useDefault": false
+        },
+        "save": {
+          "trait": "agility",
+          "difficulty": 16,
+          "damageMod": "half"
+        },
+        "name": "Reaction and Damage",
+        "range": ""
+      }
+    },
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "quantity": 1,
+    "consumeOnUse": true,
+    "destroyOnEmpty": true
+  },
+  "img": "modules/daggerheart-extra-content/assets/modern/AN-M14IncendiaryGrenade.webp",
+  "folder": "PYWdizjaeirrxs3t",
+  "_id": "JzhfGNY79Fb9xdIj",
+  "effects": [],
+  "sort": 800000,
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 1200,
+      "header": "Ordnance"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1771859305565,
+    "modifiedTime": 1773426489569,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!JzhfGNY79Fb9xdIj"
+}

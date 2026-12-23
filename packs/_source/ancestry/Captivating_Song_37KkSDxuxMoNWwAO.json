@@ -1,0 +1,38 @@
+{
+  "name": "Captivating Song",
+  "type": "feature",
+  "img": "icons/creatures/claws/claw-talons-glowing-orange.webp",
+  "system": {
+    "description": "<p>Once per rest, you can make a Presence Roll against all adversaries within Close range who can hear you. On a success, targets become temporarily Vulnerable until you take damage or you act again.</p>",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "folder": "DqGfWyZ6bkVLOqcw",
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758235663089,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "37KkSDxuxMoNWwAO",
+  "sort": 2700000,
+  "_key": "!items!37KkSDxuxMoNWwAO"
+}

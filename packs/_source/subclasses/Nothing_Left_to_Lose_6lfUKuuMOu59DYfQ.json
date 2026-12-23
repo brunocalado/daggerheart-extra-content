@@ -1,0 +1,35 @@
+{
+  "name": "Nothing Left to Lose",
+  "type": "feature",
+  "img": "icons/skills/wounds/injury-face-impact-orange.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>You've already been through enough. When you have 3 or more Stress marked, you stop taking disadvantage from any source. You've simply stopped caring enough to be rattled.</p>",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "featureForm": "passive"
+  },
+  "effects": [],
+  "folder": "DyVEpxXifRaxZGXU",
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.6",
+    "createdTime": 1777320494438,
+    "modifiedTime": 1777382576903,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "6lfUKuuMOu59DYfQ",
+  "sort": 200000,
+  "_key": "!items!6lfUKuuMOu59DYfQ"
+}

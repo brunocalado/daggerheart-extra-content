@@ -1,0 +1,80 @@
+{
+  "name": "Chronos Digital Timer",
+  "type": "consumable",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "A precise electronic countdown device. It can be set to trigger an explosion after a specific duration, allowing for delayed or synchronized detonations without the need for a manual signal.",
+    "quantity": 1,
+    "actions": {
+      "88iHV0DPaGtAp6cW": {
+        "type": "effect",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "quantity",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Use",
+        "range": "",
+        "_id": "88iHV0DPaGtAp6cW"
+      }
+    },
+    "consumeOnUse": true,
+    "destroyOnEmpty": true
+  },
+  "img": "modules/daggerheart-extra-content/assets/modern/detonator.webp",
+  "folder": "PYWdizjaeirrxs3t",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 80,
+      "header": "Ordnance"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772712078909,
+    "modifiedTime": 1773426489305,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "25eT3F9UqwLOO5RW",
+  "sort": 600000,
+  "_key": "!items!25eT3F9UqwLOO5RW"
+}

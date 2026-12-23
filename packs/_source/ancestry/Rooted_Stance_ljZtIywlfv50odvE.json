@@ -1,0 +1,96 @@
+{
+  "name": "Rooted Stance",
+  "type": "feature",
+  "img": "icons/creatures/magical/spirit-undead-ghost-tan-teal.webp",
+  "system": {
+    "description": "<p>As an action, you can root yourself into the ground. While rooted, you cannot be moved by any means and you gain a +2 bonus to your damage thresholds. You cannot move until you use an action to unroot yourself.</p><p></p>",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [
+    {
+      "name": "Rooted Stance",
+      "type": "base",
+      "system": {
+        "rangeDependence": {
+          "enabled": false,
+          "type": "withinRange",
+          "target": "hostile",
+          "range": "melee"
+        },
+        "changes": [
+          {
+            "key": "system.damageThresholds.severe",
+            "value": "+2",
+            "priority": null,
+            "type": "add"
+          },
+          {
+            "key": "system.damageThresholds.major",
+            "value": "+2",
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "_id": "PkB8uEshAHROUhHr",
+      "img": "icons/magic/life/heart-cross-blue.webp",
+      "disabled": true,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.1.2",
+        "createdTime": 1758239132389,
+        "modifiedTime": 1758239202125,
+        "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+      },
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!ljZtIywlfv50odvE.PkB8uEshAHROUhHr"
+    }
+  ],
+  "folder": "DqGfWyZ6bkVLOqcw",
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.363",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758237700865,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "ljZtIywlfv50odvE",
+  "sort": 1900000,
+  "_key": "!items!ljZtIywlfv50odvE"
+}

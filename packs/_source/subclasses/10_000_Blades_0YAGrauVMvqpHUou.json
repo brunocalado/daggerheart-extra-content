@@ -1,0 +1,71 @@
+{
+  "folder": "bSFGGHHlSpUUZxO7",
+  "name": "10,000 Blades",
+  "type": "feature",
+  "_id": "0YAGrauVMvqpHUou",
+  "img": "modules/daggerheart-extra-content/assets/classes/blade-regent.webp",
+  "system": {
+    "description": "<p>Increase the number of tokens placed when you activate Hovering Blades by 1 (to 6 total).</p><p></p><p><span class=\"citation-137 citation-end-137\">While Hovering Blades is active, you can mark 1 Stress </span><span class=\"citation-136 citation-end-136\">to add 2 tokens to this card</span>.</p><p></p><pre><code>Foundry VTT Note: You need to manually edit Hovering Blades.</code></pre>",
+    "resource": null,
+    "actions": {
+      "jXFMbDwNQKHeZeAa": {
+        "type": "effect",
+        "_id": "jXFMbDwNQKHeZeAa",
+        "systemPath": "actions",
+        "description": "",
+        "chatDisplay": true,
+        "actionType": "action",
+        "cost": [
+          {
+            "scalable": false,
+            "key": "stress",
+            "value": 1,
+            "keyIsID": false,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Mark Stress",
+        "img": "modules/daggerheart-extra-content/assets/classes/blade-regent.webp",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "sort": 600000,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1762779391102,
+    "modifiedTime": 1772710915031,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!0YAGrauVMvqpHUou"
+}

@@ -1,0 +1,116 @@
+{
+  "name": "Concealable Kevlar Vest",
+  "type": "armor",
+  "system": {
+    "tier": 1,
+    "baseScore": 3,
+    "baseThresholds": {
+      "major": 6,
+      "severe": 13
+    },
+    "description": "<p><strong>Concealable: You have advantage on Finesse or Agility rolls made to hide this armor under normal clothing.</strong></p><p>A lightweight, high-strength synthetic fiber vest designed to be worn discreetly under a shirt or jacket. It is the standard choice for undercover officers and private security details who need protection without drawing attention.</p>",
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "actions": {},
+    "attached": [],
+    "equipped": false,
+    "armorFeatures": [
+      {
+        "value": "veryheavy",
+        "effectIds": [
+          "t3J3qGuUIZ2bVp3z"
+        ],
+        "actionIds": []
+      }
+    ],
+    "marks": {
+      "value": 0
+    }
+  },
+  "img": "modules/daggerheart-extra-content/assets/modern/ConcealableKevlarVest.webp",
+  "folder": "A2GX12WQxsrqdcjQ",
+  "_id": "zdcLl1VP7ZsTNpEO",
+  "effects": [
+    {
+      "name": "Very Heavy",
+      "description": "-2 to Evasion; -1 to Agility",
+      "img": "icons/commodities/metal/ingot-stamped-steel.webp",
+      "_id": "t3J3qGuUIZ2bVp3z",
+      "type": "base",
+      "system": {
+        "rangeDependence": {
+          "enabled": false,
+          "type": "withinRange",
+          "target": "hostile",
+          "range": "melee"
+        },
+        "changes": [
+          {
+            "key": "system.evasion",
+            "value": -2,
+            "type": "add"
+          },
+          {
+            "key": "system.traits.agility.value",
+            "value": -1,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.7.1",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!zdcLl1VP7ZsTNpEO.t3J3qGuUIZ2bVp3z"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 500,
+      "header": "Armors"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.363",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1771859335365,
+    "modifiedTime": 1773426490628,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!zdcLl1VP7ZsTNpEO"
+}

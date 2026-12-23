@@ -1,0 +1,44 @@
+{
+  "folder": null,
+  "name": "Fetch",
+  "type": "ancestry",
+  "img": "modules/daggerheart-extra-content/assets/ancestry/Fetch.webp",
+  "system": {
+    "description": "<p>Born as living echoes from the psychic residue of powerful, forgotten memories, the Fetch are beings without a true face of their own. They are drawn to those with strong personalities, subconsciously mirroring their appearances and mannerisms as a form of empathy or envy. A Fetch's greatest tragedy and driving purpose is to feel a genuine sense of self, but they are cursed to be mere copies, forever wearing the faces of others while feeling hollow within. This deep-seated melancholy drives them to seek out intense experiences, hoping that one day they might forge an identity that will finally stick.</p>",
+    "features": [
+      {
+        "type": "primary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.77gpPangW7blzSev"
+      },
+      {
+        "type": "secondary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.pxzY9ktMP2vcGNLN"
+      }
+    ],
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758306731894,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "yFooayv6zwQGiYwi",
+  "sort": 600000,
+  "_key": "!items!yFooayv6zwQGiYwi"
+}

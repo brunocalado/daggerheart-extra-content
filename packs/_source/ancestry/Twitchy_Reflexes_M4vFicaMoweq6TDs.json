@@ -1,0 +1,71 @@
+{
+  "name": "Twitchy Reflexes",
+  "type": "feature",
+  "img": "icons/creatures/mammals/rodent-rat-diseaed-gray.webp",
+  "system": {
+    "description": "<p>When you make a reaction roll, you can spend a Hope to gain advantage on the roll.</p>",
+    "resource": null,
+    "actions": {
+      "I4LchVLicQa4YCg3": {
+        "type": "effect",
+        "_id": "I4LchVLicQa4YCg3",
+        "systemPath": "actions",
+        "description": "<p>When you make a reaction roll, you can spend a Hope to gain advantage on the roll.</p>",
+        "chatDisplay": true,
+        "actionType": "action",
+        "cost": [
+          {
+            "keyIsID": false,
+            "key": "hope",
+            "value": 1,
+            "scalable": false,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Hope",
+        "img": "icons/creatures/mammals/rodent-rat-diseaed-gray.webp",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "folder": "DqGfWyZ6bkVLOqcw",
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1759318830671,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "M4vFicaMoweq6TDs",
+  "sort": 3900000,
+  "_key": "!items!M4vFicaMoweq6TDs"
+}

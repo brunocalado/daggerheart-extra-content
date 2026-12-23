@@ -1,0 +1,81 @@
+{
+  "folder": "fsfPYPvNvqaupTct",
+  "name": "Scroll of Sanctuary",
+  "type": "consumable",
+  "img": "icons/sundries/scrolls/scroll-bound-gold-brown.webp",
+  "system": {
+    "description": "<p><strong>Scroll of Sanctuary:</strong> A roll of ancient, vellum parchment inscribed with glowing silver ink that pulses with a rhythmic, soothing light. When read aloud, the words dissolve into a shimmering dome of absolute stillness that smells of lavender and old books.<br /><br /><strong>Feature:</strong> You can read this scroll, creating a Very Close sphere of calm centered on you for one Scene. No Adversary can willingly enter this space. Spells and ranged attacks can still pass through the boundary. The effect ends immediately if anyone from inside the sphere makes an attack against an Adversary.<br /><br /> </p>",
+    "quantity": 1,
+    "actions": {
+      "ZJCjRbkCPeblQT0V": {
+        "type": "effect",
+        "_id": "ZJCjRbkCPeblQT0V",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "quantity",
+            "value": 1,
+            "itemId": "cubjlexUlb7oeNVx",
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Item",
+        "range": ""
+      }
+    },
+    "consumeOnUse": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "destroyOnEmpty": true
+  },
+  "effects": [],
+  "sort": 1000000,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 120,
+      "tier": 2
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": "Item.OlUJXxiMppDKUYCa",
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827694627,
+    "modifiedTime": 1773426488807,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "cubjlexUlb7oeNVx",
+  "_key": "!items!cubjlexUlb7oeNVx"
+}

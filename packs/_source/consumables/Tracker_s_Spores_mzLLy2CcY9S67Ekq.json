@@ -1,0 +1,81 @@
+{
+  "folder": "fsfPYPvNvqaupTct",
+  "name": "Tracker's Spores",
+  "type": "consumable",
+  "img": "icons/commodities/flowers/dandelion-pod-blue.webp",
+  "system": {
+    "description": "<p><strong>Tracker's Spores:</strong> A pinch of luminescent, pale-blue pollen that feels strangely heavy and vibrates with a faint, rhythmic hum. When released, the spores do not fall but instead drift with a predatory intent, seeking out the warmth and movement of living breath.<br /><br /><strong>Feature:</strong> When released into the air, these spores float and cling to all living creatures within Far range. For the remainder of the Scene, any creature touched by these spores cannot become Hidden.<br /><br /></p>",
+    "quantity": 1,
+    "actions": {
+      "j5Rb88SGD5jbUVBZ": {
+        "type": "effect",
+        "_id": "j5Rb88SGD5jbUVBZ",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "quantity",
+            "value": 1,
+            "itemId": "mzLLy2CcY9S67Ekq",
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Use",
+        "range": ""
+      }
+    },
+    "consumeOnUse": true,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "destroyOnEmpty": true
+  },
+  "effects": [],
+  "sort": 1300000,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 220,
+      "tier": 3
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": "Item.llQzAPZhM9wf01z0",
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827694627,
+    "modifiedTime": 1773426488843,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "mzLLy2CcY9S67Ekq",
+  "_key": "!items!mzLLy2CcY9S67Ekq"
+}

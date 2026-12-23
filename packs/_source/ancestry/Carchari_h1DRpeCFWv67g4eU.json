@@ -1,0 +1,44 @@
+{
+  "folder": null,
+  "name": "Carchari",
+  "type": "ancestry",
+  "img": "modules/daggerheart-extra-content/assets/ancestry/Carchari.webp",
+  "system": {
+    "description": "<p>Carchari are formidable humanoid sharks with tough, cartilaginous skin that can range from smooth and sleek to rough like sandpaper. Their appearances vary widely, with features resembling many types of sharks, such as the distinct head of a hammerhead or the sleek form of a mako. They possess multiple rows of sharp, serrated teeth that are constantly replaced throughout their lives, and their dark, perceptive eyes are adept at seeing in low-light conditions. Most Carchari have a prominent dorsal fin and all possess gills on their necks or torsos, allowing them to breathe underwater. Carchari typically range from 1.5 to 2.1 meters in height and live for roughly 100 years.</p>",
+    "features": [
+      {
+        "type": "secondary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.Kl3R0AHaZMHO9uIQ"
+      },
+      {
+        "type": "primary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.eb0IIhqkuOBg6JCb"
+      }
+    ],
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1759337023891,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "h1DRpeCFWv67g4eU",
+  "sort": 800000,
+  "_key": "!items!h1DRpeCFWv67g4eU"
+}

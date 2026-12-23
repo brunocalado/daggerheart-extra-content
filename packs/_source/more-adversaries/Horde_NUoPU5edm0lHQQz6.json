@@ -1,0 +1,23 @@
+{
+  "type": "Actor",
+  "folder": "J42aGzKmXOhdPffC",
+  "name": "Horde",
+  "color": "#219129",
+  "sorting": "a",
+  "_id": "NUoPU5edm0lHQQz6",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.5.4",
+    "createdTime": 1768997619467,
+    "modifiedTime": 1768997619467,
+    "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+  },
+  "_key": "!folders!NUoPU5edm0lHQQz6"
+}

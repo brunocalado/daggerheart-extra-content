@@ -1,0 +1,72 @@
+{
+  "name": "Forced Adaptation",
+  "type": "feature",
+  "img": "icons/skills/wounds/injury-pain-body-orange.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>You don't panic easily — you've been through worse (or at least you believe so). When you mark your last Armor Slot, you may mark 1 Stress to reduce the attack's severity by one threshold before marking HP.</p><p></p>",
+    "resource": null,
+    "actions": {
+      "HjNF0KazXeQv2vOS": {
+        "type": "effect",
+        "_id": "HjNF0KazXeQv2vOS",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "stress",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Mark Stress",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "featureForm": "passive"
+  },
+  "effects": [],
+  "folder": "DyVEpxXifRaxZGXU",
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.6",
+    "createdTime": 1777318105365,
+    "modifiedTime": 1777383323418,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "BOXXz9rJrfw9d4lk",
+  "sort": 100000,
+  "_key": "!items!BOXXz9rJrfw9d4lk"
+}

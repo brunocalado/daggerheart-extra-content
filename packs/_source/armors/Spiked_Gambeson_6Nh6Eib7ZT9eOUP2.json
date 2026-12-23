@@ -1,0 +1,150 @@
+{
+  "name": "Spiked Gambeson",
+  "type": "armor",
+  "system": {
+    "tier": 1,
+    "baseScore": 3,
+    "baseThresholds": {
+      "major": 5,
+      "severe": 11
+    },
+    "description": "<p><strong>Barbed: When you take Major damage or higher from a melee attacker, you may mark 1 Stress to deal 1 physical damage to them.</strong></p><p>A padded gambeson with integrated metal spikes designed to punish close-quarters combatants who land heavy blows. </p>",
+    "actions": {
+      "XFbyjUk6JNwD7ExM": {
+        "type": "effect",
+        "_id": "XFbyjUk6JNwD7ExM",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "stress",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Mark Stress",
+        "range": ""
+      },
+      "jvEgVI44NMHZuiTp": {
+        "type": "damage",
+        "_id": "jvEgVI44NMHZuiTp",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "damage": {
+          "parts": [
+            {
+              "value": {
+                "custom": {
+                  "enabled": true,
+                  "formula": "1"
+                },
+                "multiplier": "prof",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "bonus": null
+              },
+              "applyTo": "hitPoints",
+              "type": [
+                "physical"
+              ],
+              "base": false,
+              "resultBased": false,
+              "valueAlt": {
+                "multiplier": "prof",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "bonus": null,
+                "custom": {
+                  "enabled": false,
+                  "formula": ""
+                }
+              }
+            }
+          ],
+          "includeBase": false,
+          "direct": false
+        },
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "effects": [],
+        "name": "Damage",
+        "range": ""
+      }
+    },
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "attached": [],
+    "equipped": false,
+    "armorFeatures": [],
+    "marks": {
+      "value": 0
+    }
+  },
+  "img": "icons/equipment/chest/breastplate-rivited-red.webp",
+  "folder": "ddoEi4VSPEbbeHMw",
+  "_id": "6Nh6Eib7ZT9eOUP2",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "zWDd1mciIe4rp82O": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 55
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827690122,
+    "modifiedTime": 1773426488496,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!6Nh6Eib7ZT9eOUP2"
+}

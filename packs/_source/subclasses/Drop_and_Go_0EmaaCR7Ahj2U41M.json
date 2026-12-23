@@ -1,0 +1,35 @@
+{
+  "name": "Drop and Go",
+  "type": "feature",
+  "img": "icons/magic/movement/trail-streak-impact-blue.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>You are used to getting something from point A to point B without anyone noticing. Once per scene, you may move to any ally within Close range and pass them an item, clear 1 of their Stress, or give them a Hope — all without need to make an action roll or drawing attention to yourself. Describe how you slip through unnoticed.</p>",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "featureForm": "passive"
+  },
+  "effects": [],
+  "folder": "h3Ek1RDXON63u45f",
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.6",
+    "createdTime": 1777321768724,
+    "modifiedTime": 1777382691454,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "0EmaaCR7Ahj2U41M",
+  "sort": 400000,
+  "_key": "!items!0EmaaCR7Ahj2U41M"
+}

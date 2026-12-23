@@ -1,0 +1,64 @@
+{
+  "folder": "LUfLbl07Nu5fAMLn",
+  "name": "Psion (Axiom)",
+  "type": "subclass",
+  "_id": "bQMybQa340rpMCR8",
+  "img": "modules/daggerheart-extra-content/assets/classes/psychic-psion.webp",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "<p>Play the Psion if you want to master the raw, fundamental energies of psionics, enhancing your powers beyond their normal limits.</p><p></p><img src=\"modules/daggerheart-extra-content/assets/classes/psychic-psion.webp\" height=\"300\" />",
+    "spellcastingTrait": "knowledge",
+    "features": [
+      {
+        "type": "foundation",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.hRIq3JkT9ZwZr5Qf"
+      },
+      {
+        "type": "specialization",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.aKNaVPnQeDzCZl6w"
+      },
+      {
+        "type": "specialization",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.UOiFsix0pZrccp1y"
+      },
+      {
+        "type": "mastery",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.eM46wwEPFHNI99sq"
+      },
+      {
+        "type": "foundation",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.RMv4vfeJZM66DdWW"
+      },
+      {
+        "type": "mastery",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.T7KqcNAP7Z9dN02H"
+      }
+    ],
+    "featureState": 1,
+    "isMulticlass": false,
+    "linkedClass": "Compendium.daggerheart-extra-content.classes.Item.m0xIb9uq6tlZdsoz"
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "OpE6IaYASaFYVfna": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.363",
+    "systemId": "daggerheart",
+    "systemVersion": "2.2.6",
+    "createdTime": 1762958013429,
+    "modifiedTime": 1779549027365,
+    "lastModifiedBy": "De4OiLpCxe1seN7a"
+  },
+  "_key": "!items!bQMybQa340rpMCR8"
+}

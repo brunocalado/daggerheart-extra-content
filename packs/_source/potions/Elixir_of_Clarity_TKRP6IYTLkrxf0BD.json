@@ -1,0 +1,106 @@
+{
+  "folder": "BmZJHh5RVftjkgrK",
+  "name": "Elixir of Clarity",
+  "type": "consumable",
+  "_id": "TKRP6IYTLkrxf0BD",
+  "img": "icons/consumables/potions/bottle-conical-corked-cyan.webp",
+  "system": {
+    "description": "<p>Elixir of Clarity: An ancient, perfectly still water that reflects a version of the world without shadows. It allows a hero to strike with impossible precision, ignoring all distractions.<br /><br />Feature: When you consume this, roll [[/r 1d10]]. On your next Action Roll, you may replace the result of either your Hope Die or Fear Die with the value rolled on that d10.<br /><br /> </p>",
+    "quantity": 1,
+    "actions": {
+      "GPr2IedhpHSQXAml": {
+        "type": "attack",
+        "_id": "GPr2IedhpHSQXAml",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "consumeOnSuccess": false,
+            "scalable": false,
+            "key": "quantity",
+            "value": 1,
+            "itemId": "TKRP6IYTLkrxf0BD",
+            "step": null
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "damage": {
+          "parts": [],
+          "includeBase": false,
+          "direct": false
+        },
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "effects": [],
+        "roll": {
+          "type": "diceSet",
+          "trait": null,
+          "difficulty": null,
+          "bonus": null,
+          "advState": "neutral",
+          "diceRolling": {
+            "multiplier": "flat",
+            "flatMultiplier": 1,
+            "dice": "d10",
+            "compare": null,
+            "treshold": null
+          },
+          "useDefault": false
+        },
+        "save": {
+          "trait": null,
+          "difficulty": null,
+          "damageMod": "none"
+        },
+        "name": "Spend Item",
+        "range": ""
+      }
+    },
+    "consumeOnUse": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "destroyOnEmpty": true
+  },
+  "effects": [],
+  "sort": 112500,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 260,
+      "tier": 3
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827706460,
+    "modifiedTime": 1773426488623,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!TKRP6IYTLkrxf0BD"
+}

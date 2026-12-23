@@ -1,0 +1,804 @@
+{
+  "folder": "3ZuuOFFNrzGwPd7Z",
+  "name": "Great Mimic",
+  "type": "adversary",
+  "img": "modules/daggerheart-extra-content/assets/adversaries/GreatMimic.webp",
+  "system": {
+    "description": "<p>A creature that has adapted to blend in with its surroundings, taking on the appearance of any structure to catch its prey. It is surprisingly intelligent, using its cunning to hunt.</p><p></p>",
+    "resistance": {
+      "physical": {
+        "resistance": false,
+        "immunity": false,
+        "reduction": 0
+      },
+      "magical": {
+        "resistance": false,
+        "immunity": false,
+        "reduction": 0
+      }
+    },
+    "tier": 3,
+    "type": "solo",
+    "notes": "",
+    "difficulty": 18,
+    "hordeHp": 1,
+    "damageThresholds": {
+      "major": 18,
+      "severe": 41
+    },
+    "resources": {
+      "hitPoints": {
+        "value": 0,
+        "max": 10,
+        "isReversed": true
+      },
+      "stress": {
+        "value": 0,
+        "max": 6,
+        "isReversed": true
+      }
+    },
+    "attack": {
+      "name": "Pseudopod",
+      "img": "icons/skills/melee/blood-slash-foam-red.webp",
+      "_id": "pEdvfqSo4tVRcIUI",
+      "systemPath": "attack",
+      "chatDisplay": false,
+      "type": "attack",
+      "range": "close",
+      "target": {
+        "type": "any",
+        "amount": 1
+      },
+      "roll": {
+        "type": "attack",
+        "trait": null,
+        "difficulty": null,
+        "bonus": 4,
+        "advState": "neutral",
+        "diceRolling": {
+          "multiplier": "prof",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "compare": null,
+          "treshold": null
+        },
+        "useDefault": false
+      },
+      "damage": {
+        "parts": [
+          {
+            "value": {
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "flatMultiplier": 3,
+              "dice": "d10",
+              "bonus": null,
+              "multiplier": "flat"
+            },
+            "applyTo": "hitPoints",
+            "type": [
+              "physical"
+            ],
+            "resultBased": false,
+            "valueAlt": {
+              "multiplier": "prof",
+              "flatMultiplier": 1,
+              "dice": "d6",
+              "bonus": null,
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              }
+            },
+            "base": false
+          }
+        ],
+        "includeBase": false,
+        "direct": false
+      },
+      "description": "",
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+        "value": null,
+        "max": null,
+        "recovery": null,
+        "consumeOnSuccess": false
+      },
+      "effects": [],
+      "save": {
+        "trait": null,
+        "difficulty": null,
+        "damageMod": "none"
+      },
+      "baseAction": false,
+      "originItem": {
+        "type": "itemCollection"
+      },
+      "triggers": []
+    },
+    "experiences": {
+      "wfRtoog70CT3Ohxk": {
+        "name": "Ambush",
+        "value": 3,
+        "description": ""
+      },
+      "zUWkElNNIRVPXw6c": {
+        "name": "Huge",
+        "description": "",
+        "value": 3
+      }
+    },
+    "bonuses": {
+      "roll": {
+        "attack": {
+          "bonus": 0,
+          "dice": []
+        },
+        "action": {
+          "bonus": 0,
+          "dice": []
+        },
+        "reaction": {
+          "bonus": 0,
+          "dice": []
+        }
+      },
+      "damage": {
+        "physical": {
+          "bonus": 0,
+          "dice": []
+        },
+        "magical": {
+          "bonus": 0,
+          "dice": []
+        }
+      }
+    },
+    "motivesAndTactics": "ambush, blend in, capture prey, deceive",
+    "attribution": {},
+    "size": "custom",
+    "criticalThreshold": 20,
+    "rules": {
+      "conditionImmunities": {
+        "hidden": false,
+        "restrained": false,
+        "vulnerable": false
+      },
+      "damageReduction": {
+        "thresholdImmunities": {
+          "minor": false
+        },
+        "reduceSeverity": {
+          "magical": 0,
+          "physical": 0
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Mimic",
+    "displayName": 30,
+    "actorLink": false,
+    "width": 8,
+    "height": 8,
+    "texture": {
+      "src": "modules/daggerheart-extra-content/assets/adversaries/GreatMimic-Token.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.hitPoints"
+    },
+    "bar2": {
+      "attribute": "resources.stress"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 8
+  },
+  "items": [
+    {
+      "name": "False Appearance - Passive",
+      "type": "feature",
+      "system": {
+        "description": "<p>False Appearance - Passive: While motionless, the mimic is indistinguishable from an structure.</p><p></p>",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "multiclassOrigin": false,
+        "attribution": {},
+        "featureForm": "passive"
+      },
+      "_id": "s5T9dq1ahesVIltU",
+      "img": "systems/daggerheart/assets/icons/documents/items/stars-stack.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "YUtlcC1DVzkirPaJ": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.5.4",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_key": "!actors.items!Uu7RvfCQnjz6CNhI.s5T9dq1ahesVIltU"
+    },
+    {
+      "name": "Swallow - Passive",
+      "type": "feature",
+      "system": {
+        "description": "<p>Swallow  - Passive: When you make an attack against a target within Close range, they must succeed on a Strength Reaction Roll or become Engulfed.</p>",
+        "resource": null,
+        "actions": {
+          "mnIRXB4iituWwXzb": {
+            "type": "attack",
+            "_id": "mnIRXB4iituWwXzb",
+            "systemPath": "actions",
+            "description": "",
+            "chatDisplay": true,
+            "actionType": "action",
+            "cost": [],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "damage": {
+              "parts": [],
+              "includeBase": false,
+              "direct": false
+            },
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "effects": [],
+            "roll": {
+              "type": "attack",
+              "trait": null,
+              "difficulty": null,
+              "bonus": null,
+              "advState": "neutral",
+              "diceRolling": {
+                "multiplier": "prof",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "compare": null,
+                "treshold": null
+              },
+              "useDefault": false
+            },
+            "save": {
+              "trait": "strength",
+              "difficulty": null,
+              "damageMod": "none"
+            },
+            "name": "Strength Reaction",
+            "img": "systems/daggerheart/assets/icons/documents/items/stars-stack.svg",
+            "range": "",
+            "baseAction": false,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "triggers": []
+          }
+        },
+        "originItemType": null,
+        "multiclassOrigin": false,
+        "attribution": {},
+        "featureForm": "passive"
+      },
+      "_id": "MqwXhJNKV1Cb1fkd",
+      "img": "systems/daggerheart/assets/icons/documents/items/stars-stack.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "YUtlcC1DVzkirPaJ": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.5.4",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_key": "!actors.items!Uu7RvfCQnjz6CNhI.MqwXhJNKV1Cb1fkd"
+    },
+    {
+      "name": "Lick of Acid - Action",
+      "type": "feature",
+      "system": {
+        "description": "<p>Lick of Acid - Action (Spend 2 Fear): The mimic forces a target within Melee range to make a Strength Reaction Roll. On a failure, the target takes [[/r 3d10+6]] direct magic damage and marks a slot of armor without receive its benefit.</p><p></p>",
+        "resource": null,
+        "actions": {
+          "BBMH2DuckPmZfugk": {
+            "type": "attack",
+            "_id": "BBMH2DuckPmZfugk",
+            "systemPath": "actions",
+            "description": "",
+            "chatDisplay": true,
+            "actionType": "action",
+            "cost": [
+              {
+                "scalable": false,
+                "key": "fear",
+                "value": 2,
+                "step": null,
+                "consumeOnSuccess": false,
+                "itemId": null
+              }
+            ],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "damage": {
+              "parts": [
+                {
+                  "value": {
+                    "custom": {
+                      "enabled": false,
+                      "formula": ""
+                    },
+                    "flatMultiplier": 3,
+                    "dice": "d10",
+                    "bonus": 6,
+                    "multiplier": "flat"
+                  },
+                  "applyTo": "hitPoints",
+                  "type": [
+                    "magical"
+                  ],
+                  "base": false,
+                  "resultBased": false,
+                  "valueAlt": {
+                    "multiplier": "prof",
+                    "flatMultiplier": 1,
+                    "dice": "d6",
+                    "bonus": null,
+                    "custom": {
+                      "enabled": false,
+                      "formula": ""
+                    }
+                  }
+                }
+              ],
+              "includeBase": false,
+              "direct": false
+            },
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "effects": [],
+            "roll": {
+              "type": null,
+              "trait": null,
+              "difficulty": null,
+              "bonus": null,
+              "advState": "neutral",
+              "diceRolling": {
+                "multiplier": "prof",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "compare": null,
+                "treshold": null
+              },
+              "useDefault": false
+            },
+            "save": {
+              "trait": "strength",
+              "difficulty": null,
+              "damageMod": "none"
+            },
+            "name": "Attack",
+            "img": "systems/daggerheart/assets/icons/documents/items/stars-stack.svg",
+            "range": "",
+            "baseAction": false,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "triggers": []
+          }
+        },
+        "originItemType": null,
+        "multiclassOrigin": false,
+        "attribution": {},
+        "featureForm": "passive"
+      },
+      "_id": "D4roid2xzCZ3p4kq",
+      "img": "systems/daggerheart/assets/icons/documents/items/stars-stack.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "YUtlcC1DVzkirPaJ": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.5.4",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_key": "!actors.items!Uu7RvfCQnjz6CNhI.D4roid2xzCZ3p4kq"
+    },
+    {
+      "name": "Momentum",
+      "type": "feature",
+      "system": {
+        "description": "<p>When the Elemental makes a successful attack against a PC, you gain a Fear.</p>",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "multiclassOrigin": false,
+        "attribution": {},
+        "featureForm": "passive"
+      },
+      "img": "icons/skills/melee/strike-weapons-orange.webp",
+      "flags": {},
+      "folder": "Q1khRkuBADdKUgGV",
+      "effects": [],
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.5.4",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "YUtlcC1DVzkirPaJ": 3
+      },
+      "_id": "vWHqaiO3w3pOSEnD",
+      "_key": "!actors.items!Uu7RvfCQnjz6CNhI.vWHqaiO3w3pOSEnD"
+    },
+    {
+      "name": "Shapechanger - Action",
+      "type": "feature",
+      "system": {
+        "description": "<p>Shapechanger - Action: The mimic can use its action to take on the appearance of any structure it has seen that is no larger than a a big tavern.</p><p></p><p>While in this form, the mimic cannot move or take any actions other than to return to its original amorphous form.</p>",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "multiclassOrigin": false,
+        "attribution": {},
+        "featureForm": "passive"
+      },
+      "_id": "yEfGtbUt44Fn6qB1",
+      "img": "systems/daggerheart/assets/icons/documents/items/stars-stack.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "YUtlcC1DVzkirPaJ": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.5.4",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_key": "!actors.items!Uu7RvfCQnjz6CNhI.yEfGtbUt44Fn6qB1"
+    },
+    {
+      "name": "Relentless (3)",
+      "type": "feature",
+      "system": {
+        "description": "<p>The Dragon can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "multiclassOrigin": false,
+        "attribution": {},
+        "featureForm": "passive"
+      },
+      "img": "icons/magic/unholy/silhouette-evil-horned-giant.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "MQSznptE5yLT7kj8": 3,
+        "YUtlcC1DVzkirPaJ": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.5.4",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "T7d8PKqeKkj0dDO7",
+      "_key": "!actors.items!Uu7RvfCQnjz6CNhI.T7d8PKqeKkj0dDO7"
+    },
+    {
+      "name": "Engulfed",
+      "type": "feature",
+      "system": {
+        "description": "<p>Engulf: While swallowed, the target is Blinded, Restrained, and takes [[/r 2d6]] direct physical damage from the acid when spotlighted.</p><p></p><p>An Engulfed target can still make an attack or cast a spell, as long as it doesn’t require them to be able to see their target.</p><p></p><p>The engulfed can try to escape the mimic with a successful strength roll.</p>",
+        "resource": null,
+        "actions": {
+          "Cgvq7tCzUAAPVXH9": {
+            "type": "damage",
+            "_id": "Cgvq7tCzUAAPVXH9",
+            "systemPath": "actions",
+            "description": "",
+            "chatDisplay": true,
+            "actionType": "action",
+            "cost": [],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "damage": {
+              "parts": [
+                {
+                  "value": {
+                    "custom": {
+                      "enabled": false,
+                      "formula": ""
+                    },
+                    "flatMultiplier": 2,
+                    "dice": "d6",
+                    "bonus": null,
+                    "multiplier": "flat"
+                  },
+                  "applyTo": "hitPoints",
+                  "type": [
+                    "physical"
+                  ],
+                  "base": false,
+                  "resultBased": false,
+                  "valueAlt": {
+                    "multiplier": "prof",
+                    "flatMultiplier": 1,
+                    "dice": "d6",
+                    "bonus": null,
+                    "custom": {
+                      "enabled": false,
+                      "formula": ""
+                    }
+                  }
+                }
+              ],
+              "includeBase": false,
+              "direct": false
+            },
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "effects": [],
+            "name": "Damage",
+            "img": "systems/daggerheart/assets/icons/documents/items/stars-stack.svg",
+            "range": "",
+            "baseAction": false,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "triggers": []
+          },
+          "gn4uJLc9vaBNKhKq": {
+            "type": "attack",
+            "_id": "gn4uJLc9vaBNKhKq",
+            "systemPath": "actions",
+            "description": "",
+            "chatDisplay": true,
+            "actionType": "action",
+            "cost": [],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "damage": {
+              "parts": [],
+              "includeBase": false,
+              "direct": false
+            },
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "effects": [],
+            "roll": {
+              "type": null,
+              "trait": null,
+              "difficulty": null,
+              "bonus": null,
+              "advState": "neutral",
+              "diceRolling": {
+                "multiplier": "prof",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "compare": null,
+                "treshold": null
+              },
+              "useDefault": false
+            },
+            "save": {
+              "trait": "strength",
+              "difficulty": null,
+              "damageMod": "none"
+            },
+            "name": "Escape from the Mimic",
+            "img": "systems/daggerheart/assets/icons/documents/items/stars-stack.svg",
+            "range": "",
+            "baseAction": false,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "triggers": []
+          }
+        },
+        "originItemType": null,
+        "multiclassOrigin": false,
+        "attribution": {},
+        "featureForm": "passive"
+      },
+      "_id": "Zs9KwY75pTy4eHw4",
+      "img": "systems/daggerheart/assets/icons/documents/items/stars-stack.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "YUtlcC1DVzkirPaJ": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.5.4",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_key": "!actors.items!Uu7RvfCQnjz6CNhI.Zs9KwY75pTy4eHw4"
+    }
+  ],
+  "effects": [],
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": "Actor.HFoDDFrRRoLOx6rS",
+    "exportSource": null,
+    "coreVersion": "14.363",
+    "systemId": "daggerheart",
+    "systemVersion": "1.5.4",
+    "createdTime": 1768997619603,
+    "modifiedTime": 1768997619603,
+    "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+  },
+  "_id": "Uu7RvfCQnjz6CNhI",
+  "_key": "!actors!Uu7RvfCQnjz6CNhI"
+}

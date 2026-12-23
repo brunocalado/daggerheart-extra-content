@@ -1,0 +1,22 @@
+{
+  "type": "Item",
+  "folder": "OAk7cLFDuS7Zt4x9",
+  "name": "2-Specialization Features",
+  "color": "#007800",
+  "sorting": "a",
+  "_id": "741bxbw6nLiAKhQl",
+  "description": "",
+  "sort": 125000,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.350",
+    "systemId": "daggerheart",
+    "systemVersion": "1.1.2",
+    "lastModifiedBy": "YUtlcC1DVzkirPaJ",
+    "modifiedTime": 1762779506713
+  },
+  "_key": "!folders!741bxbw6nLiAKhQl"
+}

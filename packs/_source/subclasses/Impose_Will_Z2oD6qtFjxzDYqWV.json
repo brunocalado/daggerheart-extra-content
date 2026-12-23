@@ -1,0 +1,119 @@
+{
+  "name": "Impose Will",
+  "type": "feature",
+  "img": "modules/daggerheart-extra-content/assets/classes/psychic-mentalist.webp",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "<p><strong>Once per rest</strong>, make a <strong>Spellcast Roll</strong> against an adversary within <strong>Far</strong> range.</p><p>On a success, you <strong>mark 1 Stress</strong> and shimmering psionic energy visibly connects your mind to the target, briefly overriding their autonomy. You choose one of the following commands. The target must <strong>immediately</strong> obey that command to the best of its ability:</p><ul><li><p>Attack</p></li><li><p>Move</p></li><li><p>Interact with an object</p></li><li><p>Speak</p></li></ul><p>After the target completes the commanded action, the effect ends.</p>",
+    "resource": null,
+    "actions": {
+      "3LekwDtA8szNcC5x": {
+        "type": "attack",
+        "_id": "3LekwDtA8szNcC5x",
+        "systemPath": "actions",
+        "description": "",
+        "chatDisplay": true,
+        "actionType": "action",
+        "cost": [],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "damage": {
+          "parts": [],
+          "includeBase": false,
+          "direct": false
+        },
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "effects": [],
+        "roll": {
+          "type": "attack",
+          "trait": "knowledge",
+          "difficulty": null,
+          "bonus": null,
+          "advState": "neutral",
+          "diceRolling": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "compare": null,
+            "treshold": null
+          },
+          "useDefault": false
+        },
+        "save": {
+          "trait": null,
+          "difficulty": null,
+          "damageMod": "none"
+        },
+        "name": "Impose Will",
+        "img": "modules/daggerheart-extra-content/assets/classes/psychic-mentalist.webp",
+        "range": ""
+      },
+      "doeFM9ZBfqLqbD6f": {
+        "type": "effect",
+        "_id": "doeFM9ZBfqLqbD6f",
+        "systemPath": "actions",
+        "description": "",
+        "chatDisplay": true,
+        "actionType": "action",
+        "cost": [
+          {
+            "scalable": false,
+            "key": "stress",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": 0,
+          "max": "1",
+          "recovery": "shortRest",
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Mark 1 Stress",
+        "img": "modules/daggerheart-extra-content/assets/classes/psychic-mentalist.webp",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "effects": [],
+  "folder": "JndSuQFnSLUFeIML",
+  "ownership": {
+    "default": 0,
+    "OpE6IaYASaFYVfna": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1762953756216,
+    "modifiedTime": 1772710915031,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "Z2oD6qtFjxzDYqWV",
+  "sort": 0,
+  "_key": "!items!Z2oD6qtFjxzDYqWV"
+}

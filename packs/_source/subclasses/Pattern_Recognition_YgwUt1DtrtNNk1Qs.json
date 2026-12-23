@@ -1,0 +1,63 @@
+{
+  "name": "Pattern Recognition",
+  "type": "feature",
+  "img": "icons/magic/symbols/runes-star-pentagon-orange.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>You have spent your life consuming information — news, fiction, documentaries, conspiracy threads — and your brain never stops connecting dots. Once per session, before an action takes place, you may ask the GM one of the following questions and receive an honest answer:</p><ul><li><p>\"What is the most likely thing to go wrong here?\"</p></li><li><p>\"What is this person, place, or situation hiding?\"</p></li><li><p>\"What would I need to do to make this go in my favor?\"</p></li></ul>",
+    "resource": null,
+    "actions": {
+      "gdr1PBlgPJjY8r5N": {
+        "type": "effect",
+        "_id": "gdr1PBlgPJjY8r5N",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [],
+        "uses": {
+          "value": 0,
+          "max": "1",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Use",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "featureForm": "passive"
+  },
+  "effects": [],
+  "folder": "DyVEpxXifRaxZGXU",
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.6",
+    "createdTime": 1777320131768,
+    "modifiedTime": 1777383402193,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "YgwUt1DtrtNNk1Qs",
+  "sort": 50000,
+  "_key": "!items!YgwUt1DtrtNNk1Qs"
+}

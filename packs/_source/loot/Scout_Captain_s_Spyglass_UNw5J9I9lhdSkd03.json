@@ -1,0 +1,42 @@
+{
+  "folder": "m6CQftWOP7WA2rLI",
+  "name": "Scout Captain's Spyglass",
+  "type": "loot",
+  "img": "icons/tools/navigation/spyglass-telescope-brass.webp",
+  "system": {
+    "description": "<p>Scout Captain's Spyglass: (Utility) When looking through this spyglass, you can see clearly up to 10 kilometers away.<br /><br /> </p>",
+    "quantity": 1,
+    "actions": {},
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 130,
+      "tier": 2
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": "Item.KLbfpYKDihTius9p",
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827701479,
+    "modifiedTime": 1773426489013,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "UNw5J9I9lhdSkd03",
+  "_key": "!items!UNw5J9I9lhdSkd03"
+}

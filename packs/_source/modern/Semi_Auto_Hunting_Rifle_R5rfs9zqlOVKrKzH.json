@@ -1,0 +1,193 @@
+{
+  "name": "Semi-Auto Hunting Rifle",
+  "type": "weapon",
+  "system": {
+    "tier": 1,
+    "burden": "twoHanded",
+    "description": "<p><strong>Patient Hunter: If you do not move during your spotlight, gain a +2 bonus to your attack roll.</strong></p><p>A rifle designed for tracking game, offering quick follow-up shots while allowing the shooter to remain focused on the target. </p><p>Maximum Effective Range: This weapon’s optimal range is Far. You may target enemies at Very Far range, but the Action Roll is made with Disadvantage.</p>",
+    "attack": {
+      "range": "far",
+      "roll": {
+        "trait": "instinct",
+        "type": "attack",
+        "difficulty": null,
+        "bonus": null,
+        "advState": "neutral",
+        "diceRolling": {
+          "multiplier": "prof",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "compare": null,
+          "treshold": null
+        },
+        "useDefault": false
+      },
+      "damage": {
+        "parts": [
+          {
+            "type": [
+              "physical"
+            ],
+            "value": {
+              "multiplier": "prof",
+              "dice": "d10",
+              "flatMultiplier": 1,
+              "bonus": 6,
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              }
+            },
+            "applyTo": "hitPoints",
+            "resultBased": false,
+            "valueAlt": {
+              "multiplier": "prof",
+              "flatMultiplier": 1,
+              "dice": "d6",
+              "bonus": null,
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              }
+            },
+            "base": false
+          }
+        ],
+        "includeBase": false,
+        "direct": false
+      },
+      "type": "attack",
+      "_id": "RVed37eW2KyBOKkX",
+      "systemPath": "attack",
+      "baseAction": true,
+      "description": "",
+      "chatDisplay": false,
+      "originItem": {
+        "type": "itemCollection"
+      },
+      "actionType": "action",
+      "triggers": [],
+      "cost": [],
+      "uses": {
+        "value": null,
+        "max": null,
+        "recovery": null,
+        "consumeOnSuccess": false
+      },
+      "target": {
+        "type": "any",
+        "amount": null
+      },
+      "effects": [],
+      "save": {
+        "trait": null,
+        "difficulty": null,
+        "damageMod": "none"
+      },
+      "name": "Semi-Auto Hunting Rifle",
+      "img": "modules/daggerheart-extra-content/assets/modern/rifle.webp"
+    },
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "actions": {},
+    "attached": [],
+    "equipped": false,
+    "secondary": false,
+    "weaponFeatures": [
+      {
+        "value": "patientHunter",
+        "actionIds": [],
+        "effectIds": []
+      }
+    ],
+    "rules": {
+      "attack": {
+        "roll": {
+          "trait": null
+        }
+      }
+    }
+  },
+  "img": "modules/daggerheart-extra-content/assets/modern/rifle.webp",
+  "folder": "gnUqmF5Gz5R4IpgL",
+  "_id": "R5rfs9zqlOVKrKzH",
+  "effects": [
+    {
+      "name": "Patient Hunter",
+      "type": "base",
+      "system": {
+        "rangeDependence": {
+          "enabled": false,
+          "type": "withinRange",
+          "target": "hostile",
+          "range": "melee"
+        },
+        "changes": [
+          {
+            "key": "system.bonuses.roll.attack.bonus",
+            "value": 2,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "_id": "lJdcCtE4T1QJIg9I",
+      "img": "modules/daggerheart-extra-content/assets/modern/rifle.webp",
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "<p>Patient Hunter: If you do not move during your spotlight, gain a +2 bonus to your attack roll.</p><p></p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.6.3",
+        "createdTime": 1770129960506,
+        "modifiedTime": 1770129998338,
+        "lastModifiedBy": "zWDd1mciIe4rp82O"
+      },
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!R5rfs9zqlOVKrKzH.lJdcCtE4T1QJIg9I"
+    }
+  ],
+  "sort": 500000,
+  "ownership": {
+    "default": 0,
+    "zWDd1mciIe4rp82O": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 1280,
+      "header": "Firearms"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.363",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1770058136851,
+    "modifiedTime": 1773426489730,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!R5rfs9zqlOVKrKzH"
+}

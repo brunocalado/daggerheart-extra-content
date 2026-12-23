@@ -1,0 +1,71 @@
+{
+  "name": "Web Weaver",
+  "type": "feature",
+  "img": "icons/creatures/invertebrates/spider-skull-green.webp",
+  "system": {
+    "description": "<p>Spend a Hope to shoot a web. Choose one of the following effects:</p><ul><li><p>Target a point within Far range, creating difficult terrain in a Very Close area.</p></li><li><p>Make a Finesse Roll against a target within Far range. On a success, they become temporarily Restrained.</p></li></ul>",
+    "resource": null,
+    "actions": {
+      "9iUV3dzZwub9Z0uN": {
+        "type": "effect",
+        "_id": "9iUV3dzZwub9Z0uN",
+        "systemPath": "actions",
+        "description": "",
+        "chatDisplay": true,
+        "actionType": "action",
+        "cost": [
+          {
+            "keyIsID": false,
+            "key": "hope",
+            "value": 1,
+            "scalable": false,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Hope",
+        "img": "icons/creatures/invertebrates/spider-skull-green.webp",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "folder": "DqGfWyZ6bkVLOqcw",
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758236654770,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "Mkv1jEVUTANoDSdG",
+  "sort": 2300000,
+  "_key": "!items!Mkv1jEVUTANoDSdG"
+}

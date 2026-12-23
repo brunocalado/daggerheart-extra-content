@@ -1,0 +1,35 @@
+{
+  "name": "Running on Empty",
+  "type": "feature",
+  "img": "icons/skills/melee/maneuver-sword-katana-yellow.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>When you mark your last Stress slot and become Vulnerable, you don't just survive it — you push through. Immediately gain 3 Hope and your next action roll will have advantage, regardless of the circumstances. Once this triggers, it can't trigger again until you make a rest.</p>",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "featureForm": "passive"
+  },
+  "effects": [],
+  "folder": "h3Ek1RDXON63u45f",
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.6",
+    "createdTime": 1777320571320,
+    "modifiedTime": 1777382935971,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "dXU6M9tAf3l5UeHv",
+  "sort": 200000,
+  "_key": "!items!dXU6M9tAf3l5UeHv"
+}

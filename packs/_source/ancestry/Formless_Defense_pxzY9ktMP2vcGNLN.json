@@ -1,0 +1,71 @@
+{
+  "name": "Formless Defense",
+  "type": "feature",
+  "img": "icons/magic/control/fear-fright-white.webp",
+  "system": {
+    "description": "<p>Your physical form is not entirely stable. Once per long rest, when you would take damage, you can mark a Stress to reduce the severity of the damage by two thresholds (Severe to Minor, Major to None, or Minor to None).</p>",
+    "resource": null,
+    "actions": {
+      "zQ7jF2D4pWlvcEyD": {
+        "type": "effect",
+        "_id": "zQ7jF2D4pWlvcEyD",
+        "systemPath": "actions",
+        "description": "",
+        "chatDisplay": true,
+        "actionType": "action",
+        "cost": [
+          {
+            "scalable": false,
+            "key": "stress",
+            "value": 1,
+            "keyIsID": false,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Mark Stress",
+        "img": "icons/magic/control/fear-fright-white.webp",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "folder": "DqGfWyZ6bkVLOqcw",
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758307338050,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "pxzY9ktMP2vcGNLN",
+  "sort": 150000,
+  "_key": "!items!pxzY9ktMP2vcGNLN"
+}

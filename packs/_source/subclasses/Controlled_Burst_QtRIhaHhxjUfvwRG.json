@@ -1,0 +1,78 @@
+{
+  "name": "Controlled Burst",
+  "type": "feature",
+  "img": "modules/daggerheart-extra-content/assets/classes/soldier/soldier-assault.webp",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "<p>When you make a successful attack roll with a Ranged Weapon, you can spend 1 Stress to target a second enemy within Close range of the original target. Use your original attack roll result against the second target.</p><p>If it hits, you deal the exact same damage rolled against the first target to the second target.</p>",
+    "resource": null,
+    "actions": {
+      "nOCZkbl3D50BOK4s": {
+        "type": "effect",
+        "_id": "nOCZkbl3D50BOK4s",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "stress",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Mark 1 Stress",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "featureForm": "passive"
+  },
+  "effects": [],
+  "folder": "7KSTJMIOhLorih2p",
+  "ownership": {
+    "default": 0,
+    "OpE6IaYASaFYVfna": 3,
+    "1XySCPpaFX8RnFhs": 3,
+    "ex4Lb2ZDnUxamrLl": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1771866616904,
+    "modifiedTime": 1772710915031,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "QtRIhaHhxjUfvwRG",
+  "sort": 200000,
+  "_key": "!items!QtRIhaHhxjUfvwRG"
+}

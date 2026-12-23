@@ -1,0 +1,43 @@
+{
+  "folder": "xJlMbW0iMHAxajJX",
+  "name": "Sodalite of the Vanguard",
+  "type": "loot",
+  "_id": "SlqZIQWAyEyAjwyi",
+  "img": "icons/commodities/stone/ore-chunk-blue.webp",
+  "system": {
+    "description": "<p>Description: A fragment of mystic sodalite crystal, with silver threads that pulse with protective energy. Sodalite has been used by champions throughout history to conjure impenetrable wards. When you hold it, the rune of your Rune Ward appears sharper and more vibrant.</p><p><br />You must have: @UUID[Compendium.daggerheart.domains.Item.GEhBUmv9Bj7oJfHk]<br /></p><p>Feature: When using the Rune Ward ability, you replace the d8 roll with a d10 roll.<br /><br /> </p>",
+    "quantity": 1,
+    "actions": {},
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "sort": 300000,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 90,
+      "tier": 1,
+      "header": "Domain Loot"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827700238,
+    "modifiedTime": 1781291244603,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!SlqZIQWAyEyAjwyi"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Warborne",
+  "type": "community",
+  "img": "modules/daggerheart-extra-content/assets/communities/warborne.webp",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "<p>Peace is a foreign concept to you. Whether you were a child of the trenches or a young recruit in a perpetual war, you have been shaped by the sounds of drums and the smell of gunpowder. You are always ready for the next engagement.</p><p><strong>Field Awareness:</strong> You have Advantage on Instinct rolls made to detect ambushes or hidden enemies. Additionally, during a Short Rest, you can clear 1 extra Stress if you spend that time maintaining your gear or drilling with your companions.</p>",
+    "features": [
+      "Compendium.daggerheart-extra-content.communities.Item.hzJEItU9qjoXLcUs"
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1771959206840,
+    "modifiedTime": 1772710923465,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "56uK7SxMJnKpRAdt",
+  "sort": 0,
+  "_key": "!items!56uK7SxMJnKpRAdt"
+}

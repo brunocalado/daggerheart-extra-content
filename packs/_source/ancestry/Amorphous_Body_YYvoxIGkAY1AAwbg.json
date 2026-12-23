@@ -1,0 +1,71 @@
+{
+  "name": "Amorphous Body",
+  "type": "feature",
+  "img": "icons/creatures/slimes/slime-movement-pseudopods-green.webp",
+  "system": {
+    "description": "<p>You can mark a Stress to squeeze, flow, and pour your body through spaces as narrow as 2.5 centimeters wide, but you must leave behind all your equipment to do so.</p>",
+    "resource": null,
+    "actions": {
+      "0RrCIz077B2iYo09": {
+        "type": "effect",
+        "_id": "0RrCIz077B2iYo09",
+        "systemPath": "actions",
+        "description": "",
+        "chatDisplay": true,
+        "actionType": "action",
+        "cost": [
+          {
+            "scalable": false,
+            "key": "stress",
+            "value": 1,
+            "keyIsID": false,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Mark Stress",
+        "img": "icons/creatures/slimes/slime-movement-pseudopods-green.webp",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "folder": "DqGfWyZ6bkVLOqcw",
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758240218225,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "YYvoxIGkAY1AAwbg",
+  "sort": 3200000,
+  "_key": "!items!YYvoxIGkAY1AAwbg"
+}

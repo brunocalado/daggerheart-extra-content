@@ -1,0 +1,35 @@
+{
+  "name": "Worst Case Scenario",
+  "type": "feature",
+  "img": "icons/skills/wounds/bone-broken-knee-beam.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>Your mind has already run every bad outcome. Once per session, when you or an ally would suffer a consequence from a failed roll, you may declare that you anticipated this exact situation. Describe briefly what you prepared for and why. The GM must reduce the severity of the consequence or let it be avoided entirely (GM's call).</p>",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "featureForm": "passive"
+  },
+  "effects": [],
+  "folder": "2F9mVWME7eIIP41a",
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.6",
+    "createdTime": 1777320303039,
+    "modifiedTime": 1777383158982,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "sbh3o8dvYcMkz5xR",
+  "sort": 150000,
+  "_key": "!items!sbh3o8dvYcMkz5xR"
+}

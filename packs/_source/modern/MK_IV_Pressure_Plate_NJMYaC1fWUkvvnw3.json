@@ -1,0 +1,80 @@
+{
+  "name": "MK-IV Pressure Plate",
+  "type": "consumable",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "A mechanical trigger plate designed to be concealed on the ground. It activates the connected device when a creature or object applies weight to the surface of the plate.",
+    "quantity": 1,
+    "actions": {
+      "3VPnNGVGxgaQpNZD": {
+        "type": "effect",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "quantity",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Use",
+        "range": "",
+        "_id": "3VPnNGVGxgaQpNZD"
+      }
+    },
+    "consumeOnUse": true,
+    "destroyOnEmpty": true
+  },
+  "img": "modules/daggerheart-extra-content/assets/modern/detonator.webp",
+  "folder": "PYWdizjaeirrxs3t",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 120,
+      "header": "Ordnance"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772712082756,
+    "modifiedTime": 1773426489669,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "NJMYaC1fWUkvvnw3",
+  "sort": 0,
+  "_key": "!items!NJMYaC1fWUkvvnw3"
+}

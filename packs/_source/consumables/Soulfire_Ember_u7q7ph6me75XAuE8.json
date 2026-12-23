@@ -1,0 +1,81 @@
+{
+  "folder": "fsfPYPvNvqaupTct",
+  "name": "Soulfire Ember",
+  "type": "consumable",
+  "img": "icons/commodities/gems/pearl-brown-red.webp",
+  "system": {
+    "description": "<p>Soulfire Ember: A small, perpetually warm coal that pulses with a rhythmic, golden light, echoing the heartbeat of its bearer. When held, it imparts a sense of profound peace and the courage to meet the end with an unyielding spirit.<br /><br /><strong>Feature:</strong> If you make the Death Move \"Risk It All\" and the result is that your character dies, you may crush this ember as your final act. Doing so allows your character to perform the Blaze of Glory move before they expire.<br /><br />  </p>",
+    "quantity": 1,
+    "actions": {
+      "BQLpcV9i7xT32LQ9": {
+        "type": "effect",
+        "_id": "BQLpcV9i7xT32LQ9",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "quantity",
+            "value": 1,
+            "itemId": "u7q7ph6me75XAuE8",
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Item",
+        "range": ""
+      }
+    },
+    "consumeOnUse": true,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "destroyOnEmpty": true
+  },
+  "effects": [],
+  "sort": 1400000,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 390,
+      "tier": 3
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": "Item.TKRP6IYTLkrxf0BD",
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827694627,
+    "modifiedTime": 1773426488871,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "u7q7ph6me75XAuE8",
+  "_key": "!items!u7q7ph6me75XAuE8"
+}

@@ -1,0 +1,132 @@
+{
+  "name": "M18 Smoke Grenade",
+  "type": "consumable",
+  "system": {
+    "description": "<p>Creates a zone of heavy obscuration within Close range of the impact that lasts for the rest of the scene or until cleared by strong winds.</p><p>All creatures within the smoke have Disadvantage on ranged attacks, and all attacks made against creatures inside the smoke have Disadvantage. A canister that releases a thick, billowing cloud of grey smoke to mask movement or signal for extraction.</p><p><strong>Throwing Rule:</strong> To throw a grenade, make an Agility roll: you reach Close range on a 10+ and Far range on a 14+.</p>",
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "quantity": 1,
+    "actions": {
+      "Yu5GmxSoEtCeQwuE": {
+        "type": "effect",
+        "_id": "Yu5GmxSoEtCeQwuE",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "quantity",
+            "value": 1,
+            "itemId": "UCI0IYTRR93mezmX",
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Item",
+        "range": ""
+      },
+      "VUKuzSTkynqA1YVG": {
+        "type": "attack",
+        "_id": "VUKuzSTkynqA1YVG",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "damage": {
+          "parts": [],
+          "includeBase": false,
+          "direct": false
+        },
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "effects": [],
+        "roll": {
+          "type": "trait",
+          "trait": "agility",
+          "difficulty": null,
+          "bonus": null,
+          "advState": "neutral",
+          "diceRolling": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "compare": null,
+            "treshold": null
+          },
+          "useDefault": false
+        },
+        "save": {
+          "trait": null,
+          "difficulty": null,
+          "damageMod": "none"
+        },
+        "name": "Throw",
+        "range": ""
+      }
+    },
+    "consumeOnUse": true,
+    "destroyOnEmpty": true
+  },
+  "img": "modules/daggerheart-extra-content/assets/modern/M18SmokeGrenade.webp",
+  "folder": "PYWdizjaeirrxs3t",
+  "_id": "UCI0IYTRR93mezmX",
+  "effects": [],
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 90,
+      "header": "Ordnance"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1771859305565,
+    "modifiedTime": 1773426489793,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!UCI0IYTRR93mezmX"
+}

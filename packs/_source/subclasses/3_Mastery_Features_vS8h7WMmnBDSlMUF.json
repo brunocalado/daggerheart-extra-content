@@ -1,0 +1,22 @@
+{
+  "type": "Item",
+  "folder": "OAk7cLFDuS7Zt4x9",
+  "name": "3-Mastery Features",
+  "color": "#000078",
+  "sorting": "a",
+  "_id": "vS8h7WMmnBDSlMUF",
+  "description": "",
+  "sort": 225000,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.350",
+    "systemId": "daggerheart",
+    "systemVersion": "1.1.2",
+    "lastModifiedBy": "YUtlcC1DVzkirPaJ",
+    "modifiedTime": 1762779514083
+  },
+  "_key": "!folders!vS8h7WMmnBDSlMUF"
+}

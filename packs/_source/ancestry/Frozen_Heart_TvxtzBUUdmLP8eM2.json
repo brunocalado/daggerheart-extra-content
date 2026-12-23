@@ -1,0 +1,38 @@
+{
+  "name": "Frozen Heart",
+  "type": "feature",
+  "img": "icons/magic/water/snowflake-ice-purple.webp",
+  "system": {
+    "description": "<p>When you must make a death move, if you choose 'Avoid Death,' you gain a +1 bonus to the roll you make to determine whether you gain a scar. The intense cold preserves you from the brink.</p>",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "folder": "DqGfWyZ6bkVLOqcw",
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758309175992,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "TvxtzBUUdmLP8eM2",
+  "sort": 125000,
+  "_key": "!items!TvxtzBUUdmLP8eM2"
+}

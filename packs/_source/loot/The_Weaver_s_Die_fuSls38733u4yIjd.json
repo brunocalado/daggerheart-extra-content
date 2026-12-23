@@ -1,0 +1,104 @@
+{
+  "folder": "m6CQftWOP7WA2rLI",
+  "name": "The Weaver's Die",
+  "type": "loot",
+  "img": "modules/daggerheart-extra-content/assets/loot/weaver-die.webp",
+  "system": {
+    "description": "<p><strong>The Weaver's Die:</strong> A perfectly cut, twenty-sided die forged from a strange, iridescent stone that seems to swallow the light around it. The numbers etched into its faces constantly shift languages. Scholars believe it to be a fractured piece of the Weaver's own loom, capable of bending the very threads of reality when rolled.</p><p><strong>Soulbound Relic:</strong> Once a character rolls this die for the first time, it binds to their very essence. No other creature can activate the <strong>Weaver's Die</strong>, it remains completely inert and mundane in anyone else's hands. This bond is permanent and is only severed upon the bound character's death, at which point another may claim it.</p><p><strong>Cost:</strong> Spend 1 Hope and roll a [[/r 1d20]]. Then, consult the table below to determine the immediate effect.</p><table><thead><tr><th>d20</th><th>Name</th><th>Effect</th></tr></thead><tbody><tr><td>1</td><td>Grasp of the Void</td><td>You and all allies within Far range lose all remaining Hope. The GM gains 1 Fear for each Hope lost this way.</td></tr><tr><td>2</td><td>Wave of Resurgence</td><td>All creatures in the scene (allies and adversaries) clear 1 Hit Point.</td></tr><tr><td>3</td><td>Singularity Pulse</td><td>Choose a point within Far range. All creatures within Close range of that point are pulled into Melee range of it and become Restrained.</td></tr><tr><td>4</td><td>Thick Fog</td><td>The scene is enveloped in a thick magical mist. All attacks made beyond Very Close range suffer Disadvantage.</td></tr><tr><td>5</td><td>Eldritch Eruption</td><td>All creatures in the scene (allies and adversaries) take 1d12 magic damage.</td></tr><tr><td>6</td><td>Tactical Reflexes</td><td>You and all allies within Close range gain +2 Evasion until the end of the scene.</td></tr><tr><td>7</td><td>Combat Adrenaline</td><td>You may immediately move up to Far range and make an attack roll with Advantage.</td></tr><tr><td>8</td><td>Soul Bind</td><td>Choose an ally. For the rest of the scene, whenever they mark Stress, you can choose to mark it instead (and vice versa).</td></tr><tr><td>9</td><td>Terrifying Presence</td><td>All adversaries with 1 Hit Point remaining are overcome with dread and must immediately move up to Far range away from you. The GM gains 1 Fear for each adversary that moves this way.</td></tr><tr><td>10</td><td>Fate's Favor</td><td>You gain 2 Hope and the GM removes 2 Fear.</td></tr><tr><td>11</td><td>Exploit Weakness</td><td>Choose an adversary within Far range. They become temporarily Vulnerable.</td></tr><tr><td>12</td><td>Eldritch Overload</td><td>The next time magic damage is dealt in the scene, it deals an additional 2d20 magic damage.</td></tr><tr><td>13</td><td>Spectral Shift</td><td>You gain Resistance to physical damage, but take double magic damage. This lasts until you take Major or worse damage.</td></tr><tr><td>14</td><td>Retaliation Aura</td><td>Until the end of the scene, whenever you take damage, you may mark 1 Stress to deal 1d4 magic damage to the attacker.</td></tr><tr><td>15</td><td>Phase Shift</td><td>You may swap positions with any creature (ally or adversary) within Far range.</td></tr><tr><td>16</td><td>Inspiring Shout</td><td>You and all allies within Close range clear 2 Stress.</td></tr><tr><td>17</td><td>Martyr's Resolve</td><td>You may mark any amount of Stress. For each Stress marked this way, choose an ally to gain 2 Hope.</td></tr><tr><td>18</td><td>Borrowed Time</td><td>The next time you make an action roll and get a Success with Hope, time fractures. You must immediately take another action that requires a roll. Do not roll the dice; the result is automatically a Success with Fear.</td></tr><tr><td>19</td><td>Hand of Fate</td><td>The next time an ally or adversary makes a roll in this scene, you may alter the results of the dice to whatever values you choose.</td></tr><tr><td>20</td><td>Bountiful Resurgence</td><td>You gain 6 Hope. You may spend 2 Hope to clear all your Hit Points, 2 Hope to clear all your Armor Slots, and/or 2 Hope to clear all your Stress. You may choose each option once.</td></tr></tbody></table><p><br /><br /><br /> </p>",
+    "quantity": 1,
+    "actions": {
+      "aWa1YOD0z2QqcjlC": {
+        "type": "attack",
+        "_id": "aWa1YOD0z2QqcjlC",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "itemId": null,
+            "key": "hope",
+            "value": 1,
+            "scalable": false,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "damage": {
+          "parts": [],
+          "includeBase": false,
+          "direct": false
+        },
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "effects": [],
+        "roll": {
+          "type": "diceSet",
+          "trait": null,
+          "difficulty": null,
+          "bonus": null,
+          "advState": "neutral",
+          "diceRolling": {
+            "multiplier": "flat",
+            "flatMultiplier": 1,
+            "dice": "d20",
+            "compare": null,
+            "treshold": null
+          },
+          "useDefault": false
+        },
+        "save": {
+          "trait": null,
+          "difficulty": null,
+          "damageMod": "none"
+        },
+        "name": "Spend 1 Hope",
+        "range": ""
+      }
+    },
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 1200,
+      "tier": 4
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772916305015,
+    "modifiedTime": 1773426489074,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "fuSls38733u4yIjd",
+  "sort": 0,
+  "_key": "!items!fuSls38733u4yIjd"
+}

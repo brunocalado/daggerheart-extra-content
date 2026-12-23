@@ -1,0 +1,71 @@
+{
+  "name": "Shapeshifter's Guise",
+  "type": "feature",
+  "img": "modules/daggerheart-extra-content/assets/ancestry/kitsune.webp",
+  "system": {
+    "description": "<p>Spend a Hope to magically disguise yourself as another humanoid of similar size. The illusion is convincing but does not hold up to physical inspection.</p><p></p>",
+    "resource": null,
+    "actions": {
+      "nVgg2t4USv4Sazd4": {
+        "type": "effect",
+        "_id": "nVgg2t4USv4Sazd4",
+        "systemPath": "actions",
+        "description": "",
+        "chatDisplay": true,
+        "actionType": "action",
+        "cost": [
+          {
+            "keyIsID": false,
+            "key": "hope",
+            "value": 1,
+            "scalable": false,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Hope",
+        "img": "modules/daggerheart-extra-content/assets/ancestry/kitsune.webp",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "folder": "DqGfWyZ6bkVLOqcw",
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758236139506,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "KE3H2EDtPFgMYXLx",
+  "sort": 2500000,
+  "_key": "!items!KE3H2EDtPFgMYXLx"
+}

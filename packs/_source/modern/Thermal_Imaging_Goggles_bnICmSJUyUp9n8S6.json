@@ -1,0 +1,41 @@
+{
+  "name": "Thermal Imaging Goggles",
+  "type": "loot",
+  "system": {
+    "description": "<p>Advanced head-mounted optics that detect heat signatures. They allow the user to see through smoke, light foliage, and total darkness by highlighting the thermal differences of living beings and running machinery. Range: Up to 300 meters.</p><p>Autonomy: 10 hours of continuous use.</p>",
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "quantity": 1,
+    "actions": {}
+  },
+  "img": "modules/daggerheart-extra-content/assets/modern/TechnologicalAssets.webp",
+  "folder": "mUGe2E91P0veUY4B",
+  "_id": "bnICmSJUyUp9n8S6",
+  "effects": [],
+  "sort": 200000,
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 9800,
+      "header": "Technological Assets"
+    }
+  },
+  "_stats": {
+    "compendiumSource": "Item.bnICmSJUyUp9n8S6",
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1771859100490,
+    "modifiedTime": 1773426490001,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!bnICmSJUyUp9n8S6"
+}

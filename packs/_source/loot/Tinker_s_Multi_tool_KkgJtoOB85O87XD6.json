@@ -1,0 +1,42 @@
+{
+  "folder": "m6CQftWOP7WA2rLI",
+  "name": "Tinker's Multi-tool",
+  "type": "loot",
+  "img": "icons/tools/hand/lockpicks-steel-grey.webp",
+  "system": {
+    "description": "<p>Tinker's Multi-tool: (Utility) This complex device of gears and lenses grants you advantage on rolls to disarm mechanical traps or analyze clockwork mechanisms. After each use, roll the Fear Die. On a result of 8 or higher, the item breaks and becomes unusable until repaired (requires a Work on a Project Downtime Move).<br /><br />[[/fr type=fear]]{Fear}</p>",
+    "quantity": 1,
+    "actions": {},
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 70,
+      "tier": 1
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": "Item.KLbfpYKDihTius9p",
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827701479,
+    "modifiedTime": 1773426488974,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "KkgJtoOB85O87XD6",
+  "_key": "!items!KkgJtoOB85O87XD6"
+}

@@ -1,0 +1,41 @@
+{
+  "folder": "PYWdizjaeirrxs3t",
+  "name": "RF-7 Radio Trigger",
+  "type": "loot",
+  "img": "modules/daggerheart-extra-content/assets/modern/detonator.webp",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "<p>A handheld transmitter and receiver pair used for controlled demolitions. It allows for the remote detonation of connected devices from a distance within the surrounding area.</p>",
+    "quantity": 1,
+    "actions": {}
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 150,
+      "header": "Ordnance"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772712155108,
+    "modifiedTime": 1773426489285,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "1UvWIJHHmys9oSHO",
+  "sort": 0,
+  "_key": "!items!1UvWIJHHmys9oSHO"
+}

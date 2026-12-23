@@ -1,0 +1,44 @@
+{
+  "folder": null,
+  "name": "Rattan",
+  "type": "ancestry",
+  "img": "modules/daggerheart-extra-content/assets/ancestry/rattan.webp",
+  "system": {
+    "description": "<p>Rattans are resourceful humanoids with features reminiscent of rats, known for their incredible resilience and ability to thrive in even the most challenging environments. Typically measuring between 1.5 and 2 meters tall, their appearances vary widely. Some Rattans are covered in short, wiry fur in shades of brown, grey, black, or white, while others have it only in patches on their arms, back, and scalp. They possess twitching noses, prominent incisor teeth, and large, expressive ears. They have long, hairless tails that aid their balance. Perceived by others as either tight-knit and communal survivors or as untrustworthy scavengers, Rattans have a knack for turning up where they are least expected and making the most out of any situation.</p>",
+    "features": [
+      {
+        "type": "secondary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.M4vFicaMoweq6TDs"
+      },
+      {
+        "type": "primary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.qnxTa8w6BznDagDX"
+      }
+    ],
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1759318583965,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "siLBYJQ3CEYZ0D0M",
+  "sort": 400000,
+  "_key": "!items!siLBYJQ3CEYZ0D0M"
+}

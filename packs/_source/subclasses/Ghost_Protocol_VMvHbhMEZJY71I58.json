@@ -1,0 +1,79 @@
+{
+  "name": "Ghost Protocol",
+  "type": "feature",
+  "img": "modules/daggerheart-extra-content/assets/classes/soldier/soldier-recon.webp",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "<p>You gain Advantage on all action rolls made to hide or move stealthily. </p><p>Additionally, when you are targeted by an attack, you can spend 1 Stress to immediately move up to Close range. If this movement takes you out of the attack's range, the attack misses and the attacker's action is lost. However, if the attacker has not moved this turn, they may immediately move to bring you back within range and resolve the attack.</p>",
+    "resource": null,
+    "actions": {
+      "nOCZkbl3D50BOK4s": {
+        "type": "effect",
+        "_id": "nOCZkbl3D50BOK4s",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "stress",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Mark 1 Stress",
+        "range": "",
+        "img": "modules/daggerheart-extra-content/assets/classes/soldier/soldier-recon.webp"
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "featureForm": "passive"
+  },
+  "effects": [],
+  "folder": "7KSTJMIOhLorih2p",
+  "ownership": {
+    "default": 0,
+    "OpE6IaYASaFYVfna": 3,
+    "1XySCPpaFX8RnFhs": 3,
+    "ex4Lb2ZDnUxamrLl": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1771867664777,
+    "modifiedTime": 1772710915031,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "VMvHbhMEZJY71I58",
+  "sort": 400000,
+  "_key": "!items!VMvHbhMEZJY71I58"
+}

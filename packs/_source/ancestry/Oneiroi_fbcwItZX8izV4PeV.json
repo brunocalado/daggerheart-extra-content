@@ -1,0 +1,44 @@
+{
+  "folder": null,
+  "name": "Oneiroi",
+  "type": "ancestry",
+  "img": "modules/daggerheart-extra-content/assets/ancestry/Oneiroi.webp",
+  "system": {
+    "description": "<p>The Oneiroi are beings from the realm of dreams, their physical forms hazy and indistinct. They are wanderers in the waking world, often seeking new experiences to bring back to their home plane. They have a natural affinity for influencing the minds of others.</p><p></p>",
+    "features": [
+      {
+        "type": "primary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.sG8QJPTOumzj1R5O"
+      },
+      {
+        "type": "secondary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.gIXOM3sRaGUAAWJM"
+      }
+    ],
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758283395172,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "fbcwItZX8izV4PeV",
+  "sort": 1400000,
+  "_key": "!items!fbcwItZX8izV4PeV"
+}

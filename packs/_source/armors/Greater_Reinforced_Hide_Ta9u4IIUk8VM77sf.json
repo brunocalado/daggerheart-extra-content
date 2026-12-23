@@ -1,0 +1,104 @@
+{
+  "name": "Greater Reinforced Hide",
+  "type": "armor",
+  "system": {
+    "tier": 2,
+    "baseScore": 4,
+    "baseThresholds": {
+      "major": 9,
+      "severe": 20
+    },
+    "description": "<p><strong>Rugged: +1 to Strength Reations Rolls to resist being moved or the Restrained condition.</strong></p><p>Hardened leather and treated pelts offering balanced protection with a focus on physical stability. </p>",
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "actions": {},
+    "attached": [],
+    "equipped": false,
+    "armorFeatures": [],
+    "marks": {
+      "value": 0
+    }
+  },
+  "img": "icons/equipment/chest/breastplate-banded-simple-leather-brown.webp",
+  "folder": "kORzRdh2KgxH8suD",
+  "effects": [
+    {
+      "name": "Rugged",
+      "type": "base",
+      "system": {
+        "rangeDependence": {
+          "enabled": false,
+          "type": "withinRange",
+          "target": "hostile",
+          "range": "melee"
+        },
+        "changes": [
+          {
+            "key": "system.bonuses.roll.reaction.bonus",
+            "value": "+1",
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "_id": "yP0YtLLZ4ceUzPeX",
+      "img": "icons/equipment/chest/breastplate-banded-simple-leather-brown.webp",
+      "disabled": true,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "<p><span style=\"box-sizing:border-box;margin:0px 0px 0.5rem;scrollbar-width:thin;scrollbar-color:rgb(93, 20, 43) rgba(0, 0, 0, 0);font-family:Inter, sans-serif, sans-serif;color:rgb(239, 230, 216);font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.565);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"><strong style=\"box-sizing:border-box;scrollbar-width:thin;scrollbar-color:rgb(93, 20, 43) rgba(0, 0, 0, 0)\">Rugged: +1 to Strength Reations Rolls to resist being moved or the Restrained condition.</strong></span><br class=\"Apple-interchange-newline\"></p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.7.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!Ta9u4IIUk8VM77sf.yP0YtLLZ4ceUzPeX"
+    }
+  ],
+  "sort": 200000,
+  "ownership": {
+    "default": 0,
+    "zWDd1mciIe4rp82O": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 210
+    }
+  },
+  "_stats": {
+    "compendiumSource": "Item.Ta9u4IIUk8VM77sf",
+    "duplicateSource": "Item.ktMgifCbCHxafdUU",
+    "exportSource": null,
+    "coreVersion": "14.363",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827690122,
+    "modifiedTime": 1773426488535,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "Ta9u4IIUk8VM77sf",
+  "_key": "!items!Ta9u4IIUk8VM77sf"
+}

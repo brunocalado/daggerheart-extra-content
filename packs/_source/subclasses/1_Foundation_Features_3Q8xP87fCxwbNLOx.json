@@ -1,0 +1,22 @@
+{
+  "type": "Item",
+  "folder": "OAk7cLFDuS7Zt4x9",
+  "name": "1-Foundation Features",
+  "color": "#780000",
+  "sorting": "a",
+  "_id": "3Q8xP87fCxwbNLOx",
+  "description": "",
+  "sort": 100000,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.350",
+    "systemId": "daggerheart",
+    "systemVersion": "1.1.2",
+    "lastModifiedBy": "YUtlcC1DVzkirPaJ",
+    "modifiedTime": 1762779501436
+  },
+  "_key": "!folders!3Q8xP87fCxwbNLOx"
+}

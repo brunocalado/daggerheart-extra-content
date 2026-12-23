@@ -1,0 +1,44 @@
+{
+  "folder": null,
+  "name": "Grotesque",
+  "type": "ancestry",
+  "img": "modules/daggerheart-extra-content/assets/ancestry/Grotesque.webp",
+  "system": {
+    "description": "<p>Grotesques are not born but made, stitched together from the disparate parts of various creatures and animated through a fusion of alchemy and lightning. Each Grotesque is unique, a walking patchwork of life's discarded pieces, often wrestling with questions of identity and purpose.</p><p></p>",
+    "features": [
+      {
+        "type": "primary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.UyU6S7Qj2DRNP4UQ"
+      },
+      {
+        "type": "secondary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.GLRPdZr11MMQzaXY"
+      }
+    ],
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758305605738,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "xhNBiLWfY89t78lZ",
+  "sort": 500000,
+  "_key": "!items!xhNBiLWfY89t78lZ"
+}

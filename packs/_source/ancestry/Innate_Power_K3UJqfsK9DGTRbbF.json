@@ -1,0 +1,76 @@
+{
+  "name": "Innate Power",
+  "type": "feature",
+  "img": "icons/commodities/gems/gem-faceted-rough-red.webp",
+  "system": {
+    "description": "<p>Your body has a natural magical charge. Once per Rest, when you make an Action Roll for a Domain Card, you may mark a Stress to automatically treat the result as a <strong>Success with Fear</strong>, regardless of the dice roll.</p>",
+    "resource": null,
+    "actions": {
+      "d5RZOirHiBU1LJ7h": {
+        "type": "effect",
+        "_id": "d5RZOirHiBU1LJ7h",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "stress",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "self",
+          "amount": null
+        },
+        "name": "Mark Stress",
+        "range": "self"
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "featureForm": "reaction",
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "folder": "DqGfWyZ6bkVLOqcw",
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758282321694,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "K3UJqfsK9DGTRbbF",
+  "sort": 1200000,
+  "_key": "!items!K3UJqfsK9DGTRbbF"
+}

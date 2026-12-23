@@ -1,0 +1,132 @@
+{
+  "name": "Model 7290 Flashbang",
+  "type": "consumable",
+  "system": {
+    "description": "<p>All creatures within Close range of the impact must make an Instinct Reation Roll (Difficulty 13) or Reaction Roll (13). On a Success, the target marks 1 Stress. On a Failure, the target marks 2 Stress and gains the Vulnerable and Restrained conditions.</p><p>A non-lethal atmospheric pressure device that produces a blinding 7-million-candela flash and a deafening 170-decibel bang to disorient targets.</p><p><strong>Throwing Rule:</strong> To throw a grenade, make an Agility roll: you reach Close range on a 10+ and Far range on a 14+.</p>",
+    "actions": {
+      "efJOAGhRsA5dAPrj": {
+        "type": "effect",
+        "_id": "efJOAGhRsA5dAPrj",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "quantity",
+            "value": 1,
+            "itemId": "olgBHafMH0pQMxUL",
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Item",
+        "range": ""
+      },
+      "CBYanJYSEVlWWzcS": {
+        "type": "attack",
+        "_id": "CBYanJYSEVlWWzcS",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "damage": {
+          "parts": [],
+          "includeBase": false,
+          "direct": false
+        },
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "effects": [],
+        "roll": {
+          "type": "trait",
+          "trait": "agility",
+          "difficulty": null,
+          "bonus": null,
+          "advState": "neutral",
+          "diceRolling": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "compare": null,
+            "treshold": null
+          },
+          "useDefault": false
+        },
+        "save": {
+          "trait": null,
+          "difficulty": null,
+          "damageMod": "none"
+        },
+        "name": "Throw",
+        "range": ""
+      }
+    },
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "quantity": 1,
+    "consumeOnUse": true,
+    "destroyOnEmpty": true
+  },
+  "img": "modules/daggerheart-extra-content/assets/modern/Model7290Flashbang.webp",
+  "folder": "PYWdizjaeirrxs3t",
+  "_id": "olgBHafMH0pQMxUL",
+  "effects": [],
+  "sort": 500000,
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 230,
+      "header": "Ordnance"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1771859305565,
+    "modifiedTime": 1773426490265,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!olgBHafMH0pQMxUL"
+}

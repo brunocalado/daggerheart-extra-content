@@ -1,0 +1,48 @@
+{
+  "name": "The Burnout",
+  "type": "subclass",
+  "img": "modules/daggerheart-extra-content/assets/classes/mundane/burnout.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>You didn't choose to be fearless — you just ran out of things to be afraid of. At some point, the deadlines, the debt, the expectations, and the small daily humiliations added up to something that looked a lot like not caring anymore. And the strange thing is, it works. While everyone else hesitates, you move. While others calculate the risk, you've already accepted the worst outcome and acted anyway. You're not brave. You're just done.</p><p></p>",
+    "spellcastingTrait": null,
+    "features": [
+      {
+        "type": "foundation",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.6lfUKuuMOu59DYfQ"
+      },
+      {
+        "type": "mastery",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.gadzg7Nic9SbHppw"
+      },
+      {
+        "type": "specialization",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.dXU6M9tAf3l5UeHv"
+      }
+    ],
+    "featureState": 1,
+    "isMulticlass": false,
+    "linkedClass": "Compendium.daggerheart-extra-content.classes.Item.qpl6vRA4pDeiqepk"
+  },
+  "effects": [],
+  "folder": "Khc1rDFbS9gXpba4",
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.6",
+    "createdTime": 1777320460310,
+    "modifiedTime": 1777323044246,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "q0ZZDg7JeP4O19Mg",
+  "sort": 200000,
+  "_key": "!items!q0ZZDg7JeP4O19Mg"
+}

@@ -1,0 +1,43 @@
+{
+  "folder": "oA17YLpmtwrhih4O",
+  "name": "Boots of the Nimble Spirit",
+  "type": "loot",
+  "_id": "oGXvIok2C8xUFsNu",
+  "img": "icons/equipment/feet/boots-layered-blue.webp",
+  "system": {
+    "description": "<p>Description: These lightweight leather boots seem to have a life of their own, making your feet feel impossibly light. They hum with a faint energy, leaving a soft, ethereal trail as you move.</p><p><br />You must have: @UUID[Compendium.daggerheart.domains.Item.dc4rAXlv95srZUct]{Deft Maneuvers}</p><p><br />Feature: You may use your Deft Maneuvers ability a number of times equal to your Agility by paying the Stress cost as normal. You regain all uses after a rest.<br /><br /> </p>",
+    "quantity": 1,
+    "actions": {},
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 140,
+      "tier": 2,
+      "header": "Domain Loot"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827700238,
+    "modifiedTime": 1773599750731,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!oGXvIok2C8xUFsNu"
+}

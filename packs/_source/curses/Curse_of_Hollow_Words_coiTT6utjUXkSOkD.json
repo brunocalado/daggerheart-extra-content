@@ -1,0 +1,32 @@
+{
+  "folder": null,
+  "name": "Curse of Hollow Words",
+  "type": "feature",
+  "img": "icons/skills/wounds/injury-face-impact-orange.webp",
+  "system": {
+    "description": "<p>Every spoken word of the cursed sounds mocking or deceitful, no matter their true intent.</p>",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "Item.oPeTRSnfxOYXfINi",
+    "duplicateSource": "Item.FRvp8BWMA5EgJPDM",
+    "exportSource": null,
+    "coreVersion": "13.348",
+    "systemId": "daggerheart",
+    "systemVersion": "1.1.2",
+    "createdTime": 1757962607976,
+    "modifiedTime": 1757962621019,
+    "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+  },
+  "_id": "coiTT6utjUXkSOkD",
+  "_key": "!items!coiTT6utjUXkSOkD"
+}

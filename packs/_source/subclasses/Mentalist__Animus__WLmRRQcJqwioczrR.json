@@ -1,0 +1,60 @@
+{
+  "name": "Mentalist (Animus)",
+  "type": "subclass",
+  "img": "modules/daggerheart-extra-content/assets/classes/psychic-mentalist.webp",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "<p>Play the Mentalist if you want to forge mental links to empower your allies and shatter the will of your foes.</p><img src=\"modules/daggerheart-extra-content/assets/classes/psychic-mentalist.webp\" height=\"300\">",
+    "spellcastingTrait": "knowledge",
+    "features": [
+      {
+        "type": "foundation",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.HQmOhlvOcO5GjiRG"
+      },
+      {
+        "type": "specialization",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.Z2oD6qtFjxzDYqWV"
+      },
+      {
+        "type": "mastery",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.YtPj46QA47slm76U"
+      },
+      {
+        "type": "foundation",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.ueXTYQi34q9xnGK7"
+      },
+      {
+        "type": "mastery",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.sXB6R16yriaWMYaR"
+      }
+    ],
+    "featureState": 1,
+    "isMulticlass": false,
+    "linkedClass": "Compendium.daggerheart-extra-content.classes.Item.Kt7r1O7ZV2VguH8L"
+  },
+  "effects": [],
+  "folder": "LUfLbl07Nu5fAMLn",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.363",
+    "systemId": "daggerheart",
+    "systemVersion": "2.2.6",
+    "createdTime": 1779548961643,
+    "modifiedTime": 1779549005971,
+    "lastModifiedBy": "De4OiLpCxe1seN7a",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "De4OiLpCxe1seN7a": 3
+  },
+  "_id": "WLmRRQcJqwioczrR",
+  "sort": 0,
+  "_key": "!items!WLmRRQcJqwioczrR"
+}

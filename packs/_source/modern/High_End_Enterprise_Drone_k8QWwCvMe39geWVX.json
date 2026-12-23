@@ -1,0 +1,41 @@
+{
+  "name": "High-End Enterprise Drone",
+  "type": "loot",
+  "system": {
+    "description": "<p>A rugged, weather-resistant drone designed for industrial inspections and professional cinematography. It includes thermal imaging, 360-degree obstacle avoidance, and an encrypted long-range signal.</p><p><strong>Range:</strong> Up to 15 kilometers with signal boosting. Autonomy: 45 minutes of continuous flight.</p>",
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "quantity": 1,
+    "actions": {}
+  },
+  "img": "modules/daggerheart-extra-content/assets/modern/High-EndEnterpriseDrone.webp",
+  "folder": "mUGe2E91P0veUY4B",
+  "_id": "k8QWwCvMe39geWVX",
+  "effects": [],
+  "sort": 300000,
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 16500,
+      "header": "Technological Assets"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1771859100490,
+    "modifiedTime": 1773426490118,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!k8QWwCvMe39geWVX"
+}

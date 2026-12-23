@@ -1,0 +1,141 @@
+{
+  "name": ".44 Magnum Revolver",
+  "type": "weapon",
+  "system": {
+    "tier": 1,
+    "burden": "oneHanded",
+    "description": "<p><strong>Stopping Power: When you deal Major or Severe damage, you may push the target back to the edge of Very Close range.</strong></p><p>A powerful six-shot revolver known for its massive kinetic impact and heavy steel frame. </p><p>Maximum Effective Range: This weapon is native to Close range. You may target enemies at Far range by taking Disadvantage on the Action Roll.</p>",
+    "attack": {
+      "range": "close",
+      "roll": {
+        "trait": "strength",
+        "type": "attack",
+        "difficulty": null,
+        "bonus": null,
+        "advState": "neutral",
+        "diceRolling": {
+          "multiplier": "prof",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "compare": null,
+          "treshold": null
+        },
+        "useDefault": false
+      },
+      "damage": {
+        "parts": [
+          {
+            "type": [
+              "physical"
+            ],
+            "value": {
+              "multiplier": "prof",
+              "dice": "d12",
+              "flatMultiplier": 1,
+              "bonus": 5,
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              }
+            },
+            "applyTo": "hitPoints",
+            "resultBased": false,
+            "valueAlt": {
+              "multiplier": "prof",
+              "flatMultiplier": 1,
+              "dice": "d6",
+              "bonus": null,
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              }
+            },
+            "base": false
+          }
+        ],
+        "includeBase": false,
+        "direct": false
+      },
+      "type": "attack",
+      "_id": "sCXnEI2Dst7qjMef",
+      "systemPath": "attack",
+      "baseAction": true,
+      "description": "",
+      "chatDisplay": false,
+      "originItem": {
+        "type": "itemCollection"
+      },
+      "actionType": "action",
+      "triggers": [],
+      "cost": [],
+      "uses": {
+        "value": null,
+        "max": null,
+        "recovery": null,
+        "consumeOnSuccess": false
+      },
+      "target": {
+        "type": "any",
+        "amount": null
+      },
+      "effects": [],
+      "save": {
+        "trait": null,
+        "difficulty": null,
+        "damageMod": "none"
+      },
+      "name": ".44 Magnum Revolver",
+      "img": "modules/daggerheart-extra-content/assets/modern/resolver.webp"
+    },
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "actions": {},
+    "attached": [],
+    "equipped": false,
+    "secondary": false,
+    "weaponFeatures": [
+      {
+        "value": "stoppingPower",
+        "actionIds": [],
+        "effectIds": []
+      }
+    ],
+    "rules": {
+      "attack": {
+        "roll": {
+          "trait": null
+        }
+      }
+    }
+  },
+  "img": "modules/daggerheart-extra-content/assets/modern/resolver.webp",
+  "folder": "gnUqmF5Gz5R4IpgL",
+  "_id": "9KbHVuc0GM1MKTbd",
+  "effects": [],
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "zWDd1mciIe4rp82O": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 1200,
+      "header": "Firearms"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1770058136851,
+    "modifiedTime": 1773426489430,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!9KbHVuc0GM1MKTbd"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Eye of Distant Echoes",
+  "type": "loot",
+  "img": "icons/magic/perception/eye-ringed-green.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>Appearance: Amulet</p><p>Description: A silver pendant shaped like a wide, unblinking eye, featuring a clear crystal iris that seems to reflect scenes from a few moments ago rather than the present. It feels ice-cold to the touch whenever a prophecy or vision unfolds.</p><p>You must have: @UUID[Compendium.daggerheart.domains.Item.K8oFepK24UVsAX8B]{Divination}</p><p>When you cast the Divination spell, you gain an Echo token. You can hold only 1 Echo token at a time, which lasts until your next long rest. You can spend this token to:</p><ul><li><p>Reroll an Action Roll or Spellcast Roll directly related to the subject of your vision, and use either result.</p></li><li><p>Grant this reroll to an ally within Close range, provided you describe the vision to them in-scene.</p></li></ul>",
+    "quantity": 1,
+    "actions": {}
+  },
+  "effects": [],
+  "folder": "A2Nmg0zNj6IOVJb9",
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "dh-containers": {
+      "isContainer": false
+    },
+    "daggerheart-store": {
+      "price": 195,
+      "tier": 2,
+      "header": "Domain Loot"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.3.2",
+    "createdTime": 1781292607659,
+    "modifiedTime": 1781292607659,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "VwL0qCN8hMOAkFpz",
+  "sort": 0,
+  "_key": "!items!VwL0qCN8hMOAkFpz"
+}

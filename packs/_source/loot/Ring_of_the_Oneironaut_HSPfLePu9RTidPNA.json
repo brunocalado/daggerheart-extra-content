@@ -1,0 +1,70 @@
+{
+  "name": "Ring of the Oneironaut",
+  "type": "loot",
+  "img": "icons/equipment/finger/ring-eye-gold-red.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>Appearance: Ring</p><p>Description: A band of pale, smoky quartz that seems to mist and blur at the edges. When held to the ear, it echoes with the distant, overlapping whispers of a thousand sleeping minds.</p><p>When you cast the Slumber spell and a target becomes Asleep, you can choose to enter their dream. If you do, your physical body vanishes from the world. While inside the dream, you can interact and communicate with the sleeper.</p><p>If a conflict occurs inside the dream, characters cannot lose Hit Points; all damage is marked as Stress instead. If your Stress track becomes fully marked, you are immediately ejected from the dream.</p><p>You can leave the dream at any time. However, the GM can spend 1 Fear to trap you inside even if you have all stress marked out. To escape while trapped, you must succeed on an Action Roll (using a relevant trait chosen by the GM) against the target's Difficult.</p><p>If the target dies while you are inside their dream, you are immediately ejected, your physical body reappears adjacent to them, and you must immediately mark all of your Hit Points (this should trigger a Death Move) and all of your Stress.</p><p>You must have: @UUID[Compendium.daggerheart.domains.Item.df4iRqQzRntrF6Qw]{Book of Illiat}</p><p>This can be done once a Long Rest only.</p>",
+    "quantity": 1,
+    "actions": {
+      "zi4QR5lsUR3iKmw1": {
+        "type": "effect",
+        "_id": "zi4QR5lsUR3iKmw1",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "areas": [],
+        "cost": [],
+        "uses": {
+          "value": 0,
+          "max": "1",
+          "recovery": "longRest",
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Enter Dream",
+        "range": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": "2qa6v43RYt02DJyK",
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "dh-containers": {
+      "isContainer": false
+    },
+    "daggerheart-store": {
+      "price": 1840,
+      "tier": 4,
+      "header": "Domain Loot"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.3.2",
+    "createdTime": 1781293968540,
+    "modifiedTime": 1781293968540,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "HSPfLePu9RTidPNA",
+  "sort": 0,
+  "_key": "!items!HSPfLePu9RTidPNA"
+}

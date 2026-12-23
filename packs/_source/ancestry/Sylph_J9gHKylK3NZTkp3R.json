@@ -1,0 +1,44 @@
+{
+  "folder": null,
+  "name": "Sylph",
+  "type": "ancestry",
+  "img": "modules/daggerheart-extra-content/assets/ancestry/Sylph.webp",
+  "system": {
+    "description": "<p>Sylphs are beings of living air, their forms semi-translucent and ever-shifting like clouds in the wind. They are ethereal and graceful, capable of floating on breezes and often acting as scouts and messengers.</p>",
+    "features": [
+      {
+        "type": "secondary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.yHw4UB9NTioearO1"
+      },
+      {
+        "type": "primary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.WEf11NDApNVfYrqK"
+      }
+    ],
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758281767452,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "J9gHKylK3NZTkp3R",
+  "sort": 1600000,
+  "_key": "!items!J9gHKylK3NZTkp3R"
+}

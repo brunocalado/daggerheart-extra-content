@@ -1,0 +1,48 @@
+{
+  "name": "The Hypochondriac",
+  "type": "subclass",
+  "img": "modules/daggerheart-extra-content/assets/classes/mundane/hypochondriac.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>You have spent an embarrassing amount of time convinced you were dying. The headache that was definitely a tumor, the fatigue that was clearly something serious, the mole you photographed and sent to three different doctors. What nobody expected — least of all you — is that all that obsessive research actually stuck. You know more about the human body, disease, poison, and injury than most people with actual medical degrees. You just also happen to be absolutely terrified of all of it.</p><p></p>",
+    "spellcastingTrait": "knowledge",
+    "features": [
+      {
+        "type": "foundation",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.A5IIqDd0EzgfYZFw"
+      },
+      {
+        "type": "specialization",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.2m8Srn2Ds76BrTWU"
+      },
+      {
+        "type": "mastery",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.649iRs2vN64RFFKv"
+      }
+    ],
+    "featureState": 1,
+    "isMulticlass": false,
+    "linkedClass": "Compendium.daggerheart-extra-content.classes.Item.qpl6vRA4pDeiqepk"
+  },
+  "effects": [],
+  "folder": "Khc1rDFbS9gXpba4",
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.6",
+    "createdTime": 1777320898511,
+    "modifiedTime": 1777323111632,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "kVYCJoRDANYRUDFB",
+  "sort": 0,
+  "_key": "!items!kVYCJoRDANYRUDFB"
+}

@@ -1,0 +1,71 @@
+{
+  "name": "Perfect Imitation",
+  "type": "feature",
+  "img": "icons/magic/control/fear-fright-white.webp",
+  "system": {
+    "description": "<p>Mark 1 Stress to perfectly mimic the appearance and voice of a humanoid you have observed. This lasts up to the next rest. This is a non-magical change and will fool even close inspection, though it does not grant you the target's memories or abilities.</p><p></p>",
+    "resource": null,
+    "actions": {
+      "Bo87O7ZFgmF1ChF5": {
+        "type": "effect",
+        "_id": "Bo87O7ZFgmF1ChF5",
+        "systemPath": "actions",
+        "description": "",
+        "chatDisplay": true,
+        "actionType": "action",
+        "cost": [
+          {
+            "scalable": false,
+            "key": "stress",
+            "value": 1,
+            "keyIsID": false,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Mark Stress",
+        "img": "icons/magic/control/fear-fright-white.webp",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "folder": "DqGfWyZ6bkVLOqcw",
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758306969653,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "77gpPangW7blzSev",
+  "sort": 200000,
+  "_key": "!items!77gpPangW7blzSev"
+}

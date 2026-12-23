@@ -1,0 +1,70 @@
+{
+  "folder": "m6CQftWOP7WA2rLI",
+  "name": "Focusing Monocle",
+  "type": "loot",
+  "img": "icons/tools/scribal/lens-blue.webp",
+  "system": {
+    "description": "<p>Focusing Monocle: (Wearable) Once per long rest, when you succeed on a ranged attack that causes a target to mark one or more Hit Points, you may choose to force that target to mark one additional Hit Point.<br /><br /> </p>",
+    "quantity": 1,
+    "actions": {
+      "naoOlIlkhdl9Aua0": {
+        "type": "effect",
+        "_id": "naoOlIlkhdl9Aua0",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [],
+        "uses": {
+          "value": 0,
+          "max": "1",
+          "recovery": "longRest",
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Use Focusing Monocle",
+        "range": ""
+      }
+    },
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 180,
+      "tier": 2
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": "Item.KLbfpYKDihTius9p",
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827701479,
+    "modifiedTime": 1773426489124,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "oEQS2IdeWbkU935I",
+  "_key": "!items!oEQS2IdeWbkU935I"
+}

@@ -1,0 +1,71 @@
+{
+  "folder": "bSFGGHHlSpUUZxO7",
+  "name": "Set the Stage",
+  "type": "feature",
+  "_id": "eQ8YQvNFJJnz9OqQ",
+  "img": "modules/daggerheart-extra-content/assets/classes/arcane-dancer.webp",
+  "system": {
+    "description": "<p><span class=\"citation-154 citation-end-154\">When you hit with a Spellstrike, you can mark 1 Stress </span><span class=\"citation-153 citation-end-153\">to create a \"Stage\" from the spell, filling the area within Close range </span>of you. Any adversary that moves into the Stage immediately suffers the effects of the spell used to activate it. While you remain within your Stage, whenever you successfully hit a target with a Spellstrike, all other adversaries within the Stage also suffer the Spellstrike's damage and effects. The Stage dissipates when you create a new one or you leave the area.</p><p>@Template[type:circle|range:close]</p>",
+    "resource": null,
+    "actions": {
+      "WAvoChGPU6J5cF98": {
+        "type": "effect",
+        "_id": "WAvoChGPU6J5cF98",
+        "systemPath": "actions",
+        "description": "",
+        "chatDisplay": true,
+        "actionType": "action",
+        "cost": [
+          {
+            "scalable": false,
+            "key": "stress",
+            "value": 1,
+            "keyIsID": false,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Mark Stress",
+        "img": "modules/daggerheart-extra-content/assets/classes/arcane-dancer.webp",
+        "range": "close"
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "sort": 200000,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1762779043760,
+    "modifiedTime": 1772710915031,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!eQ8YQvNFJJnz9OqQ"
+}

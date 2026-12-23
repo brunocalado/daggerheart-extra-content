@@ -1,0 +1,81 @@
+{
+  "folder": "BmZJHh5RVftjkgrK",
+  "name": "Aether Ungent",
+  "type": "consumable",
+  "img": "icons/consumables/potions/potion-flask-corked-cyan.webp",
+  "system": {
+    "description": "<p>Aether Ungent: A thin, silvery oil. When applied to a weapon that deals physical damage, its damage is considered magic damage for the next three successful attacks or the end of the scene.</p>",
+    "quantity": 1,
+    "actions": {
+      "aOTfSKDXTxi5qzex": {
+        "type": "effect",
+        "_id": "aOTfSKDXTxi5qzex",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "quantity",
+            "value": 1,
+            "itemId": "OlUJXxiMppDKUYCa",
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Item",
+        "range": ""
+      }
+    },
+    "consumeOnUse": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "destroyOnEmpty": true
+  },
+  "effects": [],
+  "sort": 150000,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 70,
+      "tier": 2
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": "Item.TKRP6IYTLkrxf0BD",
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827706460,
+    "modifiedTime": 1773426488612,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "OlUJXxiMppDKUYCa",
+  "_key": "!items!OlUJXxiMppDKUYCa"
+}

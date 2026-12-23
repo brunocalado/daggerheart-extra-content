@@ -1,0 +1,81 @@
+{
+  "folder": "BmZJHh5RVftjkgrK",
+  "name": "Ignis Core Infusion",
+  "type": "consumable",
+  "img": "icons/magic/fire/elemental-fire-humanoid.webp",
+  "system": {
+    "description": "<p><strong>Ignis Core Infusion:</strong> A swirling, viscous liquid that glows with an intense orange hue. The glass vial feels scorching to the touch, and the fluid inside seems to leap and flicker like a trapped bonfire.</p><p><strong>Feature:</strong> When you drink this potion, you and all equipment you are wearing or wielding burst into magical flames. For the duration, you are immune to damage from magical or mundane flame, and all damage you deal is converted to Magic damage (Fire). This effect lasts until your next Rest or until you mark your last Stress. </p>",
+    "quantity": 1,
+    "actions": {
+      "LNY20gJ5nbXNT3N1": {
+        "type": "effect",
+        "_id": "LNY20gJ5nbXNT3N1",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "quantity",
+            "value": 1,
+            "itemId": "wKvU2MhNp1KJHAiu",
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Item",
+        "range": ""
+      }
+    },
+    "consumeOnUse": true,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "destroyOnEmpty": true
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 90,
+      "tier": 2
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827706460,
+    "modifiedTime": 1773426488648,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "YQKWMIghn7M6f8DP",
+  "sort": 100000,
+  "_key": "!items!YQKWMIghn7M6f8DP"
+}

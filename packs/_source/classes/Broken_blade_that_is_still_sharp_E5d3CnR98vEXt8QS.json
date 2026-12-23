@@ -1,0 +1,36 @@
+{
+  "folder": "FdFXcbpejAUNEYJF",
+  "name": "Broken blade that is still sharp",
+  "type": "loot",
+  "_id": "E5d3CnR98vEXt8QS",
+  "img": "icons/weapons/daggers/dagger-simple-stone-guard.webp",
+  "system": {
+    "description": "",
+    "quantity": 1,
+    "actions": {},
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1762776761212,
+    "modifiedTime": 1772710877844,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!E5d3CnR98vEXt8QS"
+}

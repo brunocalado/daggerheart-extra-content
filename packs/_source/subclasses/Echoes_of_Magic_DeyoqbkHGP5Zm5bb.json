@@ -1,0 +1,38 @@
+{
+  "folder": "bSFGGHHlSpUUZxO7",
+  "name": "Echoes of Magic",
+  "type": "feature",
+  "_id": "DeyoqbkHGP5Zm5bb",
+  "img": "modules/daggerheart-extra-content/assets/classes/blade-regent.webp",
+  "system": {
+    "description": "<p><span class=\"citation-135 citation-end-135\">When you use Spellstrike, you can immediately cast a new spell before the spotlight shifts to the GM</span>, regardless of the previous roll's outcome.</p>",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "sort": 700000,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1762779410662,
+    "modifiedTime": 1772710915031,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!DeyoqbkHGP5Zm5bb"
+}

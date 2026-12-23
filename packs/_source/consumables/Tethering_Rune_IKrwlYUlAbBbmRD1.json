@@ -1,0 +1,89 @@
+{
+  "folder": "fsfPYPvNvqaupTct",
+  "name": "Tethering Rune",
+  "type": "consumable",
+  "img": "icons/commodities/stone/engraved-symbol-water-grey.webp",
+  "system": {
+    "description": "<p><strong>Tethering Rune:</strong> A small, flat river stone engraved with a pulsating, azure rune that hums with a low frequency. When placed, the stone anchors itself to the local ley lines, creating a shimmering, nearly invisible tether of arcane energy that stretches toward its owner.<br /><br /><strong>Feature:</strong> Once placed on the ground, this rune remains active for one day. During this time, you may spend 3 Hope to instantly teleport back to the rune's location from anywhere within Very Far range.<br /><br /></p>",
+    "quantity": 1,
+    "actions": {
+      "KfH0UWsmyc4g7gqu": {
+        "type": "effect",
+        "_id": "KfH0UWsmyc4g7gqu",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "quantity",
+            "value": 1,
+            "itemId": "IKrwlYUlAbBbmRD1",
+            "step": null,
+            "consumeOnSuccess": false
+          },
+          {
+            "scalable": false,
+            "key": "hope",
+            "value": 3,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Item",
+        "range": ""
+      }
+    },
+    "consumeOnUse": true,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "destroyOnEmpty": true
+  },
+  "effects": [],
+  "sort": 600000,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 150,
+      "tier": 2
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": "Item.1SP1DH5RfJKslqAv",
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827694627,
+    "modifiedTime": 1773426488788,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "IKrwlYUlAbBbmRD1",
+  "_key": "!items!IKrwlYUlAbBbmRD1"
+}

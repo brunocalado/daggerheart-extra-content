@@ -1,0 +1,44 @@
+{
+  "folder": null,
+  "name": "Harpy",
+  "type": "ancestry",
+  "img": "modules/daggerheart-extra-content/assets/ancestry/Harpy.webp",
+  "system": {
+    "description": "<p>Harpies are avian humanoids with the unique ability to transform their powerful wings into human-like arms, and vice versa. They possess sharp talons for feet and typically build their nests in high, inaccessible places such as mountain peaks and sea cliffs. Harpies are renowned for their keen eyesight and their hauntingly beautiful songs, which have the power to either captivate or terrify those who hear them.</p>",
+    "features": [
+      {
+        "type": "secondary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.37KkSDxuxMoNWwAO"
+      },
+      {
+        "type": "primary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.TZkiJuo0GJUjmCWh"
+      }
+    ],
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758235552312,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "rTvcZHoRNAkom1Xc",
+  "sort": 2100000,
+  "_key": "!items!rTvcZHoRNAkom1Xc"
+}

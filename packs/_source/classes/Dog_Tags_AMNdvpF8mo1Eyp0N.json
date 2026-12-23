@@ -1,0 +1,36 @@
+{
+  "folder": "kGOTw5auTQS8v5RV",
+  "name": "Dog Tags",
+  "type": "loot",
+  "_id": "AMNdvpF8mo1Eyp0N",
+  "img": "modules/daggerheart-extra-content/assets/classes/soldier/dog-tags.webp",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "<p>Two metal plates engraved with your name, blood type, and service number; one is noticeably dented from a previous engagement.</p>",
+    "quantity": 1,
+    "actions": {}
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "ex4Lb2ZDnUxamrLl": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1771878434549,
+    "modifiedTime": 1772710877844,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!AMNdvpF8mo1Eyp0N"
+}

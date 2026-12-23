@@ -1,0 +1,72 @@
+{
+  "name": "Refractive Skin",
+  "type": "feature",
+  "img": "icons/commodities/gems/gem-faceted-rough-red.webp",
+  "system": {
+    "description": "<p>When you are targeted by an attack that deals magic damage from a spell, you can mark a Stress to impose disadvantage on the attack roll.</p><p></p>",
+    "resource": null,
+    "actions": {
+      "UCCfiypwfU3qeGAi": {
+        "type": "effect",
+        "_id": "UCCfiypwfU3qeGAi",
+        "systemPath": "actions",
+        "description": "",
+        "chatDisplay": true,
+        "actionType": "action",
+        "cost": [
+          {
+            "scalable": false,
+            "key": "stress",
+            "value": 1,
+            "keyIsID": false,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Mark Stress",
+        "img": "icons/commodities/gems/gem-faceted-rough-red.webp",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "featureForm": "reaction",
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "folder": "DqGfWyZ6bkVLOqcw",
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758282221265,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "9hUYMexzr3QE8luO",
+  "sort": 1300000,
+  "_key": "!items!9hUYMexzr3QE8luO"
+}

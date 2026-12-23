@@ -1,0 +1,64 @@
+{
+  "folder": "LUfLbl07Nu5fAMLn",
+  "name": "Psion (Animus)",
+  "type": "subclass",
+  "img": "modules/daggerheart-extra-content/assets/classes/psychic-psion.webp",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "<p>Play the Psion if you want to master the raw, fundamental energies of psionics, enhancing your powers beyond their normal limits.</p><p></p><img src=\"modules/daggerheart-extra-content/assets/classes/psychic-psion.webp\" height=\"300\">",
+    "spellcastingTrait": "knowledge",
+    "features": [
+      {
+        "type": "foundation",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.hRIq3JkT9ZwZr5Qf"
+      },
+      {
+        "type": "specialization",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.aKNaVPnQeDzCZl6w"
+      },
+      {
+        "type": "specialization",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.UOiFsix0pZrccp1y"
+      },
+      {
+        "type": "mastery",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.eM46wwEPFHNI99sq"
+      },
+      {
+        "type": "foundation",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.RMv4vfeJZM66DdWW"
+      },
+      {
+        "type": "mastery",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.T7KqcNAP7Z9dN02H"
+      }
+    ],
+    "featureState": 1,
+    "isMulticlass": false,
+    "linkedClass": "Compendium.daggerheart-extra-content.classes.Item.Kt7r1O7ZV2VguH8L"
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.363",
+    "systemId": "daggerheart",
+    "systemVersion": "2.2.6",
+    "createdTime": 1779548964500,
+    "modifiedTime": 1779549011426,
+    "lastModifiedBy": "De4OiLpCxe1seN7a",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "De4OiLpCxe1seN7a": 3
+  },
+  "_id": "6KD68XBhwVLZKIzj",
+  "sort": 0,
+  "_key": "!items!6KD68XBhwVLZKIzj"
+}

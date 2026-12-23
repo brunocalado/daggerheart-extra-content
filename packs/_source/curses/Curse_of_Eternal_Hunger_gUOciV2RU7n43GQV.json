@@ -1,0 +1,32 @@
+{
+  "folder": null,
+  "name": "Curse of Eternal Hunger",
+  "type": "feature",
+  "img": "icons/consumables/food/shank-leg-hock-bone-brown.webp",
+  "system": {
+    "description": "<p>The victim can never feel satiated. Food turns to ash in their mouth, leaving them weak and constantly starving.</p>",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "Item.oPeTRSnfxOYXfINi",
+    "duplicateSource": "Item.oPeTRSnfxOYXfINi",
+    "exportSource": null,
+    "coreVersion": "13.348",
+    "systemId": "daggerheart",
+    "systemVersion": "1.1.2",
+    "createdTime": 1757962607976,
+    "modifiedTime": 1757962621019,
+    "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+  },
+  "_id": "gUOciV2RU7n43GQV",
+  "_key": "!items!gUOciV2RU7n43GQV"
+}

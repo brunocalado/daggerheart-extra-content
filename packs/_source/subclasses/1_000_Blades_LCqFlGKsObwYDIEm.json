@@ -1,0 +1,38 @@
+{
+  "folder": "zYfwa4dm6BYbqPIu",
+  "name": "1,000 Blades",
+  "type": "feature",
+  "_id": "LCqFlGKsObwYDIEm",
+  "img": "modules/daggerheart-extra-content/assets/classes/blade-regent.webp",
+  "system": {
+    "description": "<p>Increase the number of tokens placed when you activate Hovering Blades by 1 (to 5 total).</p><p></p><p><span class=\"citation-142 citation-end-142\">Before you roll for an attack or spell, you can remove one token from Hovering Blades to add an additional target within Far range</span>.</p><p></p><pre><code>Foundry VTT Note: You need to manually edit Hovering Blades.</code></pre><div class=\"source-inline-chip-container ng-star-inserted\"><p></p></div><p></p><p></p>",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "sort": 150000,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1762779339853,
+    "modifiedTime": 1772710915031,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!LCqFlGKsObwYDIEm"
+}

@@ -1,0 +1,44 @@
+{
+  "folder": null,
+  "name": "Voldur",
+  "type": "ancestry",
+  "img": "modules/daggerheart-extra-content/assets/ancestry/Voldur.webp",
+  "system": {
+    "description": "<p>The Voldur are beings of living frost, with skin the pale blue of glacial ice and hair like crystalline snow. They are adapted to survive in the most extreme cold and carry the biting chill of the tundra with them. They are often reserved, valuing endurance and the stark, beautiful silence of their frozen homelands. </p>",
+    "features": [
+      {
+        "type": "primary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.zQWxBPoX52z3JamT"
+      },
+      {
+        "type": "secondary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.TvxtzBUUdmLP8eM2"
+      }
+    ],
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758308601481,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "rMEReM8o7Tvo4tPT",
+  "sort": 1000000,
+  "_key": "!items!rMEReM8o7Tvo4tPT"
+}

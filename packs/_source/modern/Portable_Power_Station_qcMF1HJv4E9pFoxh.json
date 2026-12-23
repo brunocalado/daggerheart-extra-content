@@ -1,0 +1,41 @@
+{
+  "name": "Portable Power Station",
+  "type": "loot",
+  "system": {
+    "description": "<p>A high-capacity lithium-ion battery housed in a shockproof case. It can recharge drones, phones, and laptops multiple times and even power small medical equipment or heavy tools in the field.</p><p>Autonomy: 2,000Wh capacity.</p>",
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "quantity": 1,
+    "actions": {}
+  },
+  "img": "modules/daggerheart-extra-content/assets/modern/TechnologicalAssets.webp",
+  "folder": "mUGe2E91P0veUY4B",
+  "_id": "qcMF1HJv4E9pFoxh",
+  "effects": [],
+  "sort": 112500,
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 1100,
+      "header": "Technological Assets"
+    }
+  },
+  "_stats": {
+    "compendiumSource": "Item.qcMF1HJv4E9pFoxh",
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1771859100490,
+    "modifiedTime": 1773426490320,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!qcMF1HJv4E9pFoxh"
+}

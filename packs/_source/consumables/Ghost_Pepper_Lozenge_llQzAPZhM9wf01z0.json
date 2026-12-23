@@ -1,0 +1,44 @@
+{
+  "folder": "fsfPYPvNvqaupTct",
+  "name": "Ghost Pepper Lozenge",
+  "type": "consumable",
+  "img": "icons/consumables/nuts/cashew-white.webp",
+  "system": {
+    "description": "<p>A translucent, spicy lozenge that shimmers with a restless, flickering inner light. Upon consumption, it leaves a lingering taste of cold ash and phantom heat, causing your shadow to momentarily detach and loom larger than life. <br /><br /><strong>Feature:</strong> After consuming this, the next time you speak, your voice is imbued with ethereal power. You have Advantage on your next Presence Roll to intimidate, but you have Disadvantage on your next Presence Roll to persuade.<br /><br />  </p>",
+    "quantity": 1,
+    "actions": {},
+    "consumeOnUse": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "destroyOnEmpty": true
+  },
+  "effects": [],
+  "sort": 1200000,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 55,
+      "tier": 1
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": "Item.1SP1DH5RfJKslqAv",
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827694627,
+    "modifiedTime": 1773426488833,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "llQzAPZhM9wf01z0",
+  "_key": "!items!llQzAPZhM9wf01z0"
+}

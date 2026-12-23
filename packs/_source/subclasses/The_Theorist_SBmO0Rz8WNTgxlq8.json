@@ -1,0 +1,48 @@
+{
+  "name": "The Theorist",
+  "type": "subclass",
+  "img": "modules/daggerheart-extra-content/assets/classes/mundane/theorist.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>You have always been the person in the room who says \"I knew this was going to happen\" — and the infuriating part is that you're usually right. Your mind runs constantly, pulling threads from everything you've ever read, watched, or overheard, assembling them into patterns no one else bothered to look for. In a world full of chaos and unknowns, that habit of thinking three steps ahead isn't just an annoying personality trait anymore. It might be the only thing keeping everyone alive.</p><p></p>",
+    "spellcastingTrait": "knowledge",
+    "features": [
+      {
+        "type": "foundation",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.YgwUt1DtrtNNk1Qs"
+      },
+      {
+        "type": "specialization",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.nMIzVxZ5wG93x2kG"
+      },
+      {
+        "type": "mastery",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.sbh3o8dvYcMkz5xR"
+      }
+    ],
+    "featureState": 1,
+    "isMulticlass": false,
+    "linkedClass": "Compendium.daggerheart-extra-content.classes.Item.qpl6vRA4pDeiqepk"
+  },
+  "effects": [],
+  "folder": "Khc1rDFbS9gXpba4",
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.6",
+    "createdTime": 1777320079223,
+    "modifiedTime": 1777323121794,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "SBmO0Rz8WNTgxlq8",
+  "sort": 400000,
+  "_key": "!items!SBmO0Rz8WNTgxlq8"
+}

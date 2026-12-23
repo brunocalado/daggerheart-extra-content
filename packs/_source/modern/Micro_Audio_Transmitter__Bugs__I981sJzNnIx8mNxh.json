@@ -1,0 +1,41 @@
+{
+  "name": "Micro-Audio Transmitter (Bugs)",
+  "type": "loot",
+  "system": {
+    "description": "<p>A set of five adhesive microphones no larger than a coin. They transmit high-quality audio back to a receiver or a cloud-based server. They are extremely difficult to detect without specialized electronic \"sweepers.\"</p><p>Range: 1 kilometer (to receiver) or Global (if connected to Wi-Fi). Autonomy: 72 hours of transmission.</p>",
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "quantity": 1,
+    "actions": {}
+  },
+  "img": "modules/daggerheart-extra-content/assets/modern/TechnologicalAssets.webp",
+  "folder": "mUGe2E91P0veUY4B",
+  "_id": "I981sJzNnIx8mNxh",
+  "effects": [],
+  "sort": 125000,
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 650,
+      "header": "Technological Assets"
+    }
+  },
+  "_stats": {
+    "compendiumSource": "Item.I981sJzNnIx8mNxh",
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1771859100490,
+    "modifiedTime": 1773426489549,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!I981sJzNnIx8mNxh"
+}

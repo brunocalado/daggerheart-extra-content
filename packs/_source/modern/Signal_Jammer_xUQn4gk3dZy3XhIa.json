@@ -1,0 +1,41 @@
+{
+  "name": "Signal Jammer",
+  "type": "loot",
+  "system": {
+    "description": "<p>A compact device that emits powerful radio frequency interference. When activated, it prevents all cellular, Wi-Fi, and GPS signals within its radius, making it impossible to call for help or track the location of those inside the field.</p><p>Range: 50-meter radius. Autonomy: 2 hours of active jamming.</p>",
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "quantity": 1,
+    "actions": {}
+  },
+  "img": "modules/daggerheart-extra-content/assets/modern/TechnologicalAssets.webp",
+  "folder": "mUGe2E91P0veUY4B",
+  "_id": "xUQn4gk3dZy3XhIa",
+  "effects": [],
+  "sort": 106250,
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 3500,
+      "header": "Technological Assets"
+    }
+  },
+  "_stats": {
+    "compendiumSource": "Item.xUQn4gk3dZy3XhIa",
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1771859100490,
+    "modifiedTime": 1773426490536,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!xUQn4gk3dZy3XhIa"
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Actor",
+  "folder": "J42aGzKmXOhdPffC",
+  "name": "Standard",
+  "color": "#007d80",
+  "sorting": "a",
+  "_id": "FIJtOjtcrPydE1kH",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.5.4",
+    "createdTime": 1768997619467,
+    "modifiedTime": 1768997619467,
+    "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+  },
+  "_key": "!folders!FIJtOjtcrPydE1kH"
+}

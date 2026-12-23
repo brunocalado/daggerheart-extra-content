@@ -1,0 +1,35 @@
+{
+  "name": "Field Improvisation",
+  "type": "feature",
+  "img": "icons/consumables/potions/potion-flask-corked-orange.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>You can spend 10 minutes (narratively) to craft one improvised consumable using materials present in the scene (e.g. a bandage from torn cloth, a torch from a stick and grease, a simple poison from nearby plants). This is available once per rest. The consumable disappears if unused by your next rest.</p><p></p>",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "featureForm": "passive"
+  },
+  "effects": [],
+  "folder": "h3Ek1RDXON63u45f",
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.6",
+    "createdTime": 1777318131620,
+    "modifiedTime": 1777382757857,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "PG6GibqkCnzjT5st",
+  "sort": 100000,
+  "_key": "!items!PG6GibqkCnzjT5st"
+}

@@ -1,0 +1,44 @@
+{
+  "folder": null,
+  "name": "Centaur",
+  "type": "ancestry",
+  "img": "modules/daggerheart-extra-content/assets/ancestry/Centaur.webp",
+  "system": {
+    "description": "<p>Centaurs possess the upper body of a humanoid fused to the powerful, four-legged form of a horse. They are proud and often nomadic people, most at home on open plains and in ancient forests, valuing freedom, tradition, and the strength of their herd.</p>",
+    "features": [
+      {
+        "type": "primary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.tqFNjj9e4AvBb9YM"
+      },
+      {
+        "type": "secondary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.D3weeCUhYQIdVuGf"
+      }
+    ],
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758233822896,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "_id": "FPmroyJShvexwvl2",
+  "sort": 1900000,
+  "_key": "!items!FPmroyJShvexwvl2"
+}

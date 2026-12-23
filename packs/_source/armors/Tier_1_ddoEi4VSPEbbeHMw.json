@@ -1,0 +1,21 @@
+{
+  "name": "Tier 1",
+  "type": "Item",
+  "color": null,
+  "folder": "hnU37VLDYyPLlQEg",
+  "_id": "ddoEi4VSPEbbeHMw",
+  "description": "",
+  "sorting": "a",
+  "sort": 100000,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "lastModifiedBy": null
+  },
+  "_key": "!folders!ddoEi4VSPEbbeHMw"
+}

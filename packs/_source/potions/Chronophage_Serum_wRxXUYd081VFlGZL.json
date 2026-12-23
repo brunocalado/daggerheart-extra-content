@@ -1,0 +1,81 @@
+{
+  "folder": "BmZJHh5RVftjkgrK",
+  "name": "Chronophage Serum",
+  "type": "consumable",
+  "img": "icons/magic/time/hourglass-brown-orange.webp",
+  "system": {
+    "description": "<p><strong>Chronophage Serum:</strong> A swirling, iridescent liquid that hums with a faint, rhythmic pulse, as if a tiny heart beats within the glass. When uncorked, it smells faintly of ozone and ancient dust. To drink it is to feel the weight of centuries press against your mind, granting a brief, harrowing mastery over the flow of time itself.</p><p><strong>Feature:</strong> When you drink this potion, you may mark any amount of Stress. For each Stress marked, you can travel back in time exactly one minute. After the journey, roll [[/r 1d4]] for every minute traveled; your character permanently ages a number of years equal to the total result. <br /><br /> </p>",
+    "quantity": 1,
+    "actions": {
+      "LNY20gJ5nbXNT3N1": {
+        "type": "effect",
+        "_id": "LNY20gJ5nbXNT3N1",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "quantity",
+            "value": 1,
+            "itemId": "wKvU2MhNp1KJHAiu",
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Item",
+        "range": ""
+      }
+    },
+    "consumeOnUse": true,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "destroyOnEmpty": true
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 900,
+      "tier": 4
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827706460,
+    "modifiedTime": 1773426488671,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "wRxXUYd081VFlGZL",
+  "sort": 125000,
+  "_key": "!items!wRxXUYd081VFlGZL"
+}

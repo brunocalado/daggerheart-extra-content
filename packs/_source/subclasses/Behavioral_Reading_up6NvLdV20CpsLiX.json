@@ -1,0 +1,63 @@
+{
+  "name": "Behavioral Reading",
+  "type": "feature",
+  "img": "icons/skills/social/diplomacy-handshake.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>You have been conditioned by modern life to notice microexpressions, speech patterns, and behavior. Once per session, you may ask the GM one of the following questions about an NPC in front of you, and the GM must answer honestly:</p><ul><li><p>\"Is this person lying right now?\"</p></li><li><p>\"What does this person want most in this moment?\"</p></li><li><p>\"What would make this person trust me?\"</p></li></ul>",
+    "resource": null,
+    "actions": {
+      "SCQ0PomM5H2Eti80": {
+        "type": "effect",
+        "_id": "SCQ0PomM5H2Eti80",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [],
+        "uses": {
+          "value": 0,
+          "max": "1",
+          "recovery": "session",
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Use",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "featureForm": "passive"
+  },
+  "effects": [],
+  "folder": "DyVEpxXifRaxZGXU",
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.6",
+    "createdTime": 1777318870911,
+    "modifiedTime": 1777383296668,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "up6NvLdV20CpsLiX",
+  "sort": 0,
+  "_key": "!items!up6NvLdV20CpsLiX"
+}

@@ -1,0 +1,80 @@
+{
+  "folder": "2qa6v43RYt02DJyK",
+  "name": "Gauntlets of the Unbound Conflagration",
+  "type": "loot",
+  "img": "icons/equipment/hand/glove-ringed-cloth-red.webp",
+  "system": {
+    "description": "<p>Description: These soot-stained brass gauntlets are etched with jagged runes that glow a violent orange. Salvaged from the ruins of a city consumed by a magical firestorm, they pulse with an erratic heat that seems eager to escape the metal and consume everything nearby.</p><p></p><p>You must have: @UUID[Compendium.daggerheart.domains.Item.1VXzwRbvbBj5bd5V]{Book of Tyfar}</p><p></p><p><strong>Feature:</strong> When you use your Wild Flame spell, you may mark 1 Stress after the roll to unleash the fire in an indiscriminate burst. Instead of its normal targets, the spell targets all creatures and objects within a Very Close area around you. You cannot exclude any targets from this effect.</p>",
+    "quantity": 1,
+    "actions": {
+      "JrkiV10DiZg4NZuj": {
+        "type": "effect",
+        "_id": "JrkiV10DiZg4NZuj",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "stress",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Mark 1 Stress",
+        "range": ""
+      }
+    },
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 90,
+      "tier": 1,
+      "header": "Domain Loot"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.2",
+    "createdTime": 1773600009779,
+    "modifiedTime": 1773600187275,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "Brfa6dinvmRmHsOb",
+  "sort": 0,
+  "_key": "!items!Brfa6dinvmRmHsOb"
+}

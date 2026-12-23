@@ -1,0 +1,167 @@
+{
+  "folder": "8xBqfMoj9jtT5eJG",
+  "name": "Hovering Blades",
+  "type": "feature",
+  "_id": "ThjRka7o73hN3p0B",
+  "img": "modules/daggerheart-extra-content/assets/classes/blade-regent.webp",
+  "system": {
+    "description": "<p>Floating Blades <span class=\"citation-150 citation-end-150\">Once per long rest</span>, you can activate your floating blades. <span class=\"citation-149 citation-end-149\">Place 4 tokens on this card</span>. You can remove one token to do one of the following:</p><ul><li><p><span class=\"citation-148 citation-end-148\">Make a weapon attack against a target within Far range</span>. <span class=\"citation-147 citation-end-147\">This attack uses your Proficiency </span><span class=\"citation-146 citation-end-146\">, deals d8 magic damage </span><span class=\"citation-145 citation-end-145\">, and gains a bonus to the damage roll equal to (3 x Your Tier</span>).</p></li><li><p><span class=\"citation-144 citation-end-144\">When you make a damage roll, gain a +1 bonus to your Proficiency </span>for that roll.</p></li></ul><p>Your floating blades count as a weapon. You can use your Spellstrike class feature with your floating blades, ignoring its Very Close range requirement.</p>",
+    "resource": null,
+    "actions": {
+      "fyrKSOMwX2lYgpUx": {
+        "type": "attack",
+        "_id": "fyrKSOMwX2lYgpUx",
+        "systemPath": "actions",
+        "description": "",
+        "chatDisplay": true,
+        "actionType": "action",
+        "cost": [],
+        "uses": {
+          "value": 0,
+          "max": "4",
+          "recovery": "shortRest",
+          "consumeOnSuccess": false
+        },
+        "damage": {
+          "parts": [
+            {
+              "resultBased": false,
+              "value": {
+                "custom": {
+                  "enabled": false,
+                  "formula": ""
+                },
+                "multiplier": "prof",
+                "dice": "d8",
+                "bonus": 3,
+                "flatMultiplier": 1
+              },
+              "valueAlt": {
+                "custom": {
+                  "enabled": false,
+                  "formula": ""
+                },
+                "multiplier": "prof",
+                "dice": "d6",
+                "bonus": null,
+                "flatMultiplier": 1
+              },
+              "applyTo": "hitPoints",
+              "type": [
+                "magical"
+              ],
+              "base": false
+            }
+          ],
+          "includeBase": false
+        },
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "effects": [],
+        "roll": {
+          "type": "attack",
+          "trait": "agility",
+          "difficulty": null,
+          "bonus": null,
+          "advState": "neutral",
+          "diceRolling": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "compare": null,
+            "treshold": null
+          },
+          "useDefault": false
+        },
+        "save": {
+          "trait": null,
+          "difficulty": null,
+          "damageMod": "none"
+        },
+        "name": "Floating Blades",
+        "img": "modules/daggerheart-extra-content/assets/classes/blade-regent.webp",
+        "range": "far"
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [
+    {
+      "name": "Floating Blades - Proficiency",
+      "type": "base",
+      "system": {
+        "rangeDependence": {
+          "enabled": false,
+          "type": "withinRange",
+          "target": "hostile",
+          "range": "melee"
+        },
+        "changes": [
+          {
+            "key": "system.proficiency",
+            "value": "+1",
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "_id": "cbS8uD9YbIGMGSmv",
+      "img": "modules/daggerheart-extra-content/assets/classes/blade-regent.webp",
+      "disabled": true,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.1.2",
+        "createdTime": 1762781763668,
+        "modifiedTime": 1762781800638,
+        "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+      },
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!ThjRka7o73hN3p0B.cbS8uD9YbIGMGSmv"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.363",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1762779117114,
+    "modifiedTime": 1772710915031,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!ThjRka7o73hN3p0B"
+}

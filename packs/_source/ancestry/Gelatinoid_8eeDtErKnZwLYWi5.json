@@ -1,0 +1,44 @@
+{
+  "folder": null,
+  "name": "Gelatinoid",
+  "type": "ancestry",
+  "img": "modules/daggerheart-extra-content/assets/ancestry/Gelatinoid.webp",
+  "system": {
+    "description": "<p>Gelatinoids are sentient, amorphous beings composed of a translucent, viscous ooze. To better interact with the world's more rigid inhabitants, they typically maintain a humanoid silhouette, though they can alter their shape and squeeze through impossibly tight spaces with ease. Their appearance is a direct reflection of their inner state; their color and opacity often shift with their mood, and many choose to suspend cherished mementos or useful items within their bodies.</p><p></p><p>Sustenance is a unique process, as they engulf organic food and dissolve it internally. This makes shared meals an interesting, and sometimes awkward, social custom. Lacking a fixed form, a Gelatinoid's identity is not tied to their body, but to their consciousness and the memories they carry—both figuratively and literally. They are living chronicles of their own journey, defined by their experiences rather than their appearance, forming deep bonds based on trust and shared history.</p>",
+    "features": [
+      {
+        "type": "primary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.YYvoxIGkAY1AAwbg"
+      },
+      {
+        "type": "secondary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.NFSKPiyZdhcS2WJd"
+      }
+    ],
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758239863963,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "8eeDtErKnZwLYWi5",
+  "sort": 1800000,
+  "_key": "!items!8eeDtErKnZwLYWi5"
+}

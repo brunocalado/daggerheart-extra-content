@@ -1,0 +1,81 @@
+{
+  "folder": "BmZJHh5RVftjkgrK",
+  "name": "Sanguine Echo",
+  "type": "consumable",
+  "img": "icons/consumables/potions/flask-ornate-skull-green.webp",
+  "system": {
+    "description": "<p><strong>Sanguine Echo:</strong> A swirling, opalescent liquid that remains inert until bonded with the essence of the deceased.</p><p><strong>Feature:</strong> To activate this elixir, you must add 1–2 drops of blood or a strand of hair from a creature deceased within the last 24 hours. When you drink it, you mentally relive the creature's final moments. For every Stress you mark, you experience one minute of the target's life immediately preceding their death, perceiving everything they saw and heard.</p>",
+    "quantity": 1,
+    "actions": {
+      "LNY20gJ5nbXNT3N1": {
+        "type": "effect",
+        "_id": "LNY20gJ5nbXNT3N1",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "quantity",
+            "value": 1,
+            "itemId": "wKvU2MhNp1KJHAiu",
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Item",
+        "range": ""
+      }
+    },
+    "consumeOnUse": true,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "destroyOnEmpty": true
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 110,
+      "tier": 2
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827706460,
+    "modifiedTime": 1773426488636,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "WUgTbbLBFCTWpROp",
+  "sort": 137500,
+  "_key": "!items!WUgTbbLBFCTWpROp"
+}

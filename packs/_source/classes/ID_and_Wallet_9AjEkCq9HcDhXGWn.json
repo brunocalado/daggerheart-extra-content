@@ -1,0 +1,32 @@
+{
+  "name": "ID and Wallet",
+  "type": "loot",
+  "img": "icons/containers/bags/case-simple-leather-brown.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>Useless currency, cards that work nowhere, and a photo of someone important.</p>",
+    "quantity": 1,
+    "actions": {}
+  },
+  "effects": [],
+  "folder": "2PD8THUlppAGPoal",
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.6",
+    "createdTime": 1777382402675,
+    "modifiedTime": 1777382409499,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "9AjEkCq9HcDhXGWn",
+  "sort": 200000,
+  "_key": "!items!9AjEkCq9HcDhXGWn"
+}

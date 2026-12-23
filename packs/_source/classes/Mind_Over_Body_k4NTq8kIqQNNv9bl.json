@@ -1,0 +1,71 @@
+{
+  "name": "Mind Over Body",
+  "type": "feature",
+  "img": "modules/daggerheart-extra-content/assets/classes/psychic-logo.webp",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "<p>When you would be required to mark one or more Stress to use a feature, you may choose to mark 1 Hit Point instead.</p><p></p>",
+    "resource": null,
+    "actions": {
+      "Ipof9B0RGMz1VPHH": {
+        "type": "effect",
+        "_id": "Ipof9B0RGMz1VPHH",
+        "systemPath": "actions",
+        "description": "",
+        "chatDisplay": true,
+        "actionType": "action",
+        "cost": [
+          {
+            "scalable": false,
+            "key": "hitPoints",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "self",
+          "amount": null
+        },
+        "name": "Mark HP",
+        "img": "modules/daggerheart-extra-content/assets/classes/psychic-logo.webp",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "effects": [],
+  "folder": "56tlZYGhjZgBTjsS",
+  "ownership": {
+    "default": 0,
+    "OpE6IaYASaFYVfna": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1762953461189,
+    "modifiedTime": 1772710877844,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "k4NTq8kIqQNNv9bl",
+  "sort": 100000,
+  "_key": "!items!k4NTq8kIqQNNv9bl"
+}

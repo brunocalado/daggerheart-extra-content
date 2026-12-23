@@ -1,0 +1,62 @@
+{
+  "folder": "8xBqfMoj9jtT5eJG",
+  "name": "Infused Magic",
+  "type": "feature",
+  "_id": "lwShv1Is6MN1zDor",
+  "img": "modules/daggerheart-extra-content/assets/classes/arcane-dancer.webp",
+  "system": {
+    "description": "<p>Choose one spell you have access to; this becomes your Infused Magic. <span class=\"citation-165 citation-end-165\">Whenever you cast it on a single adversary within Very Close range</span>, you can add your weapon's damage to its other effects. <span class=\"citation-164 citation-end-164\">You can change your Infused Magic as a Long Rest downtime move</span>.</p>",
+    "resource": null,
+    "actions": {
+      "YV1zImIr6zFQ0jg9": {
+        "type": "effect",
+        "_id": "YV1zImIr6zFQ0jg9",
+        "systemPath": "actions",
+        "description": "",
+        "chatDisplay": true,
+        "actionType": "action",
+        "cost": [],
+        "uses": {
+          "value": 0,
+          "max": "1",
+          "recovery": "longRest",
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Change Spell",
+        "img": "modules/daggerheart-extra-content/assets/classes/arcane-dancer.webp",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1762778659754,
+    "modifiedTime": 1772710915031,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!lwShv1Is6MN1zDor"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Leathery Wings",
+  "type": "feature",
+  "img": "icons/creatures/abilities/wing-batlike-red-pink.webp",
+  "system": {
+    "description": "<p>You have large, leathery wings that allow you to fly. You cannot fly while wearing armor that reduces your Evasion.</p><p></p>",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "folder": "DqGfWyZ6bkVLOqcw",
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758283340936,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "2zyMaehKcKOEGM4E",
+  "sort": 1100000,
+  "_key": "!items!2zyMaehKcKOEGM4E"
+}

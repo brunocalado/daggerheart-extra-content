@@ -1,0 +1,114 @@
+{
+  "name": "Apex Predator",
+  "type": "feature",
+  "img": "icons/creatures/fish/fish-shark-swimming.webp",
+  "system": {
+    "description": "<p>When you deal Major or greater damage to an adversary, you can mark a Stress to make them temporarily Vulnerable.</p>",
+    "resource": null,
+    "actions": {
+      "IAqeSd1ARQk8lnt4": {
+        "type": "effect",
+        "_id": "IAqeSd1ARQk8lnt4",
+        "systemPath": "actions",
+        "description": "",
+        "chatDisplay": true,
+        "actionType": "action",
+        "cost": [],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [
+          {
+            "_id": "er1YR7vAwswXN75a",
+            "onSave": false
+          }
+        ],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Make Vulnerable",
+        "img": "icons/creatures/fish/fish-shark-swimming.webp",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [
+    {
+      "name": "Apex Predator",
+      "img": "icons/creatures/fish/fish-shark-swimming.webp",
+      "origin": "Compendium.daggerheart-extra-content.ancestry.Item.Kl3R0AHaZMHO9uIQ",
+      "transfer": false,
+      "_id": "er1YR7vAwswXN75a",
+      "type": "base",
+      "system": {
+        "rangeDependence": {
+          "enabled": false,
+          "type": "withinRange",
+          "target": "hostile",
+          "range": "melee"
+        },
+        "changes": []
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [
+        "vulnerable"
+      ],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.1.2",
+        "createdTime": 1759345144906,
+        "modifiedTime": 1759345186452,
+        "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+      },
+      "showIcon": 2,
+      "start": null,
+      "folder": null,
+      "_key": "!items.effects!Kl3R0AHaZMHO9uIQ.er1YR7vAwswXN75a"
+    }
+  ],
+  "folder": "DqGfWyZ6bkVLOqcw",
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.363",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1759337097718,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "Kl3R0AHaZMHO9uIQ",
+  "sort": 4000000,
+  "_key": "!items!Kl3R0AHaZMHO9uIQ"
+}

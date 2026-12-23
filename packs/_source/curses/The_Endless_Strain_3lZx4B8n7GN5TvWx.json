@@ -1,0 +1,32 @@
+{
+  "folder": null,
+  "name": "The Endless Strain",
+  "type": "feature",
+  "img": "icons/magic/control/fear-fright-mask-orange.webp",
+  "system": {
+    "description": "<p>A potent, subtle magic has frayed the character’s very nerves, amplifying every physical and mental exertion. Even a simple task feels draining, and the constant thrum of strain prevents them from ever clearing the Stress they accumulate.</p>",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "Item.oPeTRSnfxOYXfINi",
+    "duplicateSource": "Item.ZDSmZheaLFDT9CMV",
+    "exportSource": null,
+    "coreVersion": "13.348",
+    "systemId": "daggerheart",
+    "systemVersion": "1.1.2",
+    "createdTime": 1757962607976,
+    "modifiedTime": 1757962621019,
+    "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+  },
+  "_id": "3lZx4B8n7GN5TvWx",
+  "_key": "!items!3lZx4B8n7GN5TvWx"
+}

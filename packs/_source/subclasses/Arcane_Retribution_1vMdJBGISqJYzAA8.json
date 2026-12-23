@@ -1,0 +1,118 @@
+{
+  "folder": "zYfwa4dm6BYbqPIu",
+  "name": "Arcane Retribution",
+  "type": "feature",
+  "_id": "1vMdJBGISqJYzAA8",
+  "img": "modules/daggerheart-extra-content/assets/classes/arcane-dancer.webp",
+  "system": {
+    "description": "<p>When an attack roll against you succeeds, you can make a Spellcast Reaction Roll (14). On a success, mark 1 Stress. All adversaries within Melee range become temporarily Vulnerable.</p>",
+    "resource": null,
+    "actions": {
+      "fo7k8i3dONWJMFWw": {
+        "type": "attack",
+        "_id": "fo7k8i3dONWJMFWw",
+        "systemPath": "actions",
+        "description": "",
+        "chatDisplay": true,
+        "actionType": "reaction",
+        "cost": [],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "damage": {
+          "parts": [],
+          "includeBase": false
+        },
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "effects": [],
+        "roll": {
+          "type": "trait",
+          "trait": "agility",
+          "difficulty": 14,
+          "bonus": null,
+          "advState": "neutral",
+          "diceRolling": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "compare": null,
+            "treshold": null
+          },
+          "useDefault": false
+        },
+        "save": {
+          "trait": null,
+          "difficulty": null,
+          "damageMod": "none"
+        },
+        "name": "Reaction",
+        "img": "modules/daggerheart-extra-content/assets/classes/arcane-dancer.webp",
+        "range": ""
+      },
+      "6vYOWJUOdmCU6iY6": {
+        "type": "effect",
+        "_id": "6vYOWJUOdmCU6iY6",
+        "systemPath": "actions",
+        "description": "",
+        "chatDisplay": true,
+        "actionType": "action",
+        "cost": [
+          {
+            "scalable": false,
+            "key": "stress",
+            "value": 1,
+            "keyIsID": false,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Mark Stress",
+        "img": "modules/daggerheart-extra-content/assets/classes/arcane-dancer.webp",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "sort": 200000,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1762778756338,
+    "modifiedTime": 1772710915031,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!1vMdJBGISqJYzAA8"
+}

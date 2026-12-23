@@ -1,7 +1,0 @@
-2026/07/02-12:34:23.398 aa8 Recovering log #3834
-2026/07/02-12:34:23.402 aa8 Delete type=0 #3834
-2026/07/02-12:34:23.402 aa8 Delete type=3 #3832
-2026/07/02-13:34:17.883 10a4 Level-0 table #3839: started
-2026/07/02-13:34:17.883 10a4 Level-0 table #3839: 0 bytes OK
-2026/07/02-13:34:17.884 10a4 Delete type=0 #3837
-2026/07/02-13:34:17.884 10a4 Manual compaction at level-0 from '!folders!O2L0zPWmRAyfIGsn' @ 72057594037927935 : 1 .. '!items.effects!sJvUKOcfbHjvLnTZ.fEFQJ0qRtN768tx8' @ 0 : 0; will stop at (end)

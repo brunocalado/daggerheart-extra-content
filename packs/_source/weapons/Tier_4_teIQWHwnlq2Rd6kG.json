@@ -1,0 +1,21 @@
+{
+  "type": "Item",
+  "folder": "odM22j1IfCPWI5kR",
+  "name": "Tier 4",
+  "color": null,
+  "sorting": "a",
+  "_id": "teIQWHwnlq2Rd6kG",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "lastModifiedBy": null
+  },
+  "_key": "!folders!teIQWHwnlq2Rd6kG"
+}

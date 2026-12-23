@@ -1,0 +1,375 @@
+{
+  "name": "C4",
+  "type": "consumable",
+  "system": {
+    "description": "<p>C4 Plastic Explosive (1kg Block): A stable, moldable demolition charge designed for structural destruction. It produces a high-velocity shockwave but lacks natural fragmentation.</p><p>Placement &amp; Detonation: C4 is inert and cannot be \"thrown\" like a grenade for immediate detonation. It requires a Detonator (Electronic or Fuse) to be primed.</p><p><strong>Primary Zone (Very Close):</strong> All creatures and objects must make a Reaction Roll (Difficulty 18). On a failure, take 4d20+12 Physical damage. On a success, take half damage. Objects and structures in this zone are automatically destroyed or breached.</p><p><strong>Secondary Zone (Close):</strong> All creatures must make a Reaction Roll (Difficulty 15). On a failure, take 4d10+6 Physical damage. On a success, take half damage.</p><p><strong>Tertiary Zone (Far):</strong> The shockwave has dissipated significantly. All creatures must make a Reaction Roll (Difficulty 11). On a failure, take 0 damage but you are Vulnerable. On a success, no effect.</p><p><strong>Improvised Fragmentation Rule: </strong>If the block is intentionally wrapped in metallic debris (nails, ball bearings, scrap), the Tertiary Zone (Far) damage becomes 2d8 Physical damage. Target must make a Difficulty 11. On a failure, they take the damage and gain the Vulnerable condition. On a success, they take no damage.</p><p><strong>Throwing:</strong> Due to its weight (1kg) and non-aerodynamic shape, any attempt to throw the block results in a maximum range of Close. A Strength Roll (Difficulty 15) is required to reach the edge of Close range.<br class=\"Apple-interchange-newline\" /></p><p><br /> </p>",
+    "actions": {
+      "XwyolYnWa5GZTPUk": {
+        "type": "effect",
+        "_id": "XwyolYnWa5GZTPUk",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "quantity",
+            "value": 1,
+            "itemId": "YQhR7oGB4ectyogk",
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Item",
+        "range": ""
+      },
+      "zXMa3QTSRRKUw5EY": {
+        "type": "attack",
+        "_id": "zXMa3QTSRRKUw5EY",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "damage": {
+          "parts": [
+            {
+              "value": {
+                "custom": {
+                  "enabled": true,
+                  "formula": "4d20+12"
+                },
+                "multiplier": "prof",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "bonus": null
+              },
+              "applyTo": "hitPoints",
+              "type": [
+                "physical"
+              ],
+              "base": false,
+              "resultBased": false,
+              "valueAlt": {
+                "multiplier": "prof",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "bonus": null,
+                "custom": {
+                  "enabled": false,
+                  "formula": ""
+                }
+              }
+            }
+          ],
+          "includeBase": false,
+          "direct": false
+        },
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "effects": [],
+        "roll": {
+          "type": null,
+          "trait": null,
+          "difficulty": null,
+          "bonus": null,
+          "advState": "neutral",
+          "diceRolling": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "compare": null,
+            "treshold": null
+          },
+          "useDefault": false
+        },
+        "save": {
+          "trait": "agility",
+          "difficulty": 18,
+          "damageMod": "half"
+        },
+        "name": "Primary Zone: Damage (4d20+12)",
+        "range": "veryClose"
+      },
+      "APEc6DsasH4mpkzb": {
+        "type": "attack",
+        "_id": "APEc6DsasH4mpkzb",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "damage": {
+          "parts": [],
+          "includeBase": false,
+          "direct": false
+        },
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "effects": [],
+        "roll": {
+          "type": "trait",
+          "trait": "strength",
+          "difficulty": null,
+          "bonus": null,
+          "advState": "neutral",
+          "diceRolling": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "compare": null,
+            "treshold": null
+          },
+          "useDefault": false
+        },
+        "save": {
+          "trait": null,
+          "difficulty": null,
+          "damageMod": "none"
+        },
+        "name": "Throw",
+        "range": ""
+      },
+      "51TN2XsX0fSI1dNX": {
+        "type": "attack",
+        "_id": "51TN2XsX0fSI1dNX",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "damage": {
+          "parts": [
+            {
+              "value": {
+                "custom": {
+                  "enabled": true,
+                  "formula": "4d10+6"
+                },
+                "multiplier": "prof",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "bonus": null
+              },
+              "applyTo": "hitPoints",
+              "type": [
+                "physical"
+              ],
+              "base": false,
+              "resultBased": false,
+              "valueAlt": {
+                "multiplier": "prof",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "bonus": null,
+                "custom": {
+                  "enabled": false,
+                  "formula": ""
+                }
+              }
+            }
+          ],
+          "includeBase": false,
+          "direct": false
+        },
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "effects": [],
+        "roll": {
+          "type": null,
+          "trait": null,
+          "difficulty": null,
+          "bonus": null,
+          "advState": "neutral",
+          "diceRolling": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "compare": null,
+            "treshold": null
+          },
+          "useDefault": false
+        },
+        "save": {
+          "trait": "agility",
+          "difficulty": 15,
+          "damageMod": "half"
+        },
+        "name": "Secondary Zone: Damage (4d10+6)",
+        "range": ""
+      },
+      "BtnDaps9KkD3apZL": {
+        "type": "attack",
+        "_id": "BtnDaps9KkD3apZL",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "damage": {
+          "parts": [
+            {
+              "value": {
+                "custom": {
+                  "enabled": true,
+                  "formula": "2d8"
+                },
+                "multiplier": "prof",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "bonus": null
+              },
+              "applyTo": "hitPoints",
+              "type": [
+                "physical"
+              ],
+              "base": false,
+              "resultBased": false,
+              "valueAlt": {
+                "multiplier": "prof",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "bonus": null,
+                "custom": {
+                  "enabled": false,
+                  "formula": ""
+                }
+              }
+            }
+          ],
+          "includeBase": false,
+          "direct": false
+        },
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "effects": [],
+        "roll": {
+          "type": null,
+          "trait": null,
+          "difficulty": null,
+          "bonus": null,
+          "advState": "neutral",
+          "diceRolling": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "compare": null,
+            "treshold": null
+          },
+          "useDefault": false
+        },
+        "save": {
+          "trait": "agility",
+          "difficulty": 11,
+          "damageMod": "none"
+        },
+        "name": "Tertiary Zone (Far): Damage (2d8)",
+        "range": ""
+      }
+    },
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "quantity": 1,
+    "consumeOnUse": true,
+    "destroyOnEmpty": true
+  },
+  "img": "modules/daggerheart-extra-content/assets/modern/c4.webp",
+  "folder": "PYWdizjaeirrxs3t",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 2000,
+      "header": "Ordnance"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772657845319,
+    "modifiedTime": 1773426489897,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "XpYb8ril1iCj5MCp",
+  "sort": 200000,
+  "_key": "!items!XpYb8ril1iCj5MCp"
+}

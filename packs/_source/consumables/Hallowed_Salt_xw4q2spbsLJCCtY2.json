@@ -1,0 +1,81 @@
+{
+  "folder": "fsfPYPvNvqaupTct",
+  "name": "Hallowed Salt",
+  "type": "consumable",
+  "img": "icons/consumables/grains/sack-grain-open-white.webp",
+  "system": {
+    "description": "<p>Hallowed Salt: A pouch of shimmering, silver-flecked salt that hums with a faint, righteous resonance. When poured, the grains align themselves into perfect geometric patterns that glow with a soft, protective light.<br /><br />Feature: You can spend an Action to scatter this salt in a circle around yourself. For the remainder of the Scene, any Undead Adversary keyword cannot move into Melee range of you.<br /><br /></p>",
+    "quantity": 1,
+    "actions": {
+      "X9h4Hy2VhaxXbqzc": {
+        "type": "effect",
+        "_id": "X9h4Hy2VhaxXbqzc",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "quantity",
+            "value": 1,
+            "itemId": "xw4q2spbsLJCCtY2",
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Item",
+        "range": ""
+      }
+    },
+    "consumeOnUse": true,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "destroyOnEmpty": true
+  },
+  "effects": [],
+  "sort": 1600000,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 70,
+      "tier": 1
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": "Item.TKRP6IYTLkrxf0BD",
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827694627,
+    "modifiedTime": 1773426488893,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "xw4q2spbsLJCCtY2",
+  "_key": "!items!xw4q2spbsLJCCtY2"
+}

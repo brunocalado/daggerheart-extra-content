@@ -1,0 +1,38 @@
+{
+  "folder": "gf58m5manT8n7NjV",
+  "name": "Dual Focus",
+  "type": "feature",
+  "_id": "T7KqcNAP7Z9dN02H",
+  "img": "modules/daggerheart-extra-content/assets/classes/psychic-psion.webp",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "<p>You can now designate two Spell domain cards as your Signature Power when you take a rest.</p>",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1763141666563,
+    "modifiedTime": 1772710915031,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!T7KqcNAP7Z9dN02H"
+}

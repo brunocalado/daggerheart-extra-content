@@ -1,0 +1,38 @@
+{
+  "name": "Keen Senses",
+  "type": "feature",
+  "img": "modules/daggerheart-extra-content/assets/ancestry/kitsune.webp",
+  "system": {
+    "description": "<p>Your vulpine senses are exceptionally sharp. You have advantage on Instinct rolls that rely on hearing or smell.</p><p></p>",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "folder": "DqGfWyZ6bkVLOqcw",
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758236426684,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "KYT5hVFvLSGfJa4s",
+  "sort": 400000,
+  "_key": "!items!KYT5hVFvLSGfJa4s"
+}

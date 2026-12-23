@@ -1,0 +1,44 @@
+{
+  "folder": null,
+  "name": "Kitsune",
+  "type": "ancestry",
+  "img": "modules/daggerheart-extra-content/assets/ancestry/kitsune2.webp",
+  "system": {
+    "description": "<p>These fox-like humanoids are renowned for their cunning, grace, and innate connection to magic. A kitsune's power is often symbolized by the number of tails they possess, growing more as they age and gain wisdom. They are masters of illusion and trickery.</p>",
+    "features": [
+      {
+        "type": "primary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.KE3H2EDtPFgMYXLx"
+      },
+      {
+        "type": "secondary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.KYT5hVFvLSGfJa4s"
+      }
+    ],
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758235871841,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "PrwNEWi6G6alQjYP",
+  "sort": 2200000,
+  "_key": "!items!PrwNEWi6G6alQjYP"
+}

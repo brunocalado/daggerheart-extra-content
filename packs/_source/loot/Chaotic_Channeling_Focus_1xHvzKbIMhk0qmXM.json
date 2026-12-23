@@ -1,0 +1,70 @@
+{
+  "name": "Chaotic Channeling Focus",
+  "type": "loot",
+  "_id": "1xHvzKbIMhk0qmXM",
+  "img": "icons/weapons/wands/wand-gem-purple.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>Appearance: Staff / Wand / Orb</p><p>Description: A focus made from a twisting, iridescent material that seems to warp and shift colors depending on the angle of the light. It constantly hums with a faint, unpredictable vibration, as if barely containing the raw energy stored inside.</p><p>You must have: @UUID[Compendium.daggerheart.domains.Item.o62i0QdbUDIiAhSq]{Unleash Chaos}</p><p>Once per long rest, when you would mark a Stress to replenish tokens on your Unleash Chaos domain card, you may choose not to mark that Stress. You still replenish the tokens up to your Spellcast trait as normal.</p>",
+    "quantity": 1,
+    "actions": {
+      "Ns0Jvo1G8o1sfMvi": {
+        "type": "effect",
+        "_id": "Ns0Jvo1G8o1sfMvi",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "areas": [],
+        "cost": [],
+        "uses": {
+          "value": 0,
+          "max": "1",
+          "recovery": "shortRest",
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Use",
+        "range": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": "xJlMbW0iMHAxajJX",
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "dh-containers": {
+      "isContainer": false
+    },
+    "daggerheart-store": {
+      "price": 170,
+      "tier": 2,
+      "header": "Domain Loot"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.3.2",
+    "createdTime": 1781291244575,
+    "modifiedTime": 1781291244603,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 200000,
+  "_key": "!items!1xHvzKbIMhk0qmXM"
+}

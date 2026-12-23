@@ -1,0 +1,41 @@
+{
+  "name": "Military Surveillance Drone",
+  "type": "loot",
+  "system": {
+    "description": "<p>A high-tech silent drone used for covert operations, featuring multi-spectral sensors (thermal, infrared, and LIDAR) and autonomous loitering capabilities.</p><p><strong>Range:</strong> Up to 80 kilometers via satellite uplink. Autonomy: 4 hours of flight time.</p>",
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "quantity": 1,
+    "actions": {}
+  },
+  "img": "modules/daggerheart-extra-content/assets/modern/MilitarySurveillanceDrone.webp",
+  "folder": "mUGe2E91P0veUY4B",
+  "_id": "ab3gKh3bKWa5Lg9N",
+  "effects": [],
+  "sort": 400000,
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 285000,
+      "header": "Technological Assets"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1771859100490,
+    "modifiedTime": 1773426489941,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!ab3gKh3bKWa5Lg9N"
+}

@@ -1,7 +1,0 @@
-2026/07/02-12:34:23.285 c18 Recovering log #2383
-2026/07/02-12:34:23.288 c18 Delete type=0 #2383
-2026/07/02-12:34:23.288 c18 Delete type=3 #2381
-2026/07/02-13:34:17.838 10a4 Level-0 table #2388: started
-2026/07/02-13:34:17.838 10a4 Level-0 table #2388: 0 bytes OK
-2026/07/02-13:34:17.840 10a4 Delete type=0 #2386
-2026/07/02-13:34:17.840 10a4 Manual compaction at level-0 from '!journal!3geH5hukWql2d6xH' @ 72057594037927935 : 1 .. '!journal.pages!3geH5hukWql2d6xH.OklBdQEpkl9pFE8M' @ 0 : 0; will stop at (end)

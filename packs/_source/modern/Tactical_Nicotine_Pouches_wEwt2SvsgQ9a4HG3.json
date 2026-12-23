@@ -1,0 +1,127 @@
+{
+  "name": "Tactical Nicotine Pouches",
+  "type": "consumable",
+  "img": "modules/daggerheart-extra-content/assets/modern/CombatMedicalGear.webp",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "<p>Place under the lip to clear 1 Stress.</p><p>Synthetic nicotine pouches used by operators to reduce anxiety and sharpen concentration during high-tension combat or long surveillance shifts.  </p>",
+    "quantity": 1,
+    "actions": {
+      "kpP445xTN4Wvuoja": {
+        "type": "healing",
+        "_id": "kpP445xTN4Wvuoja",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "quantity",
+            "value": 1,
+            "itemId": "wEwt2SvsgQ9a4HG3",
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "damage": {
+          "parts": [
+            {
+              "value": {
+                "custom": {
+                  "enabled": true,
+                  "formula": "1"
+                },
+                "multiplier": "prof",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "bonus": null
+              },
+              "applyTo": "stress",
+              "base": false,
+              "resultBased": false,
+              "valueAlt": {
+                "multiplier": "prof",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "bonus": null,
+                "custom": {
+                  "enabled": false,
+                  "formula": ""
+                }
+              },
+              "type": []
+            }
+          ],
+          "includeBase": false,
+          "direct": false
+        },
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "effects": [],
+        "roll": {
+          "type": null,
+          "trait": null,
+          "difficulty": null,
+          "bonus": null,
+          "advState": "neutral",
+          "diceRolling": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "compare": null,
+            "treshold": null
+          },
+          "useDefault": false
+        },
+        "name": "Spend Item",
+        "range": ""
+      }
+    },
+    "consumeOnUse": true,
+    "destroyOnEmpty": true
+  },
+  "effects": [],
+  "folder": "4oKvyXK8dTyBNzks",
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "ex4Lb2ZDnUxamrLl": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 6,
+      "header": "Combat Medical Gear"
+    }
+  },
+  "_stats": {
+    "compendiumSource": "Item.gjbGGyhb51RMv3uf",
+    "duplicateSource": "Item.gjbGGyhb51RMv3uf",
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1771880466823,
+    "modifiedTime": 1773426490440,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "wEwt2SvsgQ9a4HG3",
+  "_key": "!items!wEwt2SvsgQ9a4HG3"
+}

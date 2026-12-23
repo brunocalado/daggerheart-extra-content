@@ -1,0 +1,60 @@
+{
+  "folder": "LUfLbl07Nu5fAMLn",
+  "name": "Maelstrom (Animus)",
+  "type": "subclass",
+  "img": "modules/daggerheart-extra-content/assets/classes/psychic-maelstrom.webp",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "<p>Play this if you want to unleash your raw emotions as a destructive aura, lashing out at nearby foes and channeling your psionic power into a devastating, explosive surge.</p><p></p><img src=\"modules/daggerheart-extra-content/assets/classes/psychic-maelstrom.webp\" height=\"300\">",
+    "spellcastingTrait": "instinct",
+    "features": [
+      {
+        "type": "foundation",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.15vvzLlkZSwIAsUe"
+      },
+      {
+        "type": "foundation",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.ISoDw96QGcvr3p7c"
+      },
+      {
+        "type": "specialization",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.Eposjx0VOdv4I13q"
+      },
+      {
+        "type": "specialization",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.4Za8AZ5UPg9oGYEG"
+      },
+      {
+        "type": "mastery",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.8V5zRFeN7sNnODuE"
+      }
+    ],
+    "featureState": 1,
+    "isMulticlass": false,
+    "linkedClass": "Compendium.daggerheart-extra-content.classes.Item.Kt7r1O7ZV2VguH8L"
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.363",
+    "systemId": "daggerheart",
+    "systemVersion": "2.2.6",
+    "createdTime": 1779548954427,
+    "modifiedTime": 1779548999035,
+    "lastModifiedBy": "De4OiLpCxe1seN7a",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "De4OiLpCxe1seN7a": 3
+  },
+  "_id": "oCFrqSXqK8X5zY2k",
+  "sort": -100000,
+  "_key": "!items!oCFrqSXqK8X5zY2k"
+}

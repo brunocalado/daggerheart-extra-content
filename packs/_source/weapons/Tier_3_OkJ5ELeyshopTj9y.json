@@ -1,0 +1,21 @@
+{
+  "type": "Item",
+  "folder": "odM22j1IfCPWI5kR",
+  "name": "Tier 3",
+  "color": null,
+  "sorting": "a",
+  "_id": "OkJ5ELeyshopTj9y",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "lastModifiedBy": null
+  },
+  "_key": "!folders!OkJ5ELeyshopTj9y"
+}

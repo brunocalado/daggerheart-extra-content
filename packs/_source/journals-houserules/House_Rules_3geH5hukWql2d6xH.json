@@ -1,0 +1,138 @@
+{
+  "name": "House Rules",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Scar Alternative",
+      "type": "text",
+      "_id": "Fq64nm1YpDOa8l1q",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Should you take a Scar, choose one option from the list below. Once you gain five scars, you must end your character’s journey.</p><p>The narrative impact of each scar is up to you. You might now bear a physical scar, a painful memory, or a deep fear. Scars are permanent, but can be healed at the GM’s discretion as a downtime project, a reward for a quest focused on healing that scar, or something with similar narrative weight (core book, pg. 106).</p><p>☐ Permanently mark one Hit Point. @UUID[Compendium.daggerheart-extra-content.house-rules.Item.GTUHLnDMjsMhK0ym]{Scar (Hit Point)}</p><p>☐ Permanently mark one Stress. @UUID[Compendium.daggerheart-extra-content.house-rules.Item.JFcjQwMNUeW0zwTG]{Scar (Stress)}</p><p>☐ Permanently cross-out one Hope slot. @UUID[Compendium.daggerheart-extra-content.house-rules.Item.sJvUKOcfbHjvLnTZ]{Scar (Hope)}</p><p>☐ Permanently take -1 to your Evasion. @UUID[Compendium.daggerheart-extra-content.house-rules.Item.kqYYA1IfmqO5nCVC]{Scar (Evasion)}</p><p>☐ Permanently take -2 your Minor and Major thresholds. @UUID[Compendium.daggerheart-extra-content.house-rules.Item.fasu5bSV4WY7wPQb]{Scar (Thresholds)}</p><p>☐☐ Gain a Negative Experience at -2. The GM may spend a Fear to apply a Negative. Experience in the same way PCs apply Experiences. @UUID[Compendium.daggerheart-extra-content.house-rules.Item.UezliAmqqStH4eq4]{Scar (Negative Experience)}</p><p></p><h2>Questions</h2><ul><li><p>How does your scar manifest?</p></li><li><p>How visible or invisible is it?</p></li><li><p>As time passes, what is your relationship to your scar?</p></li></ul><p></p><p>Original: <a href=\"https://www.reddit.com/r/daggerheart/comments/1nrdzxj/alternate_scar_rules_20_feedback_feedforward/\">link</a></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "YUtlcC1DVzkirPaJ": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "daggerheart",
+        "systemVersion": "1.4.4",
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!3geH5hukWql2d6xH.Fq64nm1YpDOa8l1q"
+    },
+    {
+      "sort": 200000,
+      "name": "No Safe Haven",
+      "type": "text",
+      "_id": "I45xy52r3jtZlYcu",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>If a Player Character (PC) has used the Avoid Death Death Move, but is subsequently damaged by an effect or situation, they must roll for an additional Scar.</p><p></p><p><strong>Example:</strong> A wizard casts a Fireball spell, and its area of effect includes a PC who is currently unconscious from using Avoid Death.</p><p></p><p><strong>Justification:</strong> This addresses the narrative inconsistency of a character becoming completely immune to all harm after choosing Avoid Death. It also mechanically encourages other PCs to actively protect a fallen ally from area-of-effect damage or environmental hazards.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "YUtlcC1DVzkirPaJ": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "daggerheart",
+        "systemVersion": "1.4.4",
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!3geH5hukWql2d6xH.I45xy52r3jtZlYcu"
+    },
+    {
+      "sort": 300000,
+      "name": "The Breath of Fate",
+      "type": "text",
+      "_id": "OklBdQEpkl9pFE8M",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><strong>The Breath of Fate</strong> When a player chooses the <strong>Risk It All</strong> option for their <strong>Death Move</strong>, they do not roll their <strong>Duality Dice</strong> simultaneously. Instead, follow this procedure:</p><ol data-path-to-node=\"4,1\"><li><p data-path-to-node=\"4,1,0,0\"><strong>Roll the Fear Die first.</strong> The result of this die sets the \"Target Number\" the fate of the character must overcome.</p></li><li><p data-path-to-node=\"4,1,1,0\"><strong>Pause for dramatic effect.</strong> The table acknowledges the difficulty of the roll.</p></li><li><p data-path-to-node=\"4,1,2,0\"><strong>Roll the Hope Die.</strong></p><ul data-path-to-node=\"4,1,2,1\"><li><p data-path-to-node=\"4,1,2,1,0,0\">If the <strong>Hope Die</strong> is strictly higher than the <strong>Fear Die</strong>: You survive. Clear <strong>Hit Points</strong> or <strong>Stress</strong> equal to the <strong>Hope Die’s</strong> value.</p></li><li><p data-path-to-node=\"4,1,2,1,1,0\">If the <strong>Hope Die</strong> is equal to the <strong>Fear Die</strong>: It is a <strong>Critical Success</strong>. You stay up and clear all <strong>Hit Points</strong> and <strong>Stress</strong>.</p></li><li><p data-path-to-node=\"4,1,2,1,2,0\">If the <strong>Hope Die</strong> is lower than the <strong>Fear Die</strong>: Your character crosses through the veil of death.</p></li></ul></li></ol>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "YUtlcC1DVzkirPaJ": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "daggerheart",
+        "systemVersion": "1.4.4",
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!3geH5hukWql2d6xH.OklBdQEpkl9pFE8M"
+    }
+  ],
+  "folder": null,
+  "categories": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "zWDd1mciIe4rp82O": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.4.4",
+    "createdTime": 1767889606067,
+    "modifiedTime": 1767889606067,
+    "lastModifiedBy": "zWDd1mciIe4rp82O"
+  },
+  "_id": "3geH5hukWql2d6xH",
+  "sort": 0,
+  "_key": "!journal!3geH5hukWql2d6xH"
+}

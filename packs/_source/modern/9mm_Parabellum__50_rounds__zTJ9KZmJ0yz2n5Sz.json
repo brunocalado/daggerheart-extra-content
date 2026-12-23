@@ -1,0 +1,80 @@
+{
+  "name": "9mm Parabellum (50 rounds)",
+  "type": "consumable",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "<p>Standard ammunition used for 9mm Service Pistol, Suppressed Pistol, Compact SMG, and Modern PDW. Provides reliable performance for urban encounters. </p><p>Price: </p>",
+    "quantity": 1,
+    "actions": {
+      "WxZdYir3hnkxfGLd": {
+        "type": "effect",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "quantity",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Use",
+        "range": "",
+        "_id": "WxZdYir3hnkxfGLd"
+      }
+    },
+    "consumeOnUse": true,
+    "destroyOnEmpty": true
+  },
+  "img": "modules/daggerheart-extra-content/assets/modern/ammo.webp",
+  "folder": "NBC4KY250a5SOZuU",
+  "_id": "zTJ9KZmJ0yz2n5Sz",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 60,
+      "header": "Ammo"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1771860641492,
+    "modifiedTime": 1773426490609,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!zTJ9KZmJ0yz2n5Sz"
+}

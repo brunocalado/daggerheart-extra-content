@@ -1,0 +1,102 @@
+{
+  "name": "Veil of Heavy Eyelids",
+  "type": "loot",
+  "img": "icons/equipment/head/crown-thorns-gold.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>Appearance: Headwear</p><p>Description: A translucent, midnight-blue silk veil embroidered with silver thread that forms the intricate pattern of closed, sleeping eyes. A faint, soothing mist constantly clings to the fabric, carrying the subtle scent of lavender and ancient parchment.</p><p>You must have: @UUID[Compendium.daggerheart.domains.Item.df4iRqQzRntrF6Qw]{Book of Illiat}</p><p>When you cast the Slumber spell, the GM must spend 2 Fear at once, instead of the standard 1 Fear, to clear the Asleep condition from the target.</p>",
+    "quantity": 1,
+    "actions": {
+      "mIVSjqwQHgDG02wM": {
+        "type": "damage",
+        "_id": "mIVSjqwQHgDG02wM",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "areas": [],
+        "cost": [],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "damage": {
+          "parts": {
+            "fear": {
+              "applyTo": "fear",
+              "resultBased": false,
+              "value": {
+                "multiplier": "flat",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "bonus": null,
+                "custom": {
+                  "enabled": true,
+                  "formula": "2"
+                }
+              },
+              "valueAlt": {
+                "multiplier": "flat",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "bonus": null,
+                "custom": {
+                  "enabled": false,
+                  "formula": ""
+                }
+              },
+              "base": false,
+              "type": []
+            }
+          },
+          "includeBase": false,
+          "direct": false
+        },
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "effects": [],
+        "name": "Damage 2 Fear",
+        "range": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": "2qa6v43RYt02DJyK",
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "dh-containers": {
+      "isContainer": false
+    },
+    "daggerheart-store": {
+      "price": 335,
+      "tier": 2,
+      "header": "Domain Loot"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.3.2",
+    "createdTime": 1781293117542,
+    "modifiedTime": 1781293117542,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "hGQs4wnUQkOjay9v",
+  "sort": 0,
+  "_key": "!items!hGQs4wnUQkOjay9v"
+}

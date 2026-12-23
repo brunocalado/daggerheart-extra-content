@@ -1,0 +1,84 @@
+{
+  "folder": null,
+  "name": "Soulblight (2)",
+  "type": "feature",
+  "img": "icons/magic/control/control-influence-rally-purple.webp",
+  "system": {
+    "description": "<p>The cursed character loses 2 points of maximum Hope.</p>",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "effects": [
+    {
+      "name": "Soulblight (2)",
+      "type": "base",
+      "system": {
+        "rangeDependence": {
+          "enabled": false,
+          "type": "withinRange",
+          "target": "hostile",
+          "range": "melee"
+        },
+        "changes": [
+          {
+            "key": "system.resources.hope.max",
+            "value": -2,
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "_id": "Z6eObYbjOyjWUkf8",
+      "img": "icons/magic/control/control-influence-rally-purple.webp",
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.1.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!hOo3n4h6Qmnc5xvY.Z6eObYbjOyjWUkf8"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "Item.oPeTRSnfxOYXfINi",
+    "duplicateSource": "Item.JIrPpVSJPsLi5joB",
+    "exportSource": null,
+    "coreVersion": "14.363",
+    "systemId": "daggerheart",
+    "systemVersion": "1.1.2",
+    "createdTime": 1757962607976,
+    "modifiedTime": 1757962621019,
+    "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+  },
+  "_id": "hOo3n4h6Qmnc5xvY",
+  "_key": "!items!hOo3n4h6Qmnc5xvY"
+}

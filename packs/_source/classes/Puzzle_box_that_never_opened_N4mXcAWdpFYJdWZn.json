@@ -1,0 +1,36 @@
+{
+  "folder": "jxDAnUvY8aTUjQY3",
+  "name": "Puzzle box that never opened",
+  "type": "loot",
+  "_id": "N4mXcAWdpFYJdWZn",
+  "img": "icons/containers/chest/chest-simple-box-blue.webp",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "<p>A small, intricately carved puzzle box that you have never been able to open.</p>",
+    "quantity": 1,
+    "actions": {}
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "OpE6IaYASaFYVfna": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1762957167487,
+    "modifiedTime": 1772710877844,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!N4mXcAWdpFYJdWZn"
+}

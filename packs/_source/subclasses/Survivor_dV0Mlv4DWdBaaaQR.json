@@ -1,0 +1,48 @@
+{
+  "name": "Survivor",
+  "type": "subclass",
+  "img": "modules/daggerheart-extra-content/assets/classes/mundane/survivor.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>Some people freeze when everything falls apart. You don't. Whether it's years of hard-won experience, a stubborn refusal to give up, or simply the fact that you've already hit rock bottom before and climbed back out, you have a knack for staying functional when everything around you stops making sense. You're not a fighter, not a healer, not a strategist — you're just someone who keeps moving when others can't, turning whatever is at hand into exactly what the moment needs.</p><p></p>",
+    "spellcastingTrait": null,
+    "features": [
+      {
+        "type": "mastery",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.XAYgHiS3iJ0ZO5eA"
+      },
+      {
+        "type": "specialization",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.PG6GibqkCnzjT5st"
+      },
+      {
+        "type": "foundation",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.BOXXz9rJrfw9d4lk"
+      }
+    ],
+    "featureState": 1,
+    "isMulticlass": false,
+    "linkedClass": "Compendium.daggerheart-extra-content.classes.Item.qpl6vRA4pDeiqepk"
+  },
+  "effects": [],
+  "folder": "Khc1rDFbS9gXpba4",
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.6",
+    "createdTime": 1777318075640,
+    "modifiedTime": 1777322758541,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "dV0Mlv4DWdBaaaQR",
+  "sort": 100000,
+  "_key": "!items!dV0Mlv4DWdBaaaQR"
+}

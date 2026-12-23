@@ -1,0 +1,80 @@
+{
+  "name": "12 Gauge Slug (10 rounds)",
+  "type": "consumable",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "<p>Solid projectile used for the Tactical Shotgun and Sawed-Off Shotgun. Provides better accuracy and penetration than buckshot at medium ranges. </p><p>Price: </p>",
+    "quantity": 1,
+    "actions": {
+      "GANeVDAPcWKmKbMe": {
+        "type": "effect",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "quantity",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Use",
+        "range": "",
+        "_id": "GANeVDAPcWKmKbMe"
+      }
+    },
+    "consumeOnUse": true,
+    "destroyOnEmpty": true
+  },
+  "img": "modules/daggerheart-extra-content/assets/modern/ammo.webp",
+  "folder": "NBC4KY250a5SOZuU",
+  "_id": "plJgh0Dqbeo3WCMa",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 45,
+      "header": "Ammo"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1771860641492,
+    "modifiedTime": 1773426490302,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!plJgh0Dqbeo3WCMa"
+}

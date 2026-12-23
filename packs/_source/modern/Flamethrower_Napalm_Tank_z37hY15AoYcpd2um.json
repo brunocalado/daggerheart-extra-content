@@ -1,0 +1,80 @@
+{
+  "name": "Flamethrower Napalm Tank",
+  "type": "consumable",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "<p>Full fuel tank used for the Military Flamethrower. Thickened chemical mixture that adheres to surfaces and targets while burning. </p><p>Price: </p>",
+    "quantity": 1,
+    "actions": {
+      "AzglLNy2H1iW55BM": {
+        "type": "effect",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "quantity",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Use",
+        "range": "",
+        "_id": "AzglLNy2H1iW55BM"
+      }
+    },
+    "consumeOnUse": true,
+    "destroyOnEmpty": true
+  },
+  "img": "modules/daggerheart-extra-content/assets/modern/ammo.webp",
+  "folder": "NBC4KY250a5SOZuU",
+  "_id": "z37hY15AoYcpd2um",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 600,
+      "header": "Ammo"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1771860641492,
+    "modifiedTime": 1773426490592,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!z37hY15AoYcpd2um"
+}

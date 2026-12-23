@@ -1,0 +1,44 @@
+{
+  "folder": null,
+  "name": "Nocturne",
+  "type": "ancestry",
+  "img": "modules/daggerheart-extra-content/assets/ancestry/Nocturne.webp",
+  "system": {
+    "description": "<p>Nocturnes are humanoid bat-like creatures with large ears and leathery wings they can wrap around themselves like a cloak. They are nocturnal and navigate through echolocation, making them exceptional explorers of the dark places of the world.</p><p></p>",
+    "features": [
+      {
+        "type": "primary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.QbBbdOgrtxEIWQHB"
+      },
+      {
+        "type": "secondary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.2zyMaehKcKOEGM4E"
+      }
+    ],
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758282671454,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "CT5aD1uj5SppAdBP",
+  "sort": 1300000,
+  "_key": "!items!CT5aD1uj5SppAdBP"
+}

@@ -1,0 +1,77 @@
+{
+  "name": "Combat Superiority",
+  "type": "feature",
+  "img": "modules/daggerheart-extra-content/assets/classes/soldier/soldier-logo.webp",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "<p>Spend 2 Hope before making an attack roll with any weapon. You gain Advantage on the attack. </p><p>If the attack is successful, you may reroll your damage and take the better result.</p>",
+    "resource": null,
+    "actions": {
+      "MOM8RR41et5NzQ7U": {
+        "type": "effect",
+        "_id": "MOM8RR41et5NzQ7U",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "hope",
+            "value": 2,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend 2 Hope",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "featureForm": "passive"
+  },
+  "effects": [],
+  "folder": "NDKCfbfl5ERII91r",
+  "ownership": {
+    "default": 0,
+    "OpE6IaYASaFYVfna": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1771864584805,
+    "modifiedTime": 1772710877844,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "iKuXA3hBWz7GNxbP",
+  "sort": 100000,
+  "_key": "!items!iKuXA3hBWz7GNxbP"
+}

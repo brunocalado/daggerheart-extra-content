@@ -1,0 +1,129 @@
+{
+  "name": "Covered Counter",
+  "type": "feature",
+  "img": "modules/daggerheart-extra-content/assets/classes/soldier/soldier-logo.webp",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "<p data-path-to-node=\"3\">When you are behind cover and targeted by a <strong data-path-to-node=\"3\" data-index-in-node=\"50\">Ranged Attack</strong>, you gain <strong data-path-to-node=\"3\" data-index-in-node=\"74\">+2 to your Evasion</strong> against that attack. </p><p data-path-to-node=\"3\">Additionally, if an enemy’s <strong data-path-to-node=\"3\" data-index-in-node=\"142\">Ranged Attack</strong> against you results in a <strong data-path-to-node=\"3\" data-index-in-node=\"181\">Failure</strong>, you may <strong data-path-to-node=\"3\" data-index-in-node=\"198\">mark 1 Stress</strong> to immediately make a <strong data-path-to-node=\"3\" data-index-in-node=\"234\">Ranged Attack</strong> against that enemy with <strong data-path-to-node=\"3\" data-index-in-node=\"272\">Disadvantage</strong>. You cannot move as part of this action.</p>",
+    "resource": null,
+    "actions": {
+      "uWhRo2xMG7ePAWlM": {
+        "type": "effect",
+        "_id": "uWhRo2xMG7ePAWlM",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "stress",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Mark 1 Stress",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "featureForm": "passive"
+  },
+  "effects": [
+    {
+      "name": "Covered Counter (Evasion)",
+      "type": "base",
+      "system": {
+        "rangeDependence": {
+          "enabled": false,
+          "type": "withinRange",
+          "target": "hostile",
+          "range": "melee"
+        },
+        "changes": [
+          {
+            "key": "system.evasion",
+            "value": "+2",
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "_id": "HVC57gAKPstMdiW8",
+      "img": "modules/daggerheart-extra-content/assets/classes/soldier/soldier-logo.webp",
+      "disabled": true,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "<p>When you are behind cover and targeted by a Ranged Attack, you gain +2 to your Evasion against that attack.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.7.1",
+        "createdTime": 1771956594094,
+        "modifiedTime": 1771963391425,
+        "lastModifiedBy": "1XySCPpaFX8RnFhs"
+      },
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!uiN7Y1WegHOZtxVo.HVC57gAKPstMdiW8"
+    }
+  ],
+  "folder": "NDKCfbfl5ERII91r",
+  "ownership": {
+    "default": 0,
+    "OpE6IaYASaFYVfna": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.363",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1771864372892,
+    "modifiedTime": 1772710877844,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "uiN7Y1WegHOZtxVo",
+  "sort": 0,
+  "_key": "!items!uiN7Y1WegHOZtxVo"
+}

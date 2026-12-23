@@ -1,0 +1,591 @@
+{
+  "folder": "gVQvOmv7dlR9c42B",
+  "name": "Cloaker Mutate",
+  "type": "adversary",
+  "_id": "RIpmM1hiW9aRSlR5",
+  "img": "icons/creatures/abilities/mouth-teeth-long-red.webp",
+  "system": {
+    "description": "<p>An enormous monster with fleshy wings patrols this room. A short skeleton dangles from the creature's toothy maw.</p><hr /><div><h3 style=\"text-align:center\">Point value: <span style=\"color:goldenrod\">5 CP</span></h3></div><hr />",
+    "resistance": {
+      "physical": {
+        "resistance": false,
+        "immunity": false,
+        "reduction": 0
+      },
+      "magical": {
+        "resistance": false,
+        "immunity": false,
+        "reduction": 0
+      }
+    },
+    "tier": 1,
+    "type": "solo",
+    "notes": "<p>This cloaker mutate \"adopted\" a withered dwarf corpse it discovered here many years ago—that of Thorgran Ironquill. It now manipulates the dead historian like a macabre puppet.The cloaker mutate's mind has become muddled with Thorgran's residual psychic echoes.</p><hr /><p>Successful Save. On a successful saving throw, the cloaker shows no effects. It attacks intruders while ranting telepathically in Common about the following topics:</p><ul><li>\"The Far Realm gives great power to those who accept it. Look how graceful I am!\"</li><li>\"A great empire will rise once again under the unstoppable mind flayers, who have the power of the Far Realm at their command. I can feel their strength growing!\"</li><li>\"Magical stones from the surface will empower the rise of a new mind flayer empire!\"</li><li>\"Brains feed the brain pool. What are those human prisoners for, I wonder?\" The cloaker then cackles wildly.</li><li>\"Ilvaash arises!\" The cloaker mutate doesn't actually know who Ilvaash is.</li></ul><p>Failed Save. On a failed saving throw, the cloaker mutate's identity is overcome by Thorgran's psychic echoes until the end of its turn. The creature doesn't move, attack, or respond to anything the characters say. It instead utters one of the following statements using the corpse's mouth:</p><ul><li>\"I faked my death because too many eager scribes would follow me into danger. But my death was real when I ventured too close to Illithinoch. Yet I am still here, and I don't know why.\"</li><li>\"The mind flayers intend to ravage the whole Underdark! I don't wish ill on people in Gibbet Crossing, though we have little in common. I still have time to warn them!\"</li><li>\"The one in the scarlet robe, Oshundo, is gathering forces to assault Talhundereth. I must warn the priests that the mind flayers are coming!\"</li></ul>",
+    "difficulty": 13,
+    "hordeHp": 1,
+    "damageThresholds": {
+      "major": 8,
+      "severe": 15
+    },
+    "resources": {
+      "hitPoints": {
+        "value": 0,
+        "max": 10,
+        "isReversed": true
+      },
+      "stress": {
+        "value": 0,
+        "max": 3,
+        "isReversed": true
+      }
+    },
+    "attack": {
+      "name": "Tail Attack",
+      "img": "icons/creatures/abilities/tail-swipe-green.webp",
+      "_id": "Fms4rSZ2LBCnZPHm",
+      "systemPath": "attack",
+      "chatDisplay": false,
+      "type": "attack",
+      "range": "veryClose",
+      "target": {
+        "type": "any",
+        "amount": 1
+      },
+      "roll": {
+        "type": "attack",
+        "trait": null,
+        "difficulty": null,
+        "bonus": 4,
+        "advState": "neutral",
+        "diceRolling": {
+          "multiplier": "prof",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "compare": null,
+          "treshold": null
+        },
+        "useDefault": false
+      },
+      "damage": {
+        "parts": [
+          {
+            "value": {
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "flatMultiplier": 1,
+              "dice": "d12",
+              "bonus": 2,
+              "multiplier": "flat"
+            },
+            "applyTo": "hitPoints",
+            "type": [
+              "physical"
+            ],
+            "resultBased": false,
+            "valueAlt": {
+              "multiplier": "prof",
+              "flatMultiplier": 1,
+              "dice": "d6",
+              "bonus": null,
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              }
+            },
+            "base": false
+          }
+        ],
+        "includeBase": false,
+        "direct": false
+      },
+      "description": "",
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+        "value": null,
+        "max": null,
+        "recovery": null,
+        "consumeOnSuccess": false
+      },
+      "effects": [],
+      "save": {
+        "trait": null,
+        "difficulty": null,
+        "damageMod": "none"
+      },
+      "baseAction": false,
+      "originItem": {
+        "type": "itemCollection"
+      },
+      "triggers": []
+    },
+    "experiences": {
+      "kkOzB8VRWjcR08d0": {
+        "name": "Intimidation",
+        "description": "",
+        "value": 2
+      },
+      "SGXyRiCkzBW3dOwz": {
+        "name": "Tear Things Apart",
+        "description": "",
+        "value": 2
+      }
+    },
+    "bonuses": {
+      "roll": {
+        "attack": {
+          "bonus": 0,
+          "dice": []
+        },
+        "action": {
+          "bonus": 0,
+          "dice": []
+        },
+        "reaction": {
+          "bonus": 0,
+          "dice": []
+        }
+      },
+      "damage": {
+        "physical": {
+          "bonus": 0,
+          "dice": []
+        },
+        "magical": {
+          "bonus": 0,
+          "dice": []
+        }
+      }
+    },
+    "motivesAndTactics": "Absorb corpses, flail, hunger, terrify",
+    "attribution": {},
+    "size": "custom",
+    "criticalThreshold": 20,
+    "rules": {
+      "conditionImmunities": {
+        "hidden": false,
+        "restrained": false,
+        "vulnerable": false
+      },
+      "damageReduction": {
+        "thresholdImmunities": {
+          "minor": false
+        },
+        "reduceSeverity": {
+          "magical": 0,
+          "physical": 0
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Cloaker Mutate",
+    "displayName": 30,
+    "actorLink": true,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "icons/creatures/abilities/mouth-teeth-long-red.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1.05,
+      "scaleY": 1.05,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.hitPoints"
+    },
+    "bar2": {
+      "attribute": "resources.stress"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#e2cf88",
+        "background": "#477619"
+      },
+      "effects": 15,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 2,
+      "animation": "spin",
+      "src": "modules/jb2a_patreon/Library/Generic/Token_Border/TokenBorderCircle_11_Regular_Orange_Thumb.webp",
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {
+          "bar1": {
+            "order": 0,
+            "id": "bar1",
+            "attribute": "resources.hitPoints",
+            "mincolor": "#FF0000",
+            "maxcolor": "#80FF00",
+            "position": "left-outer",
+            "otherVisibility": 0,
+            "ownerVisibility": 35,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "hideHud": false,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": true,
+            "style": "user",
+            "label": "",
+            "invert": true,
+            "invertDirection": false,
+            "subdivisions": 6,
+            "subdivisionsOwner": true,
+            "fgImage": "Bar%20Brawl%20Stuff/Bars2/Green%20HP%20Bar.png",
+            "bgImage": "Bar%20Brawl%20Stuff/Empty%20HP%20Bar.png",
+            "opacity": null
+          },
+          "bar2": {
+            "order": 1,
+            "id": "bar2",
+            "attribute": "resources.stress",
+            "mincolor": "#000080",
+            "maxcolor": "#80B3FF",
+            "position": "right-outer",
+            "otherVisibility": 30,
+            "ownerVisibility": 35,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "hideHud": true,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": true,
+            "style": "user",
+            "label": "",
+            "invert": false,
+            "invertDirection": true,
+            "subdivisions": null,
+            "subdivisionsOwner": false,
+            "fgImage": "Bar%20Brawl%20Stuff/Blue%20Stress%20Bar.png",
+            "bgImage": "Bar%20Brawl%20Stuff/Empty%20Stress%20Bar.png",
+            "opacity": null
+          }
+        }
+      },
+      "tagger": {},
+      "splatter": {
+        "bloodColor": ""
+      },
+      "wall-height": {
+        "tokenHeight": 10
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 2
+  },
+  "items": [
+    {
+      "name": "Relentless (2)",
+      "type": "feature",
+      "img": "icons/magic/unholy/silhouette-evil-horned-giant.webp",
+      "system": {
+        "description": "<p>The Cloaker Mutate can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "multiclassOrigin": false,
+        "attribution": {},
+        "featureForm": "passive"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.5.4",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "Qh8lKV1U4pquqUGX",
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!RIpmM1hiW9aRSlR5.Qh8lKV1U4pquqUGX"
+    },
+    {
+      "name": "Corpse Swipe",
+      "type": "feature",
+      "img": "icons/skills/melee/strike-slashes-orange.webp",
+      "system": {
+        "description": "<p>When the Cloaker Mutate makes a standard attack, they can attack all targets within Very Close range.</p><p>@Template[type:emanation|range:vc]</p>",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "multiclassOrigin": false,
+        "attribution": {},
+        "featureForm": "passive"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.5.4",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "cKFIYWvi7RaEPs4t",
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!RIpmM1hiW9aRSlR5.cKFIYWvi7RaEPs4t"
+    },
+    {
+      "name": "Tormented Screams",
+      "type": "feature",
+      "img": "icons/magic/death/skeleton-skull-soul-blue.webp",
+      "system": {
+        "description": "<p><strong>Spend a Fear </strong>to cause all PCs within Far range to make a Presence Reaction Roll (13). Targets who fail lose a Hope and you gain a Fear for each. Targets who succeed must mark a Stress.</p><p>@Template[type:emanation|range:f]</p>",
+        "resource": null,
+        "actions": {
+          "2NYC0D7wkBNrUAKl": {
+            "type": "attack",
+            "_id": "2NYC0D7wkBNrUAKl",
+            "systemPath": "actions",
+            "description": "",
+            "chatDisplay": true,
+            "actionType": "action",
+            "cost": [
+              {
+                "scalable": false,
+                "key": "fear",
+                "value": 1,
+                "step": null,
+                "consumeOnSuccess": false,
+                "itemId": null
+              }
+            ],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "damage": {
+              "parts": [
+                {
+                  "value": {
+                    "custom": {
+                      "enabled": true,
+                      "formula": "1"
+                    },
+                    "multiplier": "flat",
+                    "flatMultiplier": 1,
+                    "dice": "d6",
+                    "bonus": null
+                  },
+                  "applyTo": "hope",
+                  "base": false,
+                  "resultBased": false,
+                  "valueAlt": {
+                    "multiplier": "prof",
+                    "flatMultiplier": 1,
+                    "dice": "d6",
+                    "bonus": null,
+                    "custom": {
+                      "enabled": false,
+                      "formula": ""
+                    }
+                  },
+                  "type": []
+                }
+              ],
+              "includeBase": false,
+              "direct": false
+            },
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "effects": [],
+            "roll": {
+              "type": null,
+              "trait": null,
+              "difficulty": null,
+              "bonus": null,
+              "advState": "neutral",
+              "diceRolling": {
+                "multiplier": "prof",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "compare": null,
+                "treshold": null
+              },
+              "useDefault": false
+            },
+            "save": {
+              "trait": "presence",
+              "difficulty": null,
+              "damageMod": "none"
+            },
+            "name": "Mark Fear",
+            "img": "icons/magic/death/skeleton-skull-soul-blue.webp",
+            "range": "far",
+            "baseAction": false,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "triggers": []
+          }
+        },
+        "originItemType": null,
+        "multiclassOrigin": false,
+        "attribution": {},
+        "featureForm": "passive"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.5.4",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "M9DD2HoBlFWPoLES",
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!RIpmM1hiW9aRSlR5.M9DD2HoBlFWPoLES"
+    },
+    {
+      "name": "Momentum",
+      "type": "feature",
+      "img": "icons/skills/melee/strike-weapons-orange.webp",
+      "system": {
+        "description": "<p>When the Cloaker Mutate makes a successful attack against a PC, you gain a Fear.</p>",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "multiclassOrigin": false,
+        "attribution": {},
+        "featureForm": "passive"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.5.4",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "GudzQTMto5PbgHNE",
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!RIpmM1hiW9aRSlR5.GudzQTMto5PbgHNE"
+    }
+  ],
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "Compendium.dh-actor-share.Actors-1.Actor.p6YrdKhAH3UwENGZ",
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.363",
+    "systemId": "daggerheart",
+    "systemVersion": "1.5.4",
+    "createdTime": 1768997619603,
+    "modifiedTime": 1768997619603,
+    "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+  },
+  "sort": 200000,
+  "ownership": {
+    "default": 0,
+    "ADBQWHtGrJBNCT1w": 3,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "_key": "!actors!RIpmM1hiW9aRSlR5"
+}

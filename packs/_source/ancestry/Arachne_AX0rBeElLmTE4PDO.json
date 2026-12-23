@@ -1,0 +1,44 @@
+{
+  "folder": null,
+  "name": "Arachne",
+  "type": "ancestry",
+  "img": "modules/daggerheart-extra-content/assets/ancestry/Arachne.webp",
+  "system": {
+    "description": "<p>Arachne possess the upper torso of a humanoid and the lower body of a great spider, a form often met with fear. Contrary to tales of them as solitary lurkers, their society is intricate, valuing patience, artistry, and precision.</p><p></p><p>Many leave their lairs driven by curiosity or a duty to protect the wilds, becoming capable adventurers. With spinnerets that produce silk for tools and traps, they are natural survivors. Though often met with suspicion, an Arachne's tactical mind makes them an invaluable ally.</p>",
+    "features": [
+      {
+        "type": "primary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.FkWAYAroAb5Ibono"
+      },
+      {
+        "type": "secondary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.Mkv1jEVUTANoDSdG"
+      }
+    ],
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758236522859,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "AX0rBeElLmTE4PDO",
+  "sort": 2300000,
+  "_key": "!items!AX0rBeElLmTE4PDO"
+}

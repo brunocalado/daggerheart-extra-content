@@ -1,0 +1,35 @@
+{
+  "name": "Instant Rapport",
+  "type": "feature",
+  "img": "icons/skills/social/wave-halt-stop.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>When you spend at least 1 minute in conversation with someone and make a Presence Roll, you may choose one additional result on a success: the target NPC treats you as a trusted acquaintance for the next hour, granting you advantage on social interaction rolls with them during that time.</p>",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "featureForm": "passive"
+  },
+  "effects": [],
+  "folder": "h3Ek1RDXON63u45f",
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.6",
+    "createdTime": 1777318852266,
+    "modifiedTime": 1777382824890,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "SHrsCplaNIdExxCY",
+  "sort": 0,
+  "_key": "!items!SHrsCplaNIdExxCY"
+}

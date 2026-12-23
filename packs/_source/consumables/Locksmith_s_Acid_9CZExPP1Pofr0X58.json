@@ -1,0 +1,81 @@
+{
+  "folder": "fsfPYPvNvqaupTct",
+  "name": "Locksmith's Acid",
+  "type": "consumable",
+  "img": "icons/consumables/potions/bottle-circular-corked-labeled-green.webp",
+  "system": {
+    "description": "<p><strong>Locksmith's Acid:</strong> A vial of viscous, neon-green liquid that hisses faintly against the glass. When applied, it eats through iron and brass with surgical precision, leaving behind only a faint smell of burnt ozone.<br /><br /><strong>Feature:</strong> When carefully applied to a non-magical lock, it dissolves the internal mechanism, opening it silently after one minute. This is ineffective on magical locks or heavy iron bars.<br /><br /></p>",
+    "quantity": 1,
+    "actions": {
+      "n8ykjLR7tdIOxszU": {
+        "type": "effect",
+        "_id": "n8ykjLR7tdIOxszU",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "quantity",
+            "value": 1,
+            "itemId": "9CZExPP1Pofr0X58",
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Item",
+        "range": ""
+      }
+    },
+    "consumeOnUse": true,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "destroyOnEmpty": true
+  },
+  "effects": [],
+  "sort": 400000,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 75,
+      "tier": 2
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": "Item.TKRP6IYTLkrxf0BD",
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827694627,
+    "modifiedTime": 1773426488743,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "9CZExPP1Pofr0X58",
+  "_key": "!items!9CZExPP1Pofr0X58"
+}

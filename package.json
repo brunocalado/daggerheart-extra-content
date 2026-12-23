@@ -1,0 +1,12 @@
+{
+  "name": "daggerheart-extra-content",
+  "private": true,
+  "description": "Build tooling for the Daggerheart - Extra Content compendium packs.",
+  "scripts": {
+    "pack": "node tools/build-packs.mjs pack",
+    "unpack": "node tools/build-packs.mjs unpack"
+  },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "^3.0.5"
+  }
+}

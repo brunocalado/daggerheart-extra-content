@@ -1,0 +1,32 @@
+{
+  "name": "Multi-Tool",
+  "type": "loot",
+  "img": "icons/tools/hand/lockpicks-steel-grey.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>A pocket knife with twelve functions you've never fully figured out.</p>",
+    "quantity": 1,
+    "actions": {}
+  },
+  "effects": [],
+  "folder": "2PD8THUlppAGPoal",
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.6",
+    "createdTime": 1777382245053,
+    "modifiedTime": 1777382412138,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "pWa11q3V8I5ixJK1",
+  "sort": 300000,
+  "_key": "!items!pWa11q3V8I5ixJK1"
+}

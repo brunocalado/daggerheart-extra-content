@@ -1,0 +1,71 @@
+{
+  "folder": "JndSuQFnSLUFeIML",
+  "name": "Psionic Reach",
+  "type": "feature",
+  "_id": "UOiFsix0pZrccp1y",
+  "img": "modules/daggerheart-extra-content/assets/classes/psychic-psion.webp",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "<p>When you use a Spell, you can mark 1 Stress to increase or decrease its range by one step for this use (e.g., Melee to Very Close, Close to Far, or Far to Close).</p>",
+    "resource": null,
+    "actions": {
+      "KS8RS0ST9LmHfeNS": {
+        "type": "effect",
+        "_id": "KS8RS0ST9LmHfeNS",
+        "systemPath": "actions",
+        "description": "",
+        "chatDisplay": true,
+        "actionType": "action",
+        "cost": [
+          {
+            "scalable": false,
+            "key": "stress",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Mark Stress",
+        "img": "modules/daggerheart-extra-content/assets/classes/psychic-psion.webp",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "OpE6IaYASaFYVfna": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1762968711950,
+    "modifiedTime": 1772710915031,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!UOiFsix0pZrccp1y"
+}

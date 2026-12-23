@@ -1,0 +1,21 @@
+{
+  "type": "Item",
+  "folder": "og4eu4m81lD9ZkVk",
+  "name": "Midnight",
+  "color": null,
+  "sorting": "a",
+  "_id": "mkto9iJajEmr9ZeV",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "lastModifiedBy": null
+  },
+  "_key": "!folders!mkto9iJajEmr9ZeV"
+}

@@ -1,0 +1,77 @@
+{
+  "name": "Tactical Coordination",
+  "type": "feature",
+  "img": "modules/daggerheart-extra-content/assets/classes/soldier/soldier-logo.webp",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "<p>When you use the Help an Ally move, you may Mark 1 Stress instead of 1 Hope.</p>",
+    "resource": null,
+    "actions": {
+      "mviHQ4LcuC63t3PB": {
+        "type": "effect",
+        "_id": "mviHQ4LcuC63t3PB",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "stress",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Mark 1 Stress",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "featureForm": "passive"
+  },
+  "effects": [],
+  "folder": "NDKCfbfl5ERII91r",
+  "ownership": {
+    "default": 0,
+    "OpE6IaYASaFYVfna": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1771864276760,
+    "modifiedTime": 1772710877844,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "r8kJhg2vk9x4Q89G",
+  "sort": 0,
+  "_key": "!items!r8kJhg2vk9x4Q89G"
+}

@@ -1,0 +1,46 @@
+{
+  "folder": "eTxMNlgccMNCp8Cl",
+  "name": "Assault",
+  "type": "subclass",
+  "img": "modules/daggerheart-extra-content/assets/classes/soldier/soldier-assault.webp",
+  "system": {
+    "description": "<p>The Assault specialist is the tip of the spear, trained for aggressive maneuvers and dynamic combat. They excel at closing distances rapidly, breaking enemy lines with overwhelming firepower and momentum, and securing volatile objectives under direct fire.</p>",
+    "spellcastingTrait": "agility",
+    "features": [
+      {
+        "type": "foundation",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.QtRIhaHhxjUfvwRG"
+      }
+    ],
+    "featureState": 1,
+    "isMulticlass": false,
+    "linkedClass": "Compendium.daggerheart-extra-content.classes.Item.Yg4NNUi5STlm5NS8",
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3,
+    "ex4Lb2ZDnUxamrLl": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1771866854861,
+    "modifiedTime": 1772710915031,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "bQgOMOMGsOU3ejCz",
+  "sort": 300000,
+  "_key": "!items!bQgOMOMGsOU3ejCz"
+}

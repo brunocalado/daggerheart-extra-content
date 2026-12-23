@@ -1,0 +1,81 @@
+{
+  "folder": "fsfPYPvNvqaupTct",
+  "name": "Rigormortis Root",
+  "type": "consumable",
+  "img": "icons/consumables/plants/dried-bundle-pointy-stems-sticks-brown.webp",
+  "system": {
+    "description": "<p><strong>Rigormortis Root:</strong> A dense, pitch-black fungus that smells of wet earth and heavy dreams. Its potent effects take a short time to circulate, and while in the ensuing slumber, your breathing and pulse slow so significantly that you appear deceased to any superficial observation.</p><p><strong>Feature:</strong> 30 minutes after consuming this truffle, you fall into a magical, catatonic sleep for 10 hours and cannot be awakened by any means. While asleep, you appear dead to anyone who does not make a thorough investigation. After the full 10-hour duration is complete, clear all Stress.</p>",
+    "quantity": 1,
+    "actions": {
+      "LNY20gJ5nbXNT3N1": {
+        "type": "effect",
+        "_id": "LNY20gJ5nbXNT3N1",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "quantity",
+            "value": 1,
+            "itemId": "wKvU2MhNp1KJHAiu",
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Item",
+        "range": ""
+      }
+    },
+    "consumeOnUse": true,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "destroyOnEmpty": true
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 130,
+      "tier": 2
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827694627,
+    "modifiedTime": 1773426488857,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "q9dP2IF7KHw7q9k0",
+  "sort": 0,
+  "_key": "!items!q9dP2IF7KHw7q9k0"
+}

@@ -1,0 +1,106 @@
+{
+  "folder": "fsfPYPvNvqaupTct",
+  "name": "Seed of the Grasping Vine",
+  "type": "consumable",
+  "img": "icons/consumables/plants/thorned-curled-vine-green.webp",
+  "system": {
+    "description": "<p><strong>Seed of the Grasping Vine:</strong> A heavy, pulsating seed that feels warm to the touch and smells of damp earth. When it strikes the ground, it aggressively draws nutrients from any surface to fuel a rapid, unnatural growth of dark, thorny vegetation.<br /><br /><strong>Feature:</strong> When thrown onto soil or stone within Close range, this seed immediately sprouts into a thick patch of thorny vines covering a Very Close area. Any creature moving through this area must succeed on an Reaction Roll (13) or become Restrained.<br /><br /></p>",
+    "quantity": 1,
+    "actions": {
+      "fbjgtqTzEK42bi0o": {
+        "type": "attack",
+        "_id": "fbjgtqTzEK42bi0o",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "quantity",
+            "value": 1,
+            "itemId": "4MQVcLj4qaSl3fOY",
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "damage": {
+          "parts": [],
+          "includeBase": false,
+          "direct": false
+        },
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "effects": [],
+        "roll": {
+          "type": null,
+          "trait": null,
+          "difficulty": null,
+          "bonus": null,
+          "advState": "neutral",
+          "diceRolling": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "compare": null,
+            "treshold": null
+          },
+          "useDefault": false
+        },
+        "save": {
+          "trait": "agility",
+          "difficulty": 13,
+          "damageMod": "none"
+        },
+        "name": "Spend Item",
+        "range": ""
+      }
+    },
+    "consumeOnUse": true,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "destroyOnEmpty": true
+  },
+  "effects": [],
+  "sort": 200000,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 130,
+      "tier": 2
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": "Item.1SP1DH5RfJKslqAv",
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827694627,
+    "modifiedTime": 1773426488719,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "4MQVcLj4qaSl3fOY",
+  "_key": "!items!4MQVcLj4qaSl3fOY"
+}

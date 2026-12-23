@@ -1,0 +1,44 @@
+{
+  "folder": null,
+  "name": "Umbral",
+  "type": "ancestry",
+  "img": "modules/daggerheart-extra-content/assets/ancestry/Umbral.webp",
+  "system": {
+    "description": "<p>Born of shadow and twilight, the Umbral are beings who are most comfortable in the dark. Their skin is the color of dusk, and their eyes often glow with a faint, cool light. They can manipulate shadows and move with an unnerving silence.</p>",
+    "features": [
+      {
+        "type": "primary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.ICXX1F9PpAQEs7Il"
+      },
+      {
+        "type": "secondary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.J822BoJRFkQMntz6"
+      }
+    ],
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758281869767,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "RoNs8YlnG41sH6ky",
+  "sort": 1100000,
+  "_key": "!items!RoNs8YlnG41sH6ky"
+}

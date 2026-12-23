@@ -1,0 +1,44 @@
+{
+  "folder": null,
+  "name": "Crystalline",
+  "type": "ancestry",
+  "img": "modules/daggerheart-extra-content/assets/ancestry/Crystalline.webp",
+  "system": {
+    "description": "<p>Crystalline are humanoids composed of living, multifaceted minerals that hum with faint geological magic. Their bodies range from jagged, raw geodes to smooth, polished gemstones, shimmering in colors that reflect their unique mineral composition. While they are as agile and flexible as flesh-and-blood beings, their heavy footsteps and resonant voices betray their earthen origins. Crystalline do not bleed; instead, when injured, they chip or crack, leaking pure light before healing over time.</p>",
+    "features": [
+      {
+        "type": "primary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.9hUYMexzr3QE8luO"
+      },
+      {
+        "type": "secondary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.K3UJqfsK9DGTRbbF"
+      }
+    ],
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758282171324,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "evligITezvClv4gq",
+  "sort": 1200000,
+  "_key": "!items!evligITezvClv4gq"
+}

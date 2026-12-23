@@ -1,0 +1,146 @@
+{
+  "name": "Anti-Materiel Rifle",
+  "type": "weapon",
+  "system": {
+    "tier": 1,
+    "burden": "twoHanded",
+    "description": "<p><strong>Anti-Materiel Round:</strong> The target marks an amount of Stress equal to the number of Hit Points they mark from this attack.</p><p><strong>Piercing:</strong> This weapon's causes direct damage.</p><p><strong><br /></strong>A massive rifle designed to take out hardened targets and equipment. Its rounds can penetrate most standard barricades with ease.  </p>",
+    "attack": {
+      "range": "veryFar",
+      "roll": {
+        "trait": "strength",
+        "type": "attack",
+        "difficulty": null,
+        "bonus": null,
+        "advState": "neutral",
+        "diceRolling": {
+          "multiplier": "prof",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "compare": null,
+          "treshold": null
+        },
+        "useDefault": false
+      },
+      "damage": {
+        "parts": [
+          {
+            "type": [
+              "physical"
+            ],
+            "value": {
+              "multiplier": "prof",
+              "dice": "d20",
+              "flatMultiplier": 1,
+              "bonus": 10,
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              }
+            },
+            "applyTo": "hitPoints",
+            "resultBased": false,
+            "valueAlt": {
+              "multiplier": "prof",
+              "flatMultiplier": 1,
+              "dice": "d6",
+              "bonus": null,
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              }
+            },
+            "base": false
+          }
+        ],
+        "includeBase": false,
+        "direct": true
+      },
+      "type": "attack",
+      "_id": "AHo84d726zvHFPvH",
+      "systemPath": "attack",
+      "baseAction": true,
+      "description": "",
+      "chatDisplay": false,
+      "originItem": {
+        "type": "itemCollection"
+      },
+      "actionType": "action",
+      "triggers": [],
+      "cost": [],
+      "uses": {
+        "value": null,
+        "max": null,
+        "recovery": null,
+        "consumeOnSuccess": false
+      },
+      "target": {
+        "type": "any",
+        "amount": null
+      },
+      "effects": [],
+      "save": {
+        "trait": null,
+        "difficulty": null,
+        "damageMod": "none"
+      },
+      "name": "Anti-Materiel Rifle",
+      "img": "modules/daggerheart-extra-content/assets/modern/rifle.webp"
+    },
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "actions": {},
+    "attached": [],
+    "equipped": false,
+    "secondary": false,
+    "weaponFeatures": [
+      {
+        "value": "antiMaterielRound",
+        "effectIds": [],
+        "actionIds": []
+      },
+      {
+        "value": "piercing",
+        "actionIds": [],
+        "effectIds": []
+      }
+    ],
+    "rules": {
+      "attack": {
+        "roll": {
+          "trait": null
+        }
+      }
+    }
+  },
+  "img": "modules/daggerheart-extra-content/assets/modern/rifle.webp",
+  "folder": "gnUqmF5Gz5R4IpgL",
+  "_id": "HteYmP1252VjGjV9",
+  "effects": [],
+  "sort": 200000,
+  "ownership": {
+    "default": 0,
+    "zWDd1mciIe4rp82O": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 22000,
+      "header": "Firearms"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1770058136851,
+    "modifiedTime": 1773426489527,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!HteYmP1252VjGjV9"
+}

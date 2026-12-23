@@ -1,0 +1,141 @@
+{
+  "folder": "5Y1yRxEHPLFlUWvg",
+  "name": "Dance of Storms",
+  "type": "feature",
+  "_id": "mYoYtle6DKA0UwQd",
+  "img": "modules/daggerheart-extra-content/assets/classes/magus-logo.webp",
+  "system": {
+    "description": "<p>Once per rest, you can perform a ritualistic dance that channels the essence of magic, which lasts until the end of the scene. <span class=\"citation-185 citation-end-185\">When you make an attack roll or Spellcast Roll, the effect of your dance is determined by your Duality Dice</span>:</p><ul><li><p><strong>Roll with Hope:</strong> All your damage is considered magic damage and deals additional damage equal to your level.</p></li><li><p><strong>Roll with Fear:</strong> All your damage is considered physical damage and you gain a +1 bonus to your Evasion.</p></li></ul>",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [
+    {
+      "name": "Dance of Storms - Fear",
+      "type": "base",
+      "system": {
+        "rangeDependence": {
+          "enabled": false,
+          "type": "withinRange",
+          "target": "hostile",
+          "range": "melee"
+        },
+        "changes": [
+          {
+            "key": "system.evasion",
+            "value": "+1",
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "_id": "6po63tlXEoBRLrIJ",
+      "img": "modules/daggerheart-extra-content/assets/classes/magus-logo.webp",
+      "disabled": true,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.1.2",
+        "createdTime": 1762780730076,
+        "modifiedTime": 1762948591626,
+        "lastModifiedBy": "OpE6IaYASaFYVfna"
+      },
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!mYoYtle6DKA0UwQd.6po63tlXEoBRLrIJ"
+    },
+    {
+      "name": "Dance of Storms - Hope",
+      "type": "base",
+      "system": {
+        "rangeDependence": {
+          "enabled": false,
+          "type": "withinRange",
+          "target": "hostile",
+          "range": "melee"
+        },
+        "changes": [
+          {
+            "key": "system.bonuses.damage.physical.bonus",
+            "value": "@system.levelData.level.current",
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "_id": "G85vZctHbYiBgruO",
+      "img": "modules/daggerheart-extra-content/assets/classes/magus-logo.webp",
+      "disabled": true,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "<p>You ignore burden when equipping weapons. When you deal physical damage, you gain a bonus to your damage roll equal to your level.</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.1.2",
+        "createdTime": 1762781395039,
+        "modifiedTime": 1762948596631,
+        "lastModifiedBy": "OpE6IaYASaFYVfna"
+      },
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!mYoYtle6DKA0UwQd.G85vZctHbYiBgruO"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.363",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1762776660640,
+    "modifiedTime": 1772710877844,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!mYoYtle6DKA0UwQd"
+}

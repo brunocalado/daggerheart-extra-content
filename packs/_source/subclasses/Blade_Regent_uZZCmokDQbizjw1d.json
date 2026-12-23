@@ -1,0 +1,60 @@
+{
+  "folder": "n7g6GN29rkh8Eu2S",
+  "name": "Blade Regent",
+  "type": "subclass",
+  "_id": "uZZCmokDQbizjw1d",
+  "img": "modules/daggerheart-extra-content/assets/classes/blade-regent.webp",
+  "system": {
+    "description": "<p>Play a Blade Regent to fight distant enemies with floating blades.</p><p></p>",
+    "spellcastingTrait": "agility",
+    "features": [
+      {
+        "type": "mastery",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.0YAGrauVMvqpHUou"
+      },
+      {
+        "type": "mastery",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.DeyoqbkHGP5Zm5bb"
+      },
+      {
+        "type": "specialization",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.LCqFlGKsObwYDIEm"
+      },
+      {
+        "type": "specialization",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.48oK5ke7KNhEoSBK"
+      },
+      {
+        "type": "foundation",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.ThjRka7o73hN3p0B"
+      }
+    ],
+    "featureState": 1,
+    "isMulticlass": false,
+    "linkedClass": "Compendium.daggerheart-extra-content.classes.Item.8D0NQR901j0Kx0zb",
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1762779092250,
+    "modifiedTime": 1772710915031,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!uZZCmokDQbizjw1d"
+}

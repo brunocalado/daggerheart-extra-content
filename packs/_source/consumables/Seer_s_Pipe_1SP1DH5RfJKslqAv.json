@@ -1,0 +1,81 @@
+{
+  "folder": "fsfPYPvNvqaupTct",
+  "name": "Seer's Pipe",
+  "type": "consumable",
+  "img": "icons/sundries/misc/pipe-bone.webp",
+  "system": {
+    "description": "<p><strong>Seer's Pipe:</strong> A long-stemmed pipe carved from dark, polished wood and inlaid with glowing moonstone runes. When lit, it produces a thick, indigo smoke that curls into shifting, prophetic shapes that linger in the air long after the embers fade.<br /><br /><strong>Feature:</strong> When burned during a Long Rest, you may ask the GM one \"yes or no\" question about a potential course of action for the following day. The GM will answer truthfully from their perspective.<br /><br />  </p>",
+    "quantity": 1,
+    "actions": {
+      "3Zfm0f8h9wCmNdPP": {
+        "type": "effect",
+        "_id": "3Zfm0f8h9wCmNdPP",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "quantity",
+            "value": 1,
+            "itemId": "1SP1DH5RfJKslqAv",
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Item",
+        "range": ""
+      }
+    },
+    "consumeOnUse": true,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "destroyOnEmpty": true
+  },
+  "effects": [],
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 30,
+      "tier": 1
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": "Item.hCJXL0e8w1V3XhMn",
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827694627,
+    "modifiedTime": 1773426488692,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "1SP1DH5RfJKslqAv",
+  "_key": "!items!1SP1DH5RfJKslqAv"
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Network",
+  "type": "feature",
+  "img": "icons/skills/social/diplomacy-unity-alliance.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>Once per session, you may declare that you know someone in this city or region — a contact from your past (or one invented on the spot). Work with the GM to define who this person is and what they can offer. This contact always has at least one useful piece of information or one small favor available.</p>",
+    "resource": null,
+    "actions": {
+      "9IyXCH1nANbvexHq": {
+        "type": "effect",
+        "_id": "9IyXCH1nANbvexHq",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [],
+        "uses": {
+          "value": 0,
+          "max": "1",
+          "recovery": "session",
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "featureForm": "passive"
+  },
+  "effects": [],
+  "folder": "2F9mVWME7eIIP41a",
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.6",
+    "createdTime": 1777318835365,
+    "modifiedTime": 1777383082836,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "cs3naUF9bT7HSvPp",
+  "sort": 200000,
+  "_key": "!items!cs3naUF9bT7HSvPp"
+}

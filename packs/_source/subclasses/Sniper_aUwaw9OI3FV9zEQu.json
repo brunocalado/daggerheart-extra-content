@@ -1,0 +1,46 @@
+{
+  "folder": "eTxMNlgccMNCp8Cl",
+  "name": "Sniper",
+  "type": "subclass",
+  "img": "modules/daggerheart-extra-content/assets/classes/soldier/soldier-sniper.webp",
+  "system": {
+    "description": "<p>The Sniper is a master of concealment and precision fire. They specialize in eliminating high-value targets from extreme distances, utilizing patience and disciplined marksmanship to turn the tide of battle with a single, perfectly placed shot before the enemy even knows they are there.</p>",
+    "spellcastingTrait": "instinct",
+    "features": [
+      {
+        "type": "foundation",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.0xnS1VxLT4x9sYX5"
+      }
+    ],
+    "featureState": 1,
+    "isMulticlass": false,
+    "linkedClass": "Compendium.daggerheart-extra-content.classes.Item.Yg4NNUi5STlm5NS8",
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3,
+    "ex4Lb2ZDnUxamrLl": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1771866917726,
+    "modifiedTime": 1772710915031,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "aUwaw9OI3FV9zEQu",
+  "sort": 0,
+  "_key": "!items!aUwaw9OI3FV9zEQu"
+}

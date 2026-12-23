@@ -1,0 +1,1017 @@
+{
+  "folder": "cTUr3et68H71oPLm",
+  "name": "Flesh Meld",
+  "type": "adversary",
+  "_id": "eQ87jrVECayfpio3",
+  "img": "icons/creatures/abilities/mouth-teeth-long-red.webp",
+  "system": {
+    "description": "<p>A hulking amalgamation of teeth, blood, and body parts. Sinuous appendages of gore, each ending in a gnashing mouth.</p>",
+    "resistance": {
+      "physical": {
+        "resistance": false,
+        "immunity": false,
+        "reduction": 0
+      },
+      "magical": {
+        "resistance": false,
+        "immunity": false,
+        "reduction": 0
+      }
+    },
+    "tier": 1,
+    "type": "bruiser",
+    "notes": "",
+    "difficulty": 14,
+    "hordeHp": 1,
+    "damageThresholds": {
+      "major": 9,
+      "severe": 17
+    },
+    "resources": {
+      "hitPoints": {
+        "value": 0,
+        "max": 7,
+        "isReversed": true
+      },
+      "stress": {
+        "value": 0,
+        "max": 3,
+        "isReversed": true
+      }
+    },
+    "attack": {
+      "name": "Tear at Flesh",
+      "img": "icons/skills/melee/blood-slash-foam-red.webp",
+      "_id": "Fms4rSZ2LBCnZPHm",
+      "systemPath": "attack",
+      "chatDisplay": false,
+      "type": "attack",
+      "range": "melee",
+      "target": {
+        "type": "any",
+        "amount": 1
+      },
+      "roll": {
+        "type": "attack",
+        "trait": null,
+        "difficulty": null,
+        "bonus": 3,
+        "advState": "neutral",
+        "diceRolling": {
+          "multiplier": "prof",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "compare": null,
+          "treshold": null
+        },
+        "useDefault": false
+      },
+      "damage": {
+        "parts": [
+          {
+            "value": {
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "flatMultiplier": 1,
+              "dice": "d12",
+              "bonus": 1,
+              "multiplier": "flat"
+            },
+            "applyTo": "hitPoints",
+            "type": [
+              "physical"
+            ],
+            "resultBased": false,
+            "valueAlt": {
+              "multiplier": "prof",
+              "flatMultiplier": 1,
+              "dice": "d6",
+              "bonus": null,
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              }
+            },
+            "base": false
+          }
+        ],
+        "includeBase": false,
+        "direct": false
+      },
+      "description": "",
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+        "value": null,
+        "max": null,
+        "recovery": null,
+        "consumeOnSuccess": false
+      },
+      "effects": [],
+      "save": {
+        "trait": null,
+        "difficulty": null,
+        "damageMod": "none"
+      },
+      "baseAction": false,
+      "originItem": {
+        "type": "itemCollection"
+      },
+      "triggers": []
+    },
+    "experiences": {
+      "JjmFURs1KCb5hnaT": {
+        "name": "Relentless Hunger",
+        "description": "",
+        "value": 3
+      }
+    },
+    "bonuses": {
+      "roll": {
+        "attack": {
+          "bonus": 0,
+          "dice": []
+        },
+        "action": {
+          "bonus": 0,
+          "dice": []
+        },
+        "reaction": {
+          "bonus": 0,
+          "dice": []
+        }
+      },
+      "damage": {
+        "physical": {
+          "bonus": 0,
+          "dice": []
+        },
+        "magical": {
+          "bonus": 0,
+          "dice": []
+        }
+      }
+    },
+    "motivesAndTactics": "Devour, hunt, track, assimilate",
+    "attribution": {},
+    "size": "medium",
+    "criticalThreshold": 20,
+    "rules": {
+      "conditionImmunities": {
+        "hidden": false,
+        "restrained": false,
+        "vulnerable": false
+      },
+      "damageReduction": {
+        "thresholdImmunities": {
+          "minor": false
+        },
+        "reduceSeverity": {
+          "magical": 0,
+          "physical": 0
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Flesh Meld",
+    "displayName": 30,
+    "actorLink": false,
+    "width": 3,
+    "height": 3,
+    "texture": {
+      "src": "icons/creatures/abilities/mouth-teeth-long-red.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1.25,
+      "scaleY": 1.25,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.hitPoints"
+    },
+    "bar2": {
+      "attribute": "resources.stress"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {
+      "seeInvisibility": {
+        "range": 60,
+        "enabled": true
+      }
+    },
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#5c5c5c",
+        "background": "#ce5f5f"
+      },
+      "effects": 15,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 2,
+      "animation": "spin",
+      "src": "modules/jb2a_patreon/Library/Generic/Token_Border/TokenBorderCircle_11_Regular_Orange_Thumb.webp",
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {
+          "bar1": {
+            "order": 0,
+            "id": "bar1",
+            "attribute": "resources.hitPoints",
+            "mincolor": "#FF0000",
+            "maxcolor": "#80FF00",
+            "position": "left-outer",
+            "otherVisibility": 0,
+            "ownerVisibility": 35,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "hideHud": false,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": true,
+            "style": "user",
+            "label": "",
+            "invert": true,
+            "invertDirection": false,
+            "subdivisions": 6,
+            "subdivisionsOwner": true,
+            "fgImage": "Bar%20Brawl%20Stuff/Bars2/Green%20HP%20Bar.png",
+            "bgImage": "Bar%20Brawl%20Stuff/Empty%20HP%20Bar.png",
+            "opacity": null
+          },
+          "bar2": {
+            "order": 1,
+            "id": "bar2",
+            "attribute": "resources.stress",
+            "mincolor": "#000080",
+            "maxcolor": "#80B3FF",
+            "position": "right-outer",
+            "otherVisibility": 30,
+            "ownerVisibility": 35,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "hideHud": true,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": true,
+            "style": "user",
+            "label": "",
+            "invert": false,
+            "invertDirection": true,
+            "subdivisions": null,
+            "subdivisionsOwner": false,
+            "fgImage": "Bar%20Brawl%20Stuff/Blue%20Stress%20Bar.png",
+            "bgImage": "Bar%20Brawl%20Stuff/Empty%20Stress%20Bar.png",
+            "opacity": null
+          }
+        }
+      },
+      "tagger": {},
+      "splatter": {
+        "bloodColor": ""
+      },
+      "wall-height": {
+        "tokenHeight": 15
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 3
+  },
+  "items": [
+    {
+      "name": "Terrifying",
+      "type": "feature",
+      "system": {
+        "description": "<p>When the Flesh Meld makes a successful attack, all PCs within Far range lose a Hope and you gain a Fear.</p><p>@Template[type:emanation|range:f]</p>",
+        "resource": null,
+        "actions": {
+          "9T1g3FH38cnCRG8k": {
+            "type": "damage",
+            "_id": "9T1g3FH38cnCRG8k",
+            "systemPath": "actions",
+            "description": "<p>When the Flesh Meld makes a successful attack, all PCs within Far range lose a Hope and you gain a Fear.</p><p>@Template[type:emanation|range:f]</p>",
+            "chatDisplay": true,
+            "actionType": "action",
+            "cost": [],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "damage": {
+              "parts": [
+                {
+                  "value": {
+                    "custom": {
+                      "enabled": true,
+                      "formula": "1"
+                    },
+                    "multiplier": "flat",
+                    "flatMultiplier": 1,
+                    "dice": "d6",
+                    "bonus": null
+                  },
+                  "applyTo": "hope",
+                  "base": false,
+                  "resultBased": false,
+                  "valueAlt": {
+                    "multiplier": "prof",
+                    "flatMultiplier": 1,
+                    "dice": "d6",
+                    "bonus": null,
+                    "custom": {
+                      "enabled": false,
+                      "formula": ""
+                    }
+                  },
+                  "type": []
+                }
+              ],
+              "includeBase": false,
+              "direct": false
+            },
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "effects": [],
+            "name": "Lose Hope",
+            "img": "icons/magic/death/skull-energy-light-purple.webp",
+            "range": "far",
+            "baseAction": false,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "triggers": []
+          }
+        },
+        "originItemType": null,
+        "multiclassOrigin": false,
+        "attribution": {},
+        "featureForm": "passive"
+      },
+      "img": "icons/magic/death/skull-energy-light-purple.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.5.4",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "WdrCgxHgkeVZL2VA",
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!eQ87jrVECayfpio3.WdrCgxHgkeVZL2VA"
+    },
+    {
+      "name": "Aura of Death",
+      "type": "feature",
+      "system": {
+        "description": "<p><strong>Spend a Fear</strong> to curse a target after make a succecful attack against it. The curse is Deathlock and lasts until the end of the scene. </p><p>Attacks made by the Flesh Meld against a Deathlocked target deal direct damage. </p><p>The Flesh Meld can only maintain one Deathlock at a time.</p>",
+        "resource": null,
+        "actions": {
+          "LUNsI29woLk4m2wo": {
+            "type": "effect",
+            "_id": "LUNsI29woLk4m2wo",
+            "systemPath": "actions",
+            "description": "<p><strong>Spend a Fear</strong> to curse a target within Very Close range with a necrotic Deathlock until the end of the scene. Attacks made by the Flesh Meld against a Deathlocked target deal direct damage. The Flesh Meld can only maintain one Deathlock at a time.</p>",
+            "chatDisplay": true,
+            "actionType": "action",
+            "cost": [
+              {
+                "scalable": false,
+                "key": "fear",
+                "value": 1,
+                "step": null,
+                "consumeOnSuccess": false,
+                "itemId": null
+              }
+            ],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "effects": [
+              {
+                "_id": "YznseQP43jNrk07h",
+                "onSave": false
+              }
+            ],
+            "target": {
+              "type": "any",
+              "amount": 1
+            },
+            "name": "Curse",
+            "img": "icons/magic/unholy/hand-marked-pink.webp",
+            "range": "veryClose",
+            "baseAction": false,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "triggers": []
+          }
+        },
+        "originItemType": null,
+        "multiclassOrigin": false,
+        "featureForm": "reaction",
+        "attribution": {}
+      },
+      "img": "icons/magic/unholy/hand-marked-pink.webp",
+      "effects": [
+        {
+          "name": "Deathlock",
+          "img": "icons/magic/unholy/hand-marked-pink.webp",
+          "origin": "Compendium.daggerheart.adversaries.Actor.mVV7a7KQAORoPMgZ.Item.r1T70u9n3bRfUTX5",
+          "transfer": false,
+          "_id": "YznseQP43jNrk07h",
+          "type": "base",
+          "system": {
+            "rangeDependence": {
+              "enabled": false,
+              "type": "withinRange",
+              "target": "hostile",
+              "range": "melee"
+            },
+            "changes": []
+          },
+          "disabled": false,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "description": "<p>Attacks made by the Hunter against a Deathlocked target deal direct damage.</p>",
+          "tint": "#ffffff",
+          "statuses": [],
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "14.363",
+            "systemId": "daggerheart",
+            "systemVersion": "1.5.4",
+            "lastModifiedBy": null,
+            "createdTime": null,
+            "modifiedTime": null
+          },
+          "start": null,
+          "showIcon": 1,
+          "folder": null,
+          "_key": "!actors.items.effects!eQ87jrVECayfpio3.4Jluje5zFbPxQ66K.YznseQP43jNrk07h"
+        }
+      ],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.5.4",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "4Jluje5zFbPxQ66K",
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!eQ87jrVECayfpio3.4Jluje5zFbPxQ66K"
+    },
+    {
+      "name": "Inevitable Death",
+      "type": "feature",
+      "system": {
+        "description": "<p>Action: Mark a Stress to curse a target within Far range, marking them for death. The target becomes Vulnerable. This condition persists and cannot be removed by the character until the Flesh Meld is defeated.</p>",
+        "resource": null,
+        "actions": {
+          "wxOfNoEogH1EU0Jb": {
+            "type": "attack",
+            "_id": "wxOfNoEogH1EU0Jb",
+            "systemPath": "actions",
+            "description": "",
+            "chatDisplay": false,
+            "actionType": "action",
+            "cost": [
+              {
+                "scalable": false,
+                "key": "stress",
+                "value": 1,
+                "step": null,
+                "consumeOnSuccess": false,
+                "itemId": null
+              }
+            ],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "damage": {
+              "parts": [],
+              "includeBase": false,
+              "direct": false
+            },
+            "target": {
+              "type": "self",
+              "amount": null
+            },
+            "effects": [],
+            "roll": {
+              "type": null,
+              "trait": null,
+              "difficulty": null,
+              "bonus": null,
+              "advState": "neutral",
+              "diceRolling": {
+                "multiplier": "flat",
+                "flatMultiplier": 1,
+                "dice": "d4",
+                "compare": null,
+                "treshold": null
+              },
+              "useDefault": false
+            },
+            "save": {
+              "trait": null,
+              "difficulty": null,
+              "damageMod": "none"
+            },
+            "name": "Inevitable Death",
+            "img": "icons/skills/movement/arrows-up-trio-red.webp",
+            "range": "",
+            "baseAction": false,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "triggers": []
+          }
+        },
+        "originItemType": null,
+        "multiclassOrigin": false,
+        "featureForm": "action",
+        "attribution": {}
+      },
+      "img": "icons/skills/movement/arrows-up-trio-red.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.5.4",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "9iDUnYK2II9rYnQe",
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!eQ87jrVECayfpio3.9iDUnYK2II9rYnQe"
+    },
+    {
+      "name": "Rampage",
+      "type": "feature",
+      "system": {
+        "description": "<p>Countdown (Loop 1d6). When the Flesh Meld is in the spotlight for the first time, activate the countdown. When it triggers, move the Flesh Meld in a straight line to a point within Far range and make an attack against all targets in their path. Targets the Flesh Meld succeeds against take <strong>2d8+2</strong> physical damage.</p><p>@Template[type:ray|range:f]</p>",
+        "resource": null,
+        "actions": {
+          "JGGTfZWI65nywjSu": {
+            "type": "effect",
+            "_id": "JGGTfZWI65nywjSu",
+            "systemPath": "actions",
+            "description": "<p>Countdown (Loop 1d6). When the Flesh Meld is in the spotlight for the first time, activate the countdown.</p>",
+            "chatDisplay": true,
+            "actionType": "action",
+            "cost": [],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "effects": [],
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "name": "Countdown",
+            "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+            "range": "",
+            "baseAction": false,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "triggers": []
+          },
+          "VjiFxuzfAaq5N1jy": {
+            "type": "attack",
+            "_id": "VjiFxuzfAaq5N1jy",
+            "systemPath": "actions",
+            "description": "<p>When the countdown triggers, move the Flesh Meld in a straight line to a point within Far range and make an attack against all targets in their path. Targets the Flesh Meld succeeds against take <strong>2d8+2</strong> physical damage.</p><p>@Template[type:ray|range:f]</p>",
+            "chatDisplay": true,
+            "actionType": "action",
+            "cost": [],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "damage": {
+              "parts": [
+                {
+                  "value": {
+                    "custom": {
+                      "enabled": false,
+                      "formula": ""
+                    },
+                    "flatMultiplier": 2,
+                    "dice": "d8",
+                    "bonus": 2,
+                    "multiplier": "flat"
+                  },
+                  "applyTo": "hitPoints",
+                  "type": [
+                    "physical"
+                  ],
+                  "base": false,
+                  "resultBased": false,
+                  "valueAlt": {
+                    "multiplier": "prof",
+                    "flatMultiplier": 1,
+                    "dice": "d6",
+                    "bonus": null,
+                    "custom": {
+                      "enabled": false,
+                      "formula": ""
+                    }
+                  }
+                }
+              ],
+              "includeBase": false,
+              "direct": false
+            },
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "effects": [],
+            "roll": {
+              "type": "attack",
+              "trait": null,
+              "difficulty": null,
+              "bonus": null,
+              "advState": "neutral",
+              "diceRolling": {
+                "multiplier": "prof",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "compare": null,
+                "treshold": null
+              },
+              "useDefault": false
+            },
+            "save": {
+              "trait": null,
+              "difficulty": null,
+              "damageMod": "none"
+            },
+            "name": "Attack",
+            "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+            "range": "far",
+            "baseAction": false,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "triggers": []
+          }
+        },
+        "originItemType": null,
+        "multiclassOrigin": false,
+        "attribution": {},
+        "featureForm": "passive"
+      },
+      "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.5.4",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "NoRh02YqPcFzYeJk",
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!eQ87jrVECayfpio3.NoRh02YqPcFzYeJk"
+    },
+    {
+      "name": "Envelop",
+      "type": "feature",
+      "img": "icons/creatures/slimes/slime-face-melting-green.webp",
+      "system": {
+        "description": "<p>Make a standard attack against a target within Melee range. On a success, the Flesh Meld envelops them and the target must mark 2 Stress. The target must mark an additional Stress when they make an action roll. If the Flesh Meld takes Severe damage, the target is freed.</p>",
+        "resource": null,
+        "actions": {
+          "fSxq0AL6YwZs7OAH": {
+            "type": "attack",
+            "_id": "fSxq0AL6YwZs7OAH",
+            "systemPath": "actions",
+            "description": "<p>Make a standard attack against a target within Melee range. On a success, the Flesh Meld envelops them and the target must mark 2 Stress. The target must mark an additional Stress when they make an action roll. </p><p>If the Flesh Meld takes Severe damage, the target is freed. Also, the enveloped target can take an action to try to scape rolling Strength.</p><p>Flesh Meld can use an action to cause [[/r 1d12+1]] of direct damate to an enveloped target.</p>",
+            "chatDisplay": true,
+            "actionType": "action",
+            "cost": [],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "damage": {
+              "parts": [
+                {
+                  "value": {
+                    "custom": {
+                      "enabled": false,
+                      "formula": ""
+                    },
+                    "flatMultiplier": 1,
+                    "dice": "d6",
+                    "bonus": 1,
+                    "multiplier": "flat"
+                  },
+                  "applyTo": "hitPoints",
+                  "type": [
+                    "magical"
+                  ],
+                  "base": false,
+                  "resultBased": false,
+                  "valueAlt": {
+                    "multiplier": "prof",
+                    "flatMultiplier": 1,
+                    "dice": "d6",
+                    "bonus": null,
+                    "custom": {
+                      "enabled": false,
+                      "formula": ""
+                    }
+                  }
+                },
+                {
+                  "value": {
+                    "custom": {
+                      "enabled": true,
+                      "formula": "2"
+                    },
+                    "multiplier": "flat",
+                    "flatMultiplier": 1,
+                    "dice": "d6",
+                    "bonus": null
+                  },
+                  "applyTo": "stress",
+                  "base": false,
+                  "resultBased": false,
+                  "valueAlt": {
+                    "multiplier": "prof",
+                    "flatMultiplier": 1,
+                    "dice": "d6",
+                    "bonus": null,
+                    "custom": {
+                      "enabled": false,
+                      "formula": ""
+                    }
+                  },
+                  "type": []
+                }
+              ],
+              "includeBase": false,
+              "direct": false
+            },
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "effects": [
+              {
+                "_id": "yk5kR5OVLCgDWfgY",
+                "onSave": false
+              }
+            ],
+            "roll": {
+              "type": "attack",
+              "trait": null,
+              "difficulty": null,
+              "bonus": null,
+              "advState": "neutral",
+              "diceRolling": {
+                "multiplier": "prof",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "compare": null,
+                "treshold": null
+              },
+              "useDefault": false
+            },
+            "save": {
+              "trait": null,
+              "difficulty": null,
+              "damageMod": "none"
+            },
+            "name": "Attack",
+            "img": "icons/creatures/slimes/slime-face-melting-green.webp",
+            "range": "",
+            "baseAction": false,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "triggers": []
+          }
+        },
+        "originItemType": null,
+        "multiclassOrigin": false,
+        "featureForm": "action",
+        "attribution": {}
+      },
+      "effects": [
+        {
+          "name": "Envelop",
+          "img": "icons/creatures/slimes/slime-face-melting-green.webp",
+          "origin": "Compendium.daggerheart.adversaries.Actor.SHXedd9zZPVfUgUa.Item.Sm9Sk4mSvcq6PkmR",
+          "transfer": false,
+          "_id": "yk5kR5OVLCgDWfgY",
+          "type": "base",
+          "system": {
+            "rangeDependence": {
+              "enabled": false,
+              "type": "withinRange",
+              "target": "hostile",
+              "range": "melee"
+            },
+            "changes": []
+          },
+          "disabled": false,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "description": "<p>You must mark an additional Stress when you make an action roll. If the Ooze takes Severe damage, you are freed.</p>",
+          "tint": "#ffffff",
+          "statuses": [],
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "14.363",
+            "systemId": "daggerheart",
+            "systemVersion": "1.5.4",
+            "lastModifiedBy": null,
+            "createdTime": null,
+            "modifiedTime": null
+          },
+          "start": null,
+          "showIcon": 1,
+          "folder": null,
+          "_key": "!actors.items.effects!eQ87jrVECayfpio3.wwfx3bC4BoWdnWze.yk5kR5OVLCgDWfgY"
+        }
+      ],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.5.4",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "wwfx3bC4BoWdnWze",
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!eQ87jrVECayfpio3.wwfx3bC4BoWdnWze"
+    }
+  ],
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "Compendium.dh-actor-share.Actors-1.Actor.dV6ibO0h2YKw0Agn",
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.363",
+    "systemId": "daggerheart",
+    "systemVersion": "1.5.4",
+    "createdTime": 1768997619603,
+    "modifiedTime": 1768997619603,
+    "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+  },
+  "sort": 200000,
+  "ownership": {
+    "default": 0,
+    "ADBQWHtGrJBNCT1w": 3,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "_key": "!actors!eQ87jrVECayfpio3"
+}

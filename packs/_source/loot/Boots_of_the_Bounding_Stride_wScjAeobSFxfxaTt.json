@@ -1,0 +1,70 @@
+{
+  "folder": "m6CQftWOP7WA2rLI",
+  "name": "Boots of the Bounding Stride",
+  "type": "loot",
+  "img": "icons/equipment/feet/boots-leather-simple-green.webp",
+  "system": {
+    "description": "<p>Boots of the Bounding Stride: (Wearable) Once per short rest, you can move up to Far range as part of your action without needing to make an Agility roll.<br /><br /> </p>",
+    "quantity": 1,
+    "actions": {
+      "gv3H69RxkihE89gm": {
+        "type": "effect",
+        "_id": "gv3H69RxkihE89gm",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [],
+        "uses": {
+          "value": 0,
+          "max": "1",
+          "recovery": "shortRest",
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Use  Boots",
+        "range": ""
+      }
+    },
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 130,
+      "tier": 2
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": "Item.KLbfpYKDihTius9p",
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827701479,
+    "modifiedTime": 1773426489171,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "wScjAeobSFxfxaTt",
+  "_key": "!items!wScjAeobSFxfxaTt"
+}

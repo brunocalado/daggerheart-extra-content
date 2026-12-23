@@ -1,0 +1,60 @@
+{
+  "folder": "LUfLbl07Nu5fAMLn",
+  "name": "Maelstrom (Axiom)",
+  "type": "subclass",
+  "_id": "L1FgLT9yHV0SsVlS",
+  "img": "modules/daggerheart-extra-content/assets/classes/psychic-maelstrom.webp",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "<p>Play this if you want to unleash your raw emotions as a destructive aura, lashing out at nearby foes and channeling your psionic power into a devastating, explosive surge.</p><p></p><img src=\"modules/daggerheart-extra-content/assets/classes/psychic-maelstrom.webp\" height=\"300\" />",
+    "spellcastingTrait": "instinct",
+    "features": [
+      {
+        "type": "foundation",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.15vvzLlkZSwIAsUe"
+      },
+      {
+        "type": "foundation",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.ISoDw96QGcvr3p7c"
+      },
+      {
+        "type": "specialization",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.Eposjx0VOdv4I13q"
+      },
+      {
+        "type": "specialization",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.4Za8AZ5UPg9oGYEG"
+      },
+      {
+        "type": "mastery",
+        "item": "Compendium.daggerheart-extra-content.subclasses.Item.8V5zRFeN7sNnODuE"
+      }
+    ],
+    "featureState": 1,
+    "isMulticlass": false,
+    "linkedClass": "Compendium.daggerheart-extra-content.classes.Item.m0xIb9uq6tlZdsoz"
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.363",
+    "systemId": "daggerheart",
+    "systemVersion": "2.2.6",
+    "createdTime": 1763127430316,
+    "modifiedTime": 1779548973273,
+    "lastModifiedBy": "De4OiLpCxe1seN7a"
+  },
+  "_key": "!items!L1FgLT9yHV0SsVlS"
+}

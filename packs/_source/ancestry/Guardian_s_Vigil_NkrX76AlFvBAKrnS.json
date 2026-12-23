@@ -1,0 +1,62 @@
+{
+  "name": "Guardian's Vigil",
+  "type": "feature",
+  "img": "icons/creatures/magical/construct-gargoyle-stone-gray.webp",
+  "system": {
+    "description": "<p>Once per rest, you can enter a dormant stone state. This state lasts until your next rest or until you choose to end it.</p><p></p><p>While in this state:</p><ul><li><p>You are indistinguishable from a normal statue.</p></li><li><p>You have resistance to physical damage.</p></li><li><p>You become Restrained.</p></li><li><p>You remain conscious and aware of your surroundings, though you cannot make action rolls or speak.</p></li><li><p>You do not need to eat, drink or sleep.</p></li></ul><p>If you take a rest while in this dormant state, you are limited to the</p><p>Tend to Wounds and Clear Stress downtime moves.</p>",
+    "resource": null,
+    "actions": {
+      "SOz7mGQNhd2D1mKI": {
+        "type": "effect",
+        "_id": "SOz7mGQNhd2D1mKI",
+        "systemPath": "actions",
+        "description": "",
+        "chatDisplay": true,
+        "actionType": "action",
+        "cost": [],
+        "uses": {
+          "value": 0,
+          "max": "1",
+          "recovery": "shortRest",
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Use",
+        "img": "icons/creatures/magical/construct-gargoyle-stone-gray.webp",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "folder": "DqGfWyZ6bkVLOqcw",
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758235137504,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "NkrX76AlFvBAKrnS",
+  "sort": 2900000,
+  "_key": "!items!NkrX76AlFvBAKrnS"
+}

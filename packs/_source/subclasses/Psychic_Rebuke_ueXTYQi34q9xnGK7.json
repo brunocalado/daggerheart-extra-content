@@ -1,0 +1,103 @@
+{
+  "folder": "7IToqwoopFkBwlsE",
+  "name": "Psychic Rebuke",
+  "type": "feature",
+  "_id": "ueXTYQi34q9xnGK7",
+  "img": "modules/daggerheart-extra-content/assets/classes/psychic-mentalist.webp",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "<p>As a <strong>reaction</strong>, when an adversary within <strong>Close</strong> range hits you or an ally you can see, you can <strong>mark 1 Stress</strong>. The adversary that made the attack must <strong>mark 1 Stress</strong>.</p><p></p><h3></h3>",
+    "resource": null,
+    "actions": {
+      "6QvD8ifM88Z6ToGe": {
+        "type": "damage",
+        "_id": "6QvD8ifM88Z6ToGe",
+        "systemPath": "actions",
+        "description": "",
+        "chatDisplay": true,
+        "actionType": "action",
+        "cost": [
+          {
+            "scalable": false,
+            "key": "stress",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "damage": {
+          "parts": [
+            {
+              "value": {
+                "custom": {
+                  "enabled": true,
+                  "formula": "1"
+                },
+                "multiplier": "prof",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "bonus": null
+              },
+              "applyTo": "stress",
+              "type": [],
+              "base": false,
+              "resultBased": false,
+              "valueAlt": {
+                "multiplier": "prof",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "bonus": null,
+                "custom": {
+                  "enabled": false,
+                  "formula": ""
+                }
+              }
+            }
+          ],
+          "includeBase": false,
+          "direct": false
+        },
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "effects": [],
+        "name": "Psychic Rebuke",
+        "img": "modules/daggerheart-extra-content/assets/classes/psychic-mentalist.webp",
+        "range": "close"
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "OpE6IaYASaFYVfna": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1763063217059,
+    "modifiedTime": 1772710915031,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!ueXTYQi34q9xnGK7"
+}

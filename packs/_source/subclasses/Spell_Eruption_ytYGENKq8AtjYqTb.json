@@ -1,0 +1,71 @@
+{
+  "folder": "zYfwa4dm6BYbqPIu",
+  "name": "Spell Eruption",
+  "type": "feature",
+  "_id": "ytYGENKq8AtjYqTb",
+  "img": "modules/daggerheart-extra-content/assets/classes/arcane-dancer.webp",
+  "system": {
+    "description": "<p><span class=\"citation-162 citation-end-162\">When you hit with a Spellstrike, you can spend 1 Hope </span><span class=\"citation-161 citation-end-161\">to use this Strike against a number of targets within Close range </span><span class=\"citation-160 citation-end-160\">equal to your Spellcast trait</span>.</p>",
+    "resource": null,
+    "actions": {
+      "K4yOnmg1C1EXAqtf": {
+        "type": "effect",
+        "_id": "K4yOnmg1C1EXAqtf",
+        "systemPath": "actions",
+        "description": "",
+        "chatDisplay": true,
+        "actionType": "action",
+        "cost": [
+          {
+            "keyIsID": false,
+            "key": "hope",
+            "value": 1,
+            "scalable": false,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Hope",
+        "img": "modules/daggerheart-extra-content/assets/classes/arcane-dancer.webp",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1762778731643,
+    "modifiedTime": 1772710915031,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!ytYGENKq8AtjYqTb"
+}

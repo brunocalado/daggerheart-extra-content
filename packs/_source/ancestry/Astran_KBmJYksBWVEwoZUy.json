@@ -1,0 +1,44 @@
+{
+  "folder": null,
+  "name": "Astran",
+  "type": "ancestry",
+  "img": "modules/daggerheart-extra-content/assets/ancestry/Astran.webp",
+  "system": {
+    "description": "<p>Astrans are celestial beings whose skin glitters with the light of distant stars. They are said to be living constellations given mortal form. They are often calm, thoughtful, and have a perspective that spans eons.</p><p></p>",
+    "features": [
+      {
+        "type": "secondary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.2CUX2mCIcLaCQgey"
+      },
+      {
+        "type": "primary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.8Ry9ikjpnJYcHN0W"
+      }
+    ],
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758284823298,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "KBmJYksBWVEwoZUy",
+  "sort": 100000,
+  "_key": "!items!KBmJYksBWVEwoZUy"
+}

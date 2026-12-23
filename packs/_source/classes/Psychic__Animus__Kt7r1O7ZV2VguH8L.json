@@ -1,0 +1,100 @@
+{
+  "name": "Psychic (Animus)",
+  "type": "class",
+  "img": "modules/daggerheart-extra-content/assets/classes/psychic-logo.webp",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "<p>Psychics look inward, but their power is not found through quiet contemplation—it is unleashed. It is a raw, instinctual magic that has always been part of them, a volatile force waiting for a spark.</p><p>Where the Wizard deciphers external laws from tomes and the Seraph petitions distant gods, the Psychic is the source. They do not learn magic; they are the vessel for a raw, enigmatic power that fundamentally connects their mind to their very body.</p><p>Their path is not one of study, but of impulse; not of discipline, but of harnessing an internal chaos. By channeling this innate energy, they achieve an uncanny control over their own physical abilities , turning flesh and bone into a perfectly honed weapon. With a thought, they can also unleash this volatile power outward, channeling raw arcane force to shatter an adversary's mind or body with nothing but a silent, focused will.</p><p></p><h3>Suggested Traits</h3><p><strong>Mentalist and Psion</strong></p><p>Instinct: +1, Agility: 0, Presence: +1, Finesse: 0, Knowledge: 2, Strength: -1</p><p><strong>Maelstrom</strong></p><p>Instinct: +2, Agility: 0, Presence: +1, Finesse: 0, Knowledge: +1, Strength: -1</p><p></p><h3>Suggested Weapons</h3><p>@UUID[Compendium.daggerheart.weapons.Item.Yk8pTEmyLLi4095S]{Greatstaff}</p><p>Or</p><p>@UUID[Compendium.daggerheart.weapons.Item.ItWisJFNGMNWeaCV]{Wand} and @UUID[Compendium.daggerheart.weapons.Item.mxwWKDujgsRcZWPT]{Round Shield}</p><p></p><h3>Ravenna</h3><img src=\"modules/daggerheart-extra-content/assets/classes/psychic-iconic.webp\" height=\"400\" />",
+    "domains": [
+      "bone",
+      "arcana"
+    ],
+    "classItems": [],
+    "hitPoints": 5,
+    "evasion": 11,
+    "features": [
+      {
+        "type": "hope",
+        "item": "Compendium.daggerheart-extra-content.classes.Item.hXehaNaOdYzSJqxf"
+      },
+      {
+        "type": "class",
+        "item": "Compendium.daggerheart-extra-content.classes.Item.k4NTq8kIqQNNv9bl"
+      },
+      {
+        "type": "class",
+        "item": "Compendium.daggerheart-extra-content.classes.Item.zzaKRTPuYEahfilp"
+      }
+    ],
+    "subclasses": [
+      "Compendium.daggerheart-extra-content.subclasses.Item.L1FgLT9yHV0SsVlS",
+      "Compendium.daggerheart-extra-content.subclasses.Item.oWFZxLUa6apOCBW6",
+      "Compendium.daggerheart-extra-content.subclasses.Item.bQMybQa340rpMCR8"
+    ],
+    "inventory": {
+      "take": [
+        "Compendium.daggerheart.classes.Item.hMST9iizQP1yz0MG",
+        "Compendium.daggerheart.classes.Item.uoG5iq09mxJPXfmk",
+        "Compendium.daggerheart.classes.Item.zqeXrJTd1geX73Pw"
+      ],
+      "choiceA": [
+        "Compendium.daggerheart.consumables.Item.tPfKtKRRjv8qdSqy",
+        "Compendium.daggerheart.consumables.Item.b6vGSPFWOlzZZDLO"
+      ],
+      "choiceB": [
+        "Compendium.daggerheart-extra-content.classes.Item.EcUepPeaFQz7tnme",
+        "Compendium.daggerheart-extra-content.classes.Item.N4mXcAWdpFYJdWZn"
+      ]
+    },
+    "characterGuide": {
+      "suggestedTraits": {
+        "agility": 0,
+        "strength": -1,
+        "finesse": 0,
+        "instinct": 1,
+        "presence": 1,
+        "knowledge": 2
+      },
+      "suggestedPrimaryWeapon": "Compendium.daggerheart.weapons.Item.Yk8pTEmyLLi4095S",
+      "suggestedSecondaryWeapon": null,
+      "suggestedArmor": "Compendium.daggerheart.armors.Item.nibfdNtp2PtxvbVz"
+    },
+    "backgroundQuestions": [
+      "When your psionic powers first manifested, was it a moment of quiet discovery or a violent, uncontrolled event? Who else was there, and how did it change your relationship with them?",
+      "Your power comes from intense internal discipline. Who was your mentor, or are you self-taught? What was the single most important (or most dangerous) lesson you learned about your own mind?",
+      "Your mind is a disciplined fortress, but one room is always barred and locked. What is the dangerous thought or memory you keep sealed inside, and what do you fear would be unleashed—upon yourself or the world—if that lock ever broke?"
+    ],
+    "connections": [
+      "I once accidentally heard a powerful, private thought from another player character. What was that thought, and why have I never told them what I heard?",
+      "Another player character saw me push my mind past its limits to protect them from a threat. Do they understand the full price I paid, and do I now feel a strange sense of responsibility for them?",
+      "Another player character possesses an object (a strange crystal, an old book, a family heirloom) that hums with a strange energy I can sense. I am convinced it's connected to my psionic abilities, but they are completely unaware of its true nature."
+    ],
+    "isMulticlass": false
+  },
+  "effects": [],
+  "folder": null,
+  "ownership": {
+    "default": 0,
+    "OpE6IaYASaFYVfna": 3,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1763145848492,
+    "modifiedTime": 1777382402691,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "Kt7r1O7ZV2VguH8L",
+  "sort": 500000,
+  "_key": "!items!Kt7r1O7ZV2VguH8L"
+}

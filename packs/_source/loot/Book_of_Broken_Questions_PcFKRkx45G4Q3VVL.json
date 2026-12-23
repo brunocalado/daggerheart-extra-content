@@ -1,0 +1,41 @@
+{
+  "name": "Book of Broken Questions",
+  "type": "loot",
+  "img": "icons/sundries/books/book-eye-purple.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>Appearance: Grimoire / Tome</p><p>Description: A leather-bound journal with jagged, torn pages that seem to stitch themselves back together when closed. The ink inside bleeds and rearranges itself, forming half-written answers to questions that haven't been asked yet.</p><p>You must have: @UUID[Compendium.daggerheart.domains.Item.K8oFepK24UVsAX8B]{Divination}</p><p>When you cast the Divination spell, you may choose to ask up to 2 \"yes or no\" questions about the same subject or event, instead of the standard single question. Both questions must be asked during the same scene and share the exact same focus (e.g., \"the ritual\", \"this person\", \"this decision\"). The Hope cost remains 3 Hope.</p>",
+    "quantity": 1,
+    "actions": {}
+  },
+  "effects": [],
+  "folder": "A2Nmg0zNj6IOVJb9",
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "dh-containers": {
+      "isContainer": false
+    },
+    "daggerheart-store": {
+      "price": 230,
+      "tier": 2,
+      "header": "Domain Loot"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.3.2",
+    "createdTime": 1781292219981,
+    "modifiedTime": 1781292225170,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "PcFKRkx45G4Q3VVL",
+  "sort": 200000,
+  "_key": "!items!PcFKRkx45G4Q3VVL"
+}

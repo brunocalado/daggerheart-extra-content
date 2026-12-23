@@ -1,0 +1,79 @@
+{
+  "folder": "m6CQftWOP7WA2rLI",
+  "name": "Lantern of Revealing",
+  "type": "loot",
+  "img": "icons/sundries/lights/lantern-bullseye-signal-copper.webp",
+  "system": {
+    "description": "<p>Lantern of Revealing: (Held) This lantern must be held in one hand to function. Spend 3 Hope to light it; while lit, its flame casts a silvery light that reveals all magical illusions and invisible creatures within Close range. The effect ends immediately if you are no longer holding the lantern or if you set it down.</p><p><br /> </p>",
+    "quantity": 1,
+    "actions": {
+      "kBuiiZf8dSIinUJW": {
+        "type": "effect",
+        "_id": "kBuiiZf8dSIinUJW",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "hope",
+            "value": 3,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend 3 Hope",
+        "range": ""
+      }
+    },
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 510,
+      "tier": 3
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": "Item.KLbfpYKDihTius9p",
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827701479,
+    "modifiedTime": 1773426489038,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "a7KYeWC3ASTJRVwP",
+  "_key": "!items!a7KYeWC3ASTJRVwP"
+}

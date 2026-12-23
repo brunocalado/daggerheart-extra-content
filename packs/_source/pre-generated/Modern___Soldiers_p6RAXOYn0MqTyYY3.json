@@ -1,0 +1,23 @@
+{
+  "type": "Actor",
+  "folder": null,
+  "name": "Modern - Soldiers",
+  "color": null,
+  "sorting": "a",
+  "_id": "p6RAXOYn0MqTyYY3",
+  "description": "",
+  "sort": 100000,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.1",
+    "createdTime": 1771968430362,
+    "modifiedTime": 1771968440262,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!folders!p6RAXOYn0MqTyYY3"
+}

@@ -1,0 +1,162 @@
+{
+  "folder": "5Y1yRxEHPLFlUWvg",
+  "name": "Spellstrike",
+  "type": "feature",
+  "_id": "xGemeGMXhosaM22K",
+  "img": "modules/daggerheart-extra-content/assets/classes/magus-logo.webp",
+  "system": {
+    "description": "<p>When you hit a single adversary within Very Close range with a spell, you can mark 1 Stress to channel the spell's energy through your weapon. This empowered strike adds Xd8 damage to the spell's other effects, where X is your current Tier.</p>",
+    "resource": null,
+    "actions": {
+      "trG8kJfYwNmUAVwH": {
+        "type": "damage",
+        "_id": "trG8kJfYwNmUAVwH",
+        "systemPath": "actions",
+        "description": "",
+        "chatDisplay": true,
+        "actionType": "action",
+        "cost": [
+          {
+            "scalable": false,
+            "key": "stress",
+            "value": 1,
+            "keyIsID": false,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "damage": {
+          "parts": [
+            {
+              "value": {
+                "custom": {
+                  "enabled": false,
+                  "formula": ""
+                },
+                "multiplier": "tier",
+                "dice": "d8",
+                "bonus": null,
+                "flatMultiplier": 1
+              },
+              "applyTo": "hitPoints",
+              "type": [
+                "physical"
+              ],
+              "base": false,
+              "resultBased": false,
+              "valueAlt": {
+                "multiplier": "prof",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "bonus": null,
+                "custom": {
+                  "enabled": false,
+                  "formula": ""
+                }
+              }
+            }
+          ],
+          "includeBase": false
+        },
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "effects": [],
+        "name": "Spellstrike",
+        "img": "modules/daggerheart-extra-content/assets/classes/magus-logo.webp",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [
+    {
+      "name": "Spellstrike",
+      "img": "modules/daggerheart-extra-content/assets/classes/magus-logo.webp",
+      "origin": "Compendium.daggerheart-extra-content.classes.Item.xGemeGMXhosaM22K",
+      "transfer": false,
+      "_id": "ZPojnGI1iSk8dNg0",
+      "type": "base",
+      "system": {
+        "rangeDependence": {
+          "enabled": false,
+          "type": "withinRange",
+          "target": "hostile",
+          "range": "melee"
+        },
+        "changes": [
+          {
+            "key": "system.bonuses.damage.physical.dice",
+            "value": "@tierd8",
+            "priority": null,
+            "type": "add"
+          },
+          {
+            "key": "system.bonuses.damage.magical.dice",
+            "value": "@tierd8",
+            "priority": null,
+            "type": "add"
+          }
+        ]
+      },
+      "disabled": true,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.1.2",
+        "createdTime": 1762807672005,
+        "modifiedTime": 1762807697345,
+        "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+      },
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!xGemeGMXhosaM22K.ZPojnGI1iSk8dNg0"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.363",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1762776638752,
+    "modifiedTime": 1772710877844,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!xGemeGMXhosaM22K"
+}

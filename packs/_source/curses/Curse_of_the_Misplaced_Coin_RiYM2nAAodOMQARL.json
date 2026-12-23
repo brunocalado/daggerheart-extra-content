@@ -1,0 +1,32 @@
+{
+  "folder": null,
+  "name": "Curse of the Misplaced Coin",
+  "type": "feature",
+  "img": "icons/commodities/currency/coin-engraved-sun-smile-copper.webp",
+  "system": {
+    "description": "<p>Any coin you flip lands on its edge. Always. Even on dirt.</p>",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "Item.oPeTRSnfxOYXfINi",
+    "duplicateSource": "Item.gUOciV2RU7n43GQV",
+    "exportSource": null,
+    "coreVersion": "13.348",
+    "systemId": "daggerheart",
+    "systemVersion": "1.1.2",
+    "createdTime": 1757962607976,
+    "modifiedTime": 1757962621019,
+    "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+  },
+  "_id": "RiYM2nAAodOMQARL",
+  "_key": "!items!RiYM2nAAodOMQARL"
+}

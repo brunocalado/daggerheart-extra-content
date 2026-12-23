@@ -1,0 +1,43 @@
+{
+  "folder": "oA17YLpmtwrhih4O",
+  "name": "Mirrored Medallion",
+  "type": "loot",
+  "img": "icons/equipment/neck/amulet-carved-stone-spiral.webp",
+  "system": {
+    "description": "<p>Description: This medallion is crafted from highly polished silver that reflects a perfect, albeit distorted, image of the user. When you hold it, the intricate pattern on its surface seems to shift, mirroring your intent and strengthening your defenses in unexpected ways.</p><p>You must have: @UUID[Compendium.daggerheart.domains.Item.9QElncQUDSakuSdR]{Untouchable}</p><p><br />Feature: When you equip this medallion, you choose one of your six character traits to use instead of Agility for your Untouchable ability.<br /><br /><br /> </p>",
+    "quantity": 1,
+    "actions": {},
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 90,
+      "tier": 1,
+      "header": "Domain Loot"
+    }
+  },
+  "_stats": {
+    "compendiumSource": "Item.oGXvIok2C8xUFsNu",
+    "duplicateSource": "Item.oGXvIok2C8xUFsNu",
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827700238,
+    "modifiedTime": 1773599753651,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "Nh5dZ9nb3nNSX6zr",
+  "_key": "!items!Nh5dZ9nb3nNSX6zr"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Ring of Cascading Impact",
+  "type": "loot",
+  "img": "icons/equipment/finger/ring-band-engraved-scrolls-silver.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>Description: A heavy silver band etched with wave-like patterns that seem to flow and ripple across the metal. At its center rests a cracked obsidian gem that flares with a sudden, violent spark whenever magical energy surges through the wearer.</p><p>You must have: @UUID[Compendium.daggerheart.domains.Item.o62i0QdbUDIiAhSq]{Unleash Chaos}</p><p>When you spend 3 or more tokens on a single activation of your Unleash Chaos domain card, you can choose to have the spell cascade. Deal full damage to the primary target, and deal half of that damage to all other creatures within Very Close range of the primary target.</p>",
+    "quantity": 1,
+    "actions": {}
+  },
+  "effects": [],
+  "folder": "xJlMbW0iMHAxajJX",
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "dh-containers": {
+      "isContainer": false
+    },
+    "daggerheart-store": {
+      "price": 590,
+      "tier": 3,
+      "header": "Domain Loot"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.3.2",
+    "createdTime": 1781291800063,
+    "modifiedTime": 1781291800063,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "4S6LjUcW8TBkLoSr",
+  "sort": 0,
+  "_key": "!items!4S6LjUcW8TBkLoSr"
+}

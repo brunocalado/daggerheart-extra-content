@@ -1,0 +1,178 @@
+{
+  "name": "Compact SMG",
+  "type": "weapon",
+  "system": {
+    "tier": 1,
+    "burden": "oneHanded",
+    "description": "<p><strong>Rapid Fire: When you make an attack, you can mark a Stress to target another creature within range.</strong></p><p>A small submachine gun favored by security details for its high rate of fire and concealable frame. </p><p>Maximum Effective Range: This weapon is native to Close range. You may target enemies at Far range by taking Disadvantage on the Action Roll.</p>",
+    "attack": {
+      "range": "close",
+      "roll": {
+        "trait": "finesse",
+        "type": "attack",
+        "difficulty": null,
+        "bonus": null,
+        "advState": "neutral",
+        "diceRolling": {
+          "multiplier": "prof",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "compare": null,
+          "treshold": null
+        },
+        "useDefault": false
+      },
+      "damage": {
+        "parts": [
+          {
+            "type": [
+              "physical"
+            ],
+            "value": {
+              "multiplier": "prof",
+              "dice": "d8",
+              "flatMultiplier": 1,
+              "bonus": 4,
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              }
+            },
+            "applyTo": "hitPoints",
+            "resultBased": false,
+            "valueAlt": {
+              "multiplier": "prof",
+              "flatMultiplier": 1,
+              "dice": "d6",
+              "bonus": null,
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              }
+            },
+            "base": false
+          }
+        ],
+        "includeBase": false,
+        "direct": false
+      },
+      "type": "attack",
+      "_id": "rZBNz0oKt0hU00kh",
+      "systemPath": "attack",
+      "baseAction": true,
+      "description": "",
+      "chatDisplay": false,
+      "originItem": {
+        "type": "itemCollection"
+      },
+      "actionType": "action",
+      "triggers": [],
+      "cost": [],
+      "uses": {
+        "value": null,
+        "max": null,
+        "recovery": null,
+        "consumeOnSuccess": false
+      },
+      "target": {
+        "type": "any",
+        "amount": null
+      },
+      "effects": [],
+      "save": {
+        "trait": null,
+        "difficulty": null,
+        "damageMod": "none"
+      },
+      "name": "Compact SMG",
+      "img": "modules/daggerheart-extra-content/assets/modern/smg.webp"
+    },
+    "actions": {
+      "YrpBXvKS7xcfYmGH": {
+        "type": "effect",
+        "_id": "YrpBXvKS7xcfYmGH",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "stress",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Mark a Stress",
+        "range": ""
+      }
+    },
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "attached": [],
+    "equipped": false,
+    "secondary": false,
+    "weaponFeatures": [
+      {
+        "value": "rapidFire",
+        "actionIds": [],
+        "effectIds": []
+      }
+    ],
+    "rules": {
+      "attack": {
+        "roll": {
+          "trait": null
+        }
+      }
+    }
+  },
+  "img": "modules/daggerheart-extra-content/assets/modern/smg.webp",
+  "folder": "gnUqmF5Gz5R4IpgL",
+  "_id": "ayFLNBiVQa6JVEvM",
+  "effects": [],
+  "sort": 600000,
+  "ownership": {
+    "default": 0,
+    "zWDd1mciIe4rp82O": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 1600,
+      "header": "Firearms"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1770058136851,
+    "modifiedTime": 1773426489981,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!ayFLNBiVQa6JVEvM"
+}

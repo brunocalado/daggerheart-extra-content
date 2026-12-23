@@ -1,0 +1,35 @@
+{
+  "name": "Already at Rock Bottom",
+  "type": "feature",
+  "img": "icons/skills/melee/maneuver-daggers-paired-orange.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>When you are both Vulnerable and have marked 2 or more Hit Points, you enter a state of absolute detachment. While in this state, once per scene you may automatically succeed on one action roll without rolling — simply describe what you do and it happens. You've stopped fearing failure because you've already accepted the worst. This state ends when you clear all your Stress or all your Hit Points.</p>",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "featureForm": "passive"
+  },
+  "effects": [],
+  "folder": "2F9mVWME7eIIP41a",
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.6",
+    "createdTime": 1777320639468,
+    "modifiedTime": 1777383053407,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "gadzg7Nic9SbHppw",
+  "sort": 300000,
+  "_key": "!items!gadzg7Nic9SbHppw"
+}

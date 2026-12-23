@@ -1,0 +1,35 @@
+{
+  "name": "Precautionary Measures",
+  "type": "feature",
+  "img": "icons/magic/perception/orb-eye-scrying.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>You are always prepared for the worst. Once per rest, when you or an ally would mark a Hit Point, you may declare that you already anticipated this exact injury and took precautions. Mark 1 Stress to reduce the severity by one threshold. Describe what you did ahead of time to prepare for it.</p>",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "featureForm": "passive"
+  },
+  "effects": [],
+  "folder": "h3Ek1RDXON63u45f",
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.6",
+    "createdTime": 1777321240181,
+    "modifiedTime": 1777382867317,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "2m8Srn2Ds76BrTWU",
+  "sort": 300000,
+  "_key": "!items!2m8Srn2Ds76BrTWU"
+}

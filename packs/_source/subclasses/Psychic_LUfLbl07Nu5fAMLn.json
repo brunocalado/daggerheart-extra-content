@@ -1,0 +1,23 @@
+{
+  "type": "Item",
+  "folder": null,
+  "name": "Psychic",
+  "color": null,
+  "sorting": "a",
+  "_id": "LUfLbl07Nu5fAMLn",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.350",
+    "systemId": "daggerheart",
+    "systemVersion": "1.2.1",
+    "createdTime": 1762953479441,
+    "modifiedTime": 1762953479441,
+    "lastModifiedBy": "OpE6IaYASaFYVfna"
+  },
+  "_key": "!folders!LUfLbl07Nu5fAMLn"
+}

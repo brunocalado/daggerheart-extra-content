@@ -1,0 +1,117 @@
+{
+  "folder": "BmZJHh5RVftjkgrK",
+  "name": "Draught of the Craven",
+  "type": "consumable",
+  "img": "icons/consumables/potions/bottle-conical-bubbling-blue.webp",
+  "system": {
+    "description": "<p><strong>Draught of the Craven:</strong> A pale, frothing liquid that smells of cold sweat and leaves a bitter, metallic taste.</p><p><strong>Feature:</strong> Upon consumption, you are gripped by an uncontrollable urge to flee and cannot take any Action other than escaping. Whenever you move, you must mark 1 Stress and move up to Far range without an Agility Roll. This effect persists until your final Stress slot is marked.</p>",
+    "quantity": 1,
+    "actions": {
+      "LNY20gJ5nbXNT3N1": {
+        "type": "effect",
+        "_id": "LNY20gJ5nbXNT3N1",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "quantity",
+            "value": 1,
+            "itemId": "wKvU2MhNp1KJHAiu",
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Item",
+        "range": ""
+      },
+      "CcROFW5sHZglYDv3": {
+        "type": "effect",
+        "_id": "CcROFW5sHZglYDv3",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "stress",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Mark Stress",
+        "range": ""
+      }
+    },
+    "consumeOnUse": true,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "destroyOnEmpty": true
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 85,
+      "tier": 2
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827706460,
+    "modifiedTime": 1773426488593,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "1p7SGsFu6AvHdPsL",
+  "sort": 0,
+  "_key": "!items!1p7SGsFu6AvHdPsL"
+}

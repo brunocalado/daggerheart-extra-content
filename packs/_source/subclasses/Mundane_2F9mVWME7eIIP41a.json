@@ -1,0 +1,22 @@
+{
+  "type": "Item",
+  "folder": "vS8h7WMmnBDSlMUF",
+  "name": "Mundane",
+  "color": null,
+  "sorting": "a",
+  "_id": "2F9mVWME7eIIP41a",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.6",
+    "lastModifiedBy": "1XySCPpaFX8RnFhs",
+    "modifiedTime": 1777382950328
+  },
+  "_key": "!folders!2F9mVWME7eIIP41a"
+}

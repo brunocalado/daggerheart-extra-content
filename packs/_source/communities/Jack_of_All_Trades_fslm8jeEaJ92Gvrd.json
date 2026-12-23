@@ -1,0 +1,72 @@
+{
+  "name": "Jack of All Trades",
+  "type": "feature",
+  "_id": "fslm8jeEaJ92Gvrd",
+  "img": "icons/tools/hand/hammer-simple-stone.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>You have a knack for picking up bits of knowledge and technique from various walks of life. Once per rest, when you make a roll for a task, you may mark a Stress to gain Advantage on that roll.</p>",
+    "resource": null,
+    "actions": {
+      "dWyv5mwKLJMHRPWa": {
+        "type": "effect",
+        "_id": "dWyv5mwKLJMHRPWa",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "stress",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Mark Stress",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "featureForm": "passive"
+  },
+  "effects": [],
+  "folder": "BnlPauCQ1sRv23gk",
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.11",
+    "createdTime": 1777465854740,
+    "modifiedTime": 1777465993246,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!fslm8jeEaJ92Gvrd"
+}

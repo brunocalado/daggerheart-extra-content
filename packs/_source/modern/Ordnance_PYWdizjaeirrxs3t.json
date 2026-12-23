@@ -1,0 +1,23 @@
+{
+  "name": "Ordnance",
+  "type": "Item",
+  "color": "#750027",
+  "folder": null,
+  "_id": "PYWdizjaeirrxs3t",
+  "description": "",
+  "sorting": "a",
+  "sort": 300000,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.1",
+    "createdTime": 1771859305552,
+    "modifiedTime": 1772709545376,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!folders!PYWdizjaeirrxs3t"
+}

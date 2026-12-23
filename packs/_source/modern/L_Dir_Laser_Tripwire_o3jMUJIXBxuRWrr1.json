@@ -1,0 +1,80 @@
+{
+  "name": "L-Dir Laser Tripwire",
+  "type": "consumable",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "A sensor that projects a narrow infrared beam. It triggers the connected ordnance when the beam is broken by movement, making it ideal for securing doorways or narrow paths.",
+    "quantity": 1,
+    "actions": {
+      "RXmjV4HVwr22TSi3": {
+        "type": "effect",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "quantity",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Use",
+        "range": "",
+        "_id": "RXmjV4HVwr22TSi3"
+      }
+    },
+    "consumeOnUse": true,
+    "destroyOnEmpty": true
+  },
+  "img": "modules/daggerheart-extra-content/assets/modern/detonator.webp",
+  "folder": "PYWdizjaeirrxs3t",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 225,
+      "header": "Ordnance"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772712081559,
+    "modifiedTime": 1773426490225,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "o3jMUJIXBxuRWrr1",
+  "sort": 300000,
+  "_key": "!items!o3jMUJIXBxuRWrr1"
+}

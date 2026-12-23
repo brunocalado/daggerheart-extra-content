@@ -1,0 +1,38 @@
+{
+  "name": "Powerful Build",
+  "type": "feature",
+  "img": "icons/commodities/bones/horn-simple-grey.webp",
+  "system": {
+    "description": "<p>You possess immense physical power. You have advantage on rolls made to lift, push, pull, or break objects, and to resist effects that would move you against your will.</p>",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "folder": "DqGfWyZ6bkVLOqcw",
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758242935960,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "Fc3hqveUPZNSVSk7",
+  "sort": 1700000,
+  "_key": "!items!Fc3hqveUPZNSVSk7"
+}

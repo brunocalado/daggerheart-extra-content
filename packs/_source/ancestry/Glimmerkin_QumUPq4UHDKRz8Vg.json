@@ -1,0 +1,44 @@
+{
+  "folder": null,
+  "name": "Glimmerkin",
+  "type": "ancestry",
+  "img": "modules/daggerheart-extra-content/assets/ancestry/Glimmerkin.webp",
+  "system": {
+    "description": "<p>These small, fey-adjacent beings are infused with raw, joyful emotion. Their skin and hair often change color to match their mood, and they leave faint trails of harmless, sparkling motes in their wake. They are curious, impulsive, and deeply empathetic.</p>",
+    "features": [
+      {
+        "type": "primary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.AK3NWtbqzx8Rn73c"
+      },
+      {
+        "type": "secondary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.gITAYoTLHrvwZyuh"
+      }
+    ],
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758284554214,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "QumUPq4UHDKRz8Vg",
+  "sort": 300000,
+  "_key": "!items!QumUPq4UHDKRz8Vg"
+}

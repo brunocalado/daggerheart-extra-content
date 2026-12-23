@@ -1,0 +1,44 @@
+{
+  "folder": null,
+  "name": "Kapibara",
+  "type": "ancestry",
+  "img": "modules/daggerheart-extra-content/assets/ancestry/Kapibara.webp",
+  "system": {
+    "description": "<p>Kapibara are semi-aquatic, capybara-like humanoids known for their generally calm demeanor and sociability, traits that often belie a rugged capability honed by adventure. Standing stoutly, they possess dense brown fur, webbed hands and feet suited for both land and water, a broad snout, and small, rounded ears. While their posture can seem relaxed, a Kapibara adventurer moves with purpose, their natural affinity for water making them adept swimmers ready to face the challenges of the wilds, whether in murky depths or dusty trails.</p>",
+    "features": [
+      {
+        "type": "primary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.jP4n9wzq0wvfxULo"
+      },
+      {
+        "type": "secondary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.pjtNmhoBNxjrzRPk"
+      }
+    ],
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1760978333063,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "vWfsYRjrKPUne2nZ",
+  "sort": 0,
+  "_key": "!items!vWfsYRjrKPUne2nZ"
+}

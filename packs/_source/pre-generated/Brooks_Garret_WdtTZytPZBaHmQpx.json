@@ -1,0 +1,2067 @@
+{
+  "folder": "p6RAXOYn0MqTyYY3",
+  "name": "Brooks Garret",
+  "type": "character",
+  "_id": "WdtTZytPZBaHmQpx",
+  "img": "modules/daggerheart-extra-content/assets/pregens/modern/BrooksGarret.webp",
+  "system": {
+    "resistance": {
+      "physical": {
+        "resistance": false,
+        "immunity": false,
+        "reduction": 0
+      },
+      "magical": {
+        "resistance": false,
+        "immunity": false,
+        "reduction": 0
+      }
+    },
+    "resources": {
+      "hitPoints": {
+        "value": 0,
+        "max": 0,
+        "isReversed": true
+      },
+      "stress": {
+        "value": 0,
+        "max": 6,
+        "isReversed": true
+      },
+      "hope": {
+        "value": 2,
+        "isReversed": false
+      }
+    },
+    "traits": {
+      "agility": {
+        "value": 1,
+        "tierMarked": false
+      },
+      "strength": {
+        "value": -1,
+        "tierMarked": false
+      },
+      "finesse": {
+        "value": 2,
+        "tierMarked": false
+      },
+      "instinct": {
+        "value": 1,
+        "tierMarked": false
+      },
+      "presence": {
+        "value": 0,
+        "tierMarked": false
+      },
+      "knowledge": {
+        "value": 0,
+        "tierMarked": false
+      }
+    },
+    "proficiency": 1,
+    "evasion": 0,
+    "armorScore": 0,
+    "damageThresholds": {
+      "severe": 0,
+      "major": 0
+    },
+    "experiences": {
+      "3QnZYpeDaDoaJxRQ": {
+        "name": "Especialista em Lugares Onde Não Devo Estar",
+        "value": 2,
+        "core": true,
+        "description": "Esta experiência cobre qualquer tentativa de invasão física, bypass de fechaduras eletrônicas ou movimentação furtiva em áreas restritas. É o \"ganha-pão\" de um operativo de infiltração."
+      },
+      "N2gdVbO7uVoON2uE": {
+        "name": "Ouve Tudo, Nunca é Visto",
+        "value": 2,
+        "core": true,
+        "description": "Focada em vigilância, interceptação de sinais e paciência. Serve tanto para usar equipamentos de escuta quanto para ler lábios ou seguir um alvo sem ser detectado."
+      }
+    },
+    "gold": {
+      "coins": 10000,
+      "handfuls": 0,
+      "bags": 0,
+      "chests": 0
+    },
+    "scars": 0,
+    "biography": {
+      "background": "<p><strong>O Chamado às Armas:</strong> O que originalmente o levou a se alistar? Foi uma tradição familiar de várias gerações, a necessidade de escapar de um passado civil conturbado ou um evento geopolítico global que o forçou?</p><p>Resposta: Fui movido pela lógica fria, não pelo idealismo. Enquanto outros viam o exército como um dever, eu vi o colapso de infraestruturas estatais durante as crises cibernéticas da última década e entendi que o mundo é movido por informação, não por ideologia. Alistei-me para estar no controle dos dados que impedem o caos sistêmico. Não houve bandeiras tremulando na minha cabeça, apenas a percepção de que, em um sistema binário, ou você é o código que executa, ou é o usuário sendo manipulado. Escolhi ser o código.</p><p></p><p><strong>A Cicatriz do Comando:</strong> Qual operação secreta ou missão tática deu errado e alterou permanentemente sua perspectiva sobre a guerra? O que você perdeu nessa missão que nenhuma medalha ou condecoração jamais poderia substituir?</p><p>Resposta: Operação \"Arquitetura Cega\" em Minsk. Meu trabalho era manter o firewall de uma equipe de extração enquanto eles retiravam um dissidente. Ignorei um sinal redundante que julguei ser um erro de sistema; era um cavalo de Troia físico inserido manualmente no servidor. O erro permitiu que a inteligência local trancasse a equipe em um elevador de serviço. Eu ouvi cada um deles ser executado pelo canal de áudio sem poder abrir uma porta sequer. Perdi minha arrogância intelectual e a fé absoluta na tecnologia. oje sei que não foi o hardware que matou aquela equipe; foi a minha negligência em acreditar que o meu código era bom demais.</p><p></p><p><strong>O Código do Soldado:</strong> Você ainda responde a uma cadeia de comando nacional oficial ou agora opera nas sombras como uma contratada militar privada? O que causou essa mudança em sua lealdade?</p><p>Resposta: Oficialmente, meu nome não consta na folha de pagamento do Pentágono, mas meu orçamento vem da ISA (Intelligence Support Activity). Minha lealdade mudou da \"hierarquia\" para a \"integridade da missão\". Se o comando me ordena deletar uma prova que compromete um político influente, eu a arquivo em um servidor privado antes de obedecer. Não trabalho para indivíduos voláteis; trabalho para garantir que a inteligência americana não seja cega por conveniência política. Se isso me torna um traidor aos olhos da burocracia, é um erro de cálculo deles, não meu.</p>",
+      "connections": "<p><strong>Battle Buddy: Which of you was by my side when our unit was ambushed in hostile territory? How did your support—whether tactical or emotional—ensure we made it out alive?</strong></p><br /><p><strong>The Debt of Honor: Why do I feel compelled to protect you above any tactical mission objective? Was it something you did for me during training, or a promise I made to someone important from your past?</strong></p><br /><p><strong>Skeleton in the Closet: Which of you knows about the technical error or questionable field decision I made that could result in a court-martial if my superiors found out? Why do I trust you to keep this secret?</strong></p>",
+      "characteristics": {
+        "pronouns": "",
+        "age": "31",
+        "faith": ""
+      }
+    },
+    "attack": {
+      "name": "DAGGERHEART.GENERAL.unarmedAttack",
+      "img": "icons/skills/melee/unarmed-punch-fist-yellow-red.webp",
+      "_id": "yzZG0NYhuEovdbqv",
+      "systemPath": "attack",
+      "chatDisplay": false,
+      "type": "attack",
+      "range": "melee",
+      "target": {
+        "type": "any",
+        "amount": 1
+      },
+      "roll": {
+        "type": "attack",
+        "trait": "strength",
+        "difficulty": null,
+        "bonus": null,
+        "advState": "neutral",
+        "diceRolling": {
+          "multiplier": "prof",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "compare": null,
+          "treshold": null
+        },
+        "useDefault": false
+      },
+      "damage": {
+        "parts": [
+          {
+            "type": [
+              "physical"
+            ],
+            "value": {
+              "custom": {
+                "enabled": true,
+                "formula": "@profd4"
+              },
+              "multiplier": "prof",
+              "flatMultiplier": 1,
+              "dice": "d6",
+              "bonus": null
+            },
+            "applyTo": "hitPoints",
+            "resultBased": false,
+            "valueAlt": {
+              "multiplier": "prof",
+              "flatMultiplier": 1,
+              "dice": "d6",
+              "bonus": null,
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              }
+            },
+            "base": false
+          }
+        ],
+        "includeBase": false,
+        "direct": false
+      },
+      "baseAction": false,
+      "description": "",
+      "originItem": {
+        "type": "itemCollection"
+      },
+      "actionType": "action",
+      "triggers": [],
+      "cost": [],
+      "uses": {
+        "value": null,
+        "max": null,
+        "recovery": null,
+        "consumeOnSuccess": false
+      },
+      "effects": [],
+      "save": {
+        "trait": null,
+        "difficulty": null,
+        "damageMod": "none"
+      }
+    },
+    "advantageSources": [],
+    "disadvantageSources": [],
+    "levelData": {
+      "level": {
+        "current": 1,
+        "changed": 1,
+        "bonuses": {}
+      },
+      "levelups": {}
+    },
+    "bonuses": {
+      "roll": {
+        "attack": {
+          "bonus": 0,
+          "dice": []
+        },
+        "spellcast": {
+          "bonus": 0,
+          "dice": []
+        },
+        "trait": {
+          "bonus": 0,
+          "dice": []
+        },
+        "action": {
+          "bonus": 0,
+          "dice": []
+        },
+        "reaction": {
+          "bonus": 0,
+          "dice": []
+        },
+        "primaryWeapon": {
+          "bonus": 0,
+          "dice": []
+        },
+        "secondaryWeapon": {
+          "bonus": 0,
+          "dice": []
+        }
+      },
+      "damage": {
+        "physical": {
+          "bonus": 0,
+          "dice": []
+        },
+        "magical": {
+          "bonus": 0,
+          "dice": []
+        },
+        "primaryWeapon": {
+          "bonus": 0,
+          "dice": []
+        },
+        "secondaryWeapon": {
+          "bonus": 0,
+          "dice": []
+        }
+      },
+      "healing": {
+        "bonus": 0,
+        "dice": []
+      },
+      "range": {
+        "weapon": 0,
+        "spell": 0,
+        "other": 0
+      },
+      "rally": [],
+      "rest": {
+        "shortRest": {
+          "shortMoves": 0,
+          "longMoves": 0
+        },
+        "longRest": {
+          "shortMoves": 0,
+          "longMoves": 0
+        }
+      },
+      "maxLoadout": 0
+    },
+    "companion": null,
+    "rules": {
+      "conditionImmunities": {
+        "hidden": false,
+        "restrained": false,
+        "vulnerable": false
+      },
+      "damageReduction": {
+        "thresholdImmunities": {
+          "minor": false
+        },
+        "reduceSeverity": {
+          "magical": 0,
+          "physical": 0
+        },
+        "magical": false,
+        "physical": false,
+        "maxArmorMarked": {
+          "value": 1,
+          "stressExtra": 0
+        },
+        "stressDamageReduction": {
+          "severe": {},
+          "major": {},
+          "minor": {},
+          "any": {}
+        },
+        "increasePerArmorMark": 1,
+        "disabledArmor": false
+      },
+      "attack": {
+        "damage": {
+          "hpDamageMultiplier": 1,
+          "hpDamageTakenMultiplier": 1,
+          "diceIndex": 0,
+          "bonus": 0
+        },
+        "roll": {
+          "trait": null
+        }
+      },
+      "dualityRoll": {
+        "defaultHopeDice": 12,
+        "defaultFearDice": 12
+      },
+      "burden": {
+        "ignore": false
+      },
+      "roll": {
+        "guaranteedCritical": false
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Brooks Garret",
+    "displayName": 30,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/daggerheart-extra-content/assets/pregens/modern/brooks_garret.Token.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 1,
+    "displayBars": 30,
+    "bar1": {
+      "attribute": "resources.hitPoints"
+    },
+    "bar2": {
+      "attribute": "resources.stress"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 30,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "folder": "dSAccOl5ccgXPyje",
+      "name": "High Stamina",
+      "type": "feature",
+      "_id": "RAUu9GrRyiAxTxnr",
+      "img": "icons/magic/control/buff-flight-wings-runes-purple-orange.webp",
+      "system": {
+        "description": "<p>Gain an additional Stress slot at character creation.</p>",
+        "resource": null,
+        "actions": {},
+        "originItemType": "ancestry",
+        "attribution": {
+          "source": "Daggerheart SRD",
+          "page": 30,
+          "artist": ""
+        },
+        "multiclassOrigin": false,
+        "identifier": "primary",
+        "featureForm": "passive"
+      },
+      "effects": [
+        {
+          "name": "High Stamina",
+          "type": "base",
+          "_id": "Xl3TsKUJcl6vi1ly",
+          "img": "icons/magic/control/buff-flight-wings-runes-purple-orange.webp",
+          "system": {
+            "rangeDependence": {
+              "enabled": false,
+              "type": "withinRange",
+              "target": "hostile",
+              "range": "melee"
+            },
+            "changes": [
+              {
+                "key": "system.resources.stress.max",
+                "value": 1,
+                "priority": null,
+                "type": "add"
+              }
+            ]
+          },
+          "disabled": false,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "description": "<p>Gain an additional Stress slot at character creation.</p>",
+          "origin": null,
+          "tint": "#ffffff",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "14.363",
+            "systemId": "daggerheart",
+            "systemVersion": "1.7.1",
+            "lastModifiedBy": null,
+            "createdTime": null,
+            "modifiedTime": null
+          },
+          "start": {
+            "combat": null,
+            "round": null,
+            "time": 0,
+            "turn": null,
+            "combatant": null,
+            "initiative": null
+          },
+          "showIcon": 1,
+          "folder": null,
+          "_key": "!actors.items.effects!WdtTZytPZBaHmQpx.RAUu9GrRyiAxTxnr.Xl3TsKUJcl6vi1ly"
+        }
+      ],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "MQSznptE5yLT7kj8": 3,
+        "1XySCPpaFX8RnFhs": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.daggerheart.ancestries.Item.HMXNJZ7ynzajR2KT",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.7.1",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_key": "!actors.items!WdtTZytPZBaHmQpx.RAUu9GrRyiAxTxnr"
+    },
+    {
+      "folder": "dSAccOl5ccgXPyje",
+      "name": "Adaptability",
+      "type": "feature",
+      "_id": "PBXHayP9FRntjjQW",
+      "img": "icons/magic/control/silhouette-hold-change-blue.webp",
+      "system": {
+        "description": "<p>When you fail a roll that utilized one of your Experiences, you can <strong>mark a Stress</strong> to reroll.</p>",
+        "resource": null,
+        "actions": {
+          "D7EE2L2Y96nfrfTW": {
+            "type": "effect",
+            "_id": "D7EE2L2Y96nfrfTW",
+            "systemPath": "actions",
+            "description": "<p>When you fail a roll that utilized one of your Experiences, you can <strong>mark a Stress</strong> to reroll.</p>",
+            "chatDisplay": true,
+            "actionType": "action",
+            "cost": [
+              {
+                "scalable": false,
+                "key": "stress",
+                "value": 1,
+                "step": null,
+                "itemId": null,
+                "consumeOnSuccess": false
+              }
+            ],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "effects": [],
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "name": "Mark Stress",
+            "img": "icons/magic/control/silhouette-hold-change-blue.webp",
+            "range": "",
+            "baseAction": false,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "triggers": []
+          }
+        },
+        "originItemType": "ancestry",
+        "attribution": {
+          "source": "Daggerheart SRD",
+          "page": 30,
+          "artist": ""
+        },
+        "multiclassOrigin": false,
+        "identifier": "secondary",
+        "featureForm": "passive"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "MQSznptE5yLT7kj8": 3,
+        "1XySCPpaFX8RnFhs": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.daggerheart.ancestries.Item.BNofV1UC4ZbdFTkb",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.7.1",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_key": "!actors.items!WdtTZytPZBaHmQpx.PBXHayP9FRntjjQW"
+    },
+    {
+      "name": "Human",
+      "type": "ancestry",
+      "img": "icons/skills/social/diplomacy-handshake-yellow.webp",
+      "system": {
+        "attribution": {
+          "source": "Daggerheart SRD",
+          "page": 30,
+          "artist": ""
+        },
+        "description": "<p>Humans are most easily recognized by their dexterous hands, rounded ears, and bodies built for endurance. Their average height ranges from just under 5 feet to about 6 ½ feet. They have a wide variety of builds, with some being quite broad, others lithe, and many inhabiting the spectrum in between. Humans are physically adaptable and adjust to harsh climates with relative ease. In general, humans live to an age of about 100, with their bodies changing dramatically between their youngest and oldest years.</p><p></p><h4>ANCESTRY FEATURES</h4><p><em><strong>High Stamina:</strong></em> Gain an additional Stress slot at character creation.</p><p><em><strong>Adaptability:</strong></em> When you fail a roll that utilized one of your Experiences, you can <strong>mark a Stress</strong> to reroll.</p>",
+        "features": [
+          {
+            "type": "primary",
+            "item": "Compendium.daggerheart.ancestries.Item.HMXNJZ7ynzajR2KT"
+          },
+          {
+            "type": "secondary",
+            "item": "Compendium.daggerheart.ancestries.Item.BNofV1UC4ZbdFTkb"
+          }
+        ]
+      },
+      "sort": 3400000,
+      "ownership": {
+        "default": 0,
+        "1XySCPpaFX8RnFhs": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.7.1",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "effects": [],
+      "_id": "NcuBFmlX3CZz7KdI",
+      "folder": null,
+      "_key": "!actors.items!WdtTZytPZBaHmQpx.NcuBFmlX3CZz7KdI"
+    },
+    {
+      "folder": "BnlPauCQ1sRv23gk",
+      "name": "Field Awareness",
+      "type": "feature",
+      "_id": "bzrcnw6WOmgZD0QK",
+      "img": "icons/magic/perception/eye-ringed-green.webp",
+      "system": {
+        "attribution": {},
+        "description": "<p>You have Advantage on Instinct rolls made to detect ambushes or hidden enemies.</p>",
+        "resource": null,
+        "actions": {},
+        "originItemType": "community",
+        "multiclassOrigin": false,
+        "featureForm": "passive"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "1XySCPpaFX8RnFhs": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.daggerheart-extra-content.communities.Item.hzJEItU9qjoXLcUs",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.7.1",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_key": "!actors.items!WdtTZytPZBaHmQpx.bzrcnw6WOmgZD0QK"
+    },
+    {
+      "name": "Warborne",
+      "type": "community",
+      "img": "modules/daggerheart-extra-content/assets/communities/warborne.webp",
+      "system": {
+        "attribution": {},
+        "description": "<p>Peace is a foreign concept to you. Whether you were a child of the trenches or a young recruit in a perpetual war, you have been shaped by the sounds of drums and the smell of gunpowder. You are always ready for the next engagement.</p><p><strong>Field Awareness:</strong> You have Advantage on Instinct rolls made to detect ambushes or hidden enemies. Additionally, during a Short Rest, you can clear 1 extra Stress if you spend that time maintaining your gear or drilling with your companions.</p>",
+        "features": [
+          "Compendium.daggerheart-extra-content.communities.Item.hzJEItU9qjoXLcUs"
+        ]
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "1XySCPpaFX8RnFhs": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.7.1",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "effects": [],
+      "_id": "GRPwmBZ2hyxyqPOi",
+      "folder": null,
+      "_key": "!actors.items!WdtTZytPZBaHmQpx.GRPwmBZ2hyxyqPOi"
+    },
+    {
+      "name": "Covered Counter",
+      "type": "feature",
+      "img": "modules/daggerheart-extra-content/assets/classes/soldier/soldier-logo.webp",
+      "system": {
+        "attribution": {},
+        "description": "<p data-path-to-node=\"3\">When you are behind cover and targeted by a <strong data-path-to-node=\"3\" data-index-in-node=\"50\">Ranged Attack</strong>, you gain <strong data-path-to-node=\"3\" data-index-in-node=\"74\">+2 to your Evasion</strong> against that attack. </p><p data-path-to-node=\"3\">Additionally, if an enemy’s <strong data-path-to-node=\"3\" data-index-in-node=\"142\">Ranged Attack</strong> against you results in a <strong data-path-to-node=\"3\" data-index-in-node=\"181\">Failure</strong>, you may <strong data-path-to-node=\"3\" data-index-in-node=\"198\">mark 1 Stress</strong> to immediately make a <strong data-path-to-node=\"3\" data-index-in-node=\"234\">Ranged Attack</strong> against that enemy with <strong data-path-to-node=\"3\" data-index-in-node=\"272\">Disadvantage</strong>. You cannot move as part of this action.</p>",
+        "resource": null,
+        "actions": {
+          "uWhRo2xMG7ePAWlM": {
+            "type": "effect",
+            "_id": "uWhRo2xMG7ePAWlM",
+            "systemPath": "actions",
+            "baseAction": false,
+            "description": "",
+            "chatDisplay": true,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "actionType": "action",
+            "triggers": [],
+            "cost": [
+              {
+                "scalable": false,
+                "key": "stress",
+                "value": 1,
+                "itemId": null,
+                "step": null,
+                "consumeOnSuccess": false
+              }
+            ],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "effects": [],
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "name": "Mark 1 Stress",
+            "range": ""
+          }
+        },
+        "originItemType": "class",
+        "multiclassOrigin": false,
+        "featureForm": "passive",
+        "identifier": "class"
+      },
+      "effects": [
+        {
+          "name": "Covered Counter (Evasion)",
+          "type": "base",
+          "system": {
+            "rangeDependence": {
+              "enabled": false,
+              "type": "withinRange",
+              "target": "hostile",
+              "range": "melee"
+            },
+            "changes": [
+              {
+                "key": "system.evasion",
+                "value": "+2",
+                "priority": null,
+                "type": "add"
+              }
+            ]
+          },
+          "_id": "HVC57gAKPstMdiW8",
+          "img": "modules/daggerheart-extra-content/assets/classes/soldier/soldier-logo.webp",
+          "disabled": true,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "description": "<p>When you are behind cover and targeted by a Ranged Attack, you gain +2 to your Evasion against that attack.</p>",
+          "origin": null,
+          "tint": "#ffffff",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "14.363",
+            "systemId": "daggerheart",
+            "systemVersion": "1.7.1",
+            "lastModifiedBy": null,
+            "createdTime": null,
+            "modifiedTime": null
+          },
+          "start": {
+            "combat": null,
+            "round": null,
+            "time": 0,
+            "turn": null,
+            "combatant": null,
+            "initiative": null
+          },
+          "showIcon": 1,
+          "folder": null,
+          "_key": "!actors.items.effects!WdtTZytPZBaHmQpx.EBeILHl9enhitr0u.HVC57gAKPstMdiW8"
+        }
+      ],
+      "folder": "NDKCfbfl5ERII91r",
+      "ownership": {
+        "default": 0,
+        "OpE6IaYASaFYVfna": 3,
+        "1XySCPpaFX8RnFhs": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.daggerheart-extra-content.classes.Item.uiN7Y1WegHOZtxVo",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.7.1",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "EBeILHl9enhitr0u",
+      "sort": 0,
+      "_key": "!actors.items!WdtTZytPZBaHmQpx.EBeILHl9enhitr0u"
+    },
+    {
+      "name": "Tactical Coordination",
+      "type": "feature",
+      "img": "modules/daggerheart-extra-content/assets/classes/soldier/soldier-logo.webp",
+      "system": {
+        "attribution": {},
+        "description": "<p>When you use the Help an Ally move, you may Mark 1 Stress instead of 1 Hope.</p>",
+        "resource": null,
+        "actions": {
+          "mviHQ4LcuC63t3PB": {
+            "type": "effect",
+            "_id": "mviHQ4LcuC63t3PB",
+            "systemPath": "actions",
+            "baseAction": false,
+            "description": "",
+            "chatDisplay": true,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "actionType": "action",
+            "triggers": [],
+            "cost": [
+              {
+                "scalable": false,
+                "key": "stress",
+                "value": 1,
+                "itemId": null,
+                "step": null,
+                "consumeOnSuccess": false
+              }
+            ],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "effects": [],
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "name": "Mark 1 Stress",
+            "range": ""
+          }
+        },
+        "originItemType": "class",
+        "multiclassOrigin": false,
+        "featureForm": "passive",
+        "identifier": "class"
+      },
+      "effects": [],
+      "folder": "NDKCfbfl5ERII91r",
+      "ownership": {
+        "default": 0,
+        "OpE6IaYASaFYVfna": 3,
+        "1XySCPpaFX8RnFhs": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.daggerheart-extra-content.classes.Item.r8kJhg2vk9x4Q89G",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.7.1",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "GbOsIvWWhbxnxNl7",
+      "sort": 0,
+      "_key": "!actors.items!WdtTZytPZBaHmQpx.GbOsIvWWhbxnxNl7"
+    },
+    {
+      "name": "Combat Superiority",
+      "type": "feature",
+      "img": "modules/daggerheart-extra-content/assets/classes/soldier/soldier-logo.webp",
+      "system": {
+        "attribution": {},
+        "description": "<p>Spend 2 Hope before making an attack roll with any weapon. You gain Advantage on the attack. </p><p>If the attack is successful, you may reroll your damage and take the better result.</p>",
+        "resource": null,
+        "actions": {
+          "MOM8RR41et5NzQ7U": {
+            "type": "effect",
+            "_id": "MOM8RR41et5NzQ7U",
+            "systemPath": "actions",
+            "baseAction": false,
+            "description": "",
+            "chatDisplay": true,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "actionType": "action",
+            "triggers": [],
+            "cost": [
+              {
+                "scalable": false,
+                "key": "hope",
+                "value": 2,
+                "itemId": null,
+                "step": null,
+                "consumeOnSuccess": false
+              }
+            ],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "effects": [],
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "name": "Spend 2 Hope",
+            "range": ""
+          }
+        },
+        "originItemType": "class",
+        "multiclassOrigin": false,
+        "featureForm": "passive",
+        "identifier": "hope"
+      },
+      "effects": [],
+      "folder": "NDKCfbfl5ERII91r",
+      "ownership": {
+        "default": 0,
+        "OpE6IaYASaFYVfna": 3,
+        "1XySCPpaFX8RnFhs": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.daggerheart-extra-content.classes.Item.iKuXA3hBWz7GNxbP",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.7.1",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "x0gMPd2onc1Zew0P",
+      "sort": 100000,
+      "_key": "!actors.items!WdtTZytPZBaHmQpx.x0gMPd2onc1Zew0P"
+    },
+    {
+      "name": "Soldier",
+      "type": "class",
+      "img": "modules/daggerheart-extra-content/assets/classes/soldier/soldier-logo.webp",
+      "system": {
+        "attribution": {},
+        "description": "<p>A hardened professional trained in the art of modern warfare. The Soldier combines intense physical conditioning with tactical expertise and mastery of varied firearms. They operate best as part of a cohesive unit, utilizing superior firepower, disciplined maneuvering, and battlefield awareness to neutralize threats efficiently.</p><p>Whether holding a defensive line or leading a dynamic breach, they are the adaptable backbone of any modern combat operation, relying on steel and grit.</p><h3><br />Recommend Traits</h3><p><strong>Sniper:</strong></p><p>Agility: +1, Strength: 0, Finesse: +1, Instinct: +2, Presence: -1, Knowledge: 0</p><p><strong>Assault:</strong></p><p>Agility: +2, Strength: +1, Finesse: 0, Instinct: +1, Presence: 0, Knowledge: -1</p><p><strong>Demolitions:</strong></p><p>Agility: 0, Strength: 0, Finesse: +2, Instinct: +1, Presence: -1, Knowledge: +1</p><p><strong>Recon:</strong></p><p>Agility: +1, Strength: +1, Finesse: +2, Instinct: 0, Presence: -1, Knowledge: 0</p><p><strong>Field Medic:</strong></p><p>Agility: 0, Strength: -1, Finesse: 0, Instinct: +1, Presence: +2, Knowledge: +1</p>",
+        "domains": [
+          "bone",
+          "blade"
+        ],
+        "classItems": [],
+        "hitPoints": 6,
+        "evasion": 11,
+        "features": [
+          {
+            "type": "hope",
+            "item": "Compendium.daggerheart-extra-content.classes.Item.iKuXA3hBWz7GNxbP"
+          },
+          {
+            "type": "class",
+            "item": "Compendium.daggerheart-extra-content.classes.Item.uiN7Y1WegHOZtxVo"
+          },
+          {
+            "type": "class",
+            "item": "Compendium.daggerheart-extra-content.classes.Item.r8kJhg2vk9x4Q89G"
+          }
+        ],
+        "subclasses": [
+          "Compendium.daggerheart-extra-content.subclasses.Item.bQgOMOMGsOU3ejCz",
+          "Compendium.daggerheart-extra-content.subclasses.Item.zbl6KdrDc7oMx8bX",
+          "Compendium.daggerheart-extra-content.subclasses.Item.aUwaw9OI3FV9zEQu",
+          "Compendium.daggerheart-extra-content.subclasses.Item.8yy9Z4LGBM7560HH",
+          "Compendium.daggerheart-extra-content.subclasses.Item.HCD9ldHZGbEoK7wr"
+        ],
+        "inventory": {
+          "take": [
+            "Compendium.daggerheart-extra-content.classes.Item.ueeWp5WJ2O87tI2y"
+          ],
+          "choiceA": [
+            "Compendium.daggerheart-extra-content.modern.Item.6pyXa9pU4plxMqLF",
+            "Compendium.daggerheart-extra-content.modern.Item.0QxM3cQHzXualfue"
+          ],
+          "choiceB": [
+            "Compendium.daggerheart-extra-content.classes.Item.DdsqIaVGpdl36oqv",
+            "Compendium.daggerheart-extra-content.classes.Item.AMNdvpF8mo1Eyp0N"
+          ]
+        },
+        "characterGuide": {
+          "suggestedTraits": {
+            "agility": 2,
+            "strength": 1,
+            "finesse": 0,
+            "instinct": 1,
+            "presence": 0,
+            "knowledge": -1
+          },
+          "suggestedPrimaryWeapon": "Compendium.daggerheart-extra-content.modern.Item.s5U1j2d1mVpNNz3J",
+          "suggestedSecondaryWeapon": "Compendium.daggerheart-extra-content.modern.Item.aiQqXsaOcl3spKt8",
+          "suggestedArmor": "Compendium.daggerheart-extra-content.modern.Item.gxOsjYsDU3hrJ1SG"
+        },
+        "backgroundQuestions": [
+          "The Call to Arms: What originally drove you to enlist? Was it a multi-generational family tradition, a need to escape a troubled civilian past, or a global geopolitical event that forced your hand?",
+          "The Scar of Command: Which covert operation or tactical mission went sideways and permanently altered your perspective on war? What did you lose on that mission that no medal or commendation could ever replace?",
+          "The Soldier’s Code: Do you still answer to an official national chain of command, or do you now operate in the shadows as a private military contractor? What caused this shift in your loyalty?"
+        ],
+        "connections": [
+          "Battle Buddy: Which of you was by my side when our unit was ambushed in hostile territory? How did your support—whether tactical or emotional—ensure we made it out alive?",
+          "The Debt of Honor: Why do I feel compelled to protect you above any tactical mission objective? Was it something you did for me during training, or a promise I made to someone important from your past?",
+          "Skeleton in the Closet: Which of you knows about the technical error or questionable field decision I made that could result in a court-martial if my superiors found out? Why do I trust you to keep this secret?"
+        ],
+        "isMulticlass": false
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": 0,
+        "OpE6IaYASaFYVfna": 3,
+        "YUtlcC1DVzkirPaJ": 3,
+        "1XySCPpaFX8RnFhs": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.7.1",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "effects": [],
+      "_id": "3Cq0xMIkO67gQaKC",
+      "folder": null,
+      "_key": "!actors.items!WdtTZytPZBaHmQpx.3Cq0xMIkO67gQaKC"
+    },
+    {
+      "name": "Ghost Protocol",
+      "type": "feature",
+      "img": "modules/daggerheart-extra-content/assets/classes/soldier/soldier-recon.webp",
+      "system": {
+        "attribution": {},
+        "description": "<p>You gain Advantage on all action rolls made to hide or move stealthily. </p><p>Additionally, when you are targeted by an attack, you can spend 1 Stress to immediately move up to Close range. If this movement takes you out of the attack's range, the attack misses and the attacker's action is lost. However, if the attacker has not moved this turn, they may immediately move to bring you back within range and resolve the attack.</p>",
+        "resource": null,
+        "actions": {
+          "nOCZkbl3D50BOK4s": {
+            "type": "effect",
+            "_id": "nOCZkbl3D50BOK4s",
+            "systemPath": "actions",
+            "baseAction": false,
+            "description": "",
+            "chatDisplay": true,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "actionType": "action",
+            "triggers": [],
+            "cost": [
+              {
+                "scalable": false,
+                "key": "stress",
+                "value": 1,
+                "itemId": null,
+                "step": null,
+                "consumeOnSuccess": false
+              }
+            ],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "effects": [],
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "name": "Mark 1 Stress",
+            "range": "",
+            "img": "modules/daggerheart-extra-content/assets/classes/soldier/soldier-recon.webp"
+          }
+        },
+        "originItemType": "subclass",
+        "multiclassOrigin": false,
+        "featureForm": "passive",
+        "identifier": "foundation"
+      },
+      "effects": [],
+      "folder": "7KSTJMIOhLorih2p",
+      "ownership": {
+        "default": 0,
+        "OpE6IaYASaFYVfna": 3,
+        "1XySCPpaFX8RnFhs": 3,
+        "ex4Lb2ZDnUxamrLl": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.daggerheart-extra-content.subclasses.Item.VMvHbhMEZJY71I58",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.7.1",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "kkgmDBflvKCK10qI",
+      "sort": 400000,
+      "_key": "!actors.items!WdtTZytPZBaHmQpx.kkgmDBflvKCK10qI"
+    },
+    {
+      "name": "Recon",
+      "type": "subclass",
+      "img": "modules/daggerheart-extra-content/assets/classes/soldier/soldier-recon.webp",
+      "system": {
+        "description": "<p>The Recon specialist operates in the shadows, focusing on stealth, infiltration, and intelligence gathering. They are experts at slipping behind enemy lines, avoiding detection, and vanishing without a trace when the situation gets too hot.</p>",
+        "spellcastingTrait": "finesse",
+        "features": [
+          {
+            "type": "foundation",
+            "item": "Compendium.daggerheart-extra-content.subclasses.Item.VMvHbhMEZJY71I58"
+          }
+        ],
+        "featureState": 1,
+        "isMulticlass": false,
+        "linkedClass": "Compendium.daggerheart-extra-content.classes.Item.Yg4NNUi5STlm5NS8",
+        "attribution": {}
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "YUtlcC1DVzkirPaJ": 3,
+        "1XySCPpaFX8RnFhs": 3,
+        "ex4Lb2ZDnUxamrLl": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.7.1",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "effects": [],
+      "_id": "wmbr7mIB0vDZ5Rg7",
+      "folder": null,
+      "_key": "!actors.items!WdtTZytPZBaHmQpx.wmbr7mIB0vDZ5Rg7"
+    },
+    {
+      "name": "Deft Maneuvers",
+      "type": "domainCard",
+      "img": "systems/daggerheart/assets/icons/domains/domain-card/bone.png",
+      "system": {
+        "description": "<p class=\"Body-Foundation\">Once per rest,<strong> mark a Stress</strong> to sprint anywhere within Far range without making an Agility Roll to get there.</p><p class=\"Body-Foundation\">If you end this movement within Melee range of an adversary and immediately make an attack against them, gain a +1 bonus to the attack roll.</p>",
+        "domain": "bone",
+        "recallCost": 0,
+        "level": 1,
+        "type": "ability",
+        "actions": {
+          "AKexQGjS5HwPTo19": {
+            "type": "effect",
+            "_id": "AKexQGjS5HwPTo19",
+            "systemPath": "actions",
+            "description": "<p class=\"Body-Foundation\">Once per rest,<strong> mark a Stress</strong> to sprint anywhere within Far range without making an Agility Roll to get there.</p><p class=\"Body-Foundation\">If you end this movement within Melee range of an adversary and immediately make an attack against them, gain a +1 bonus to the attack roll.</p>",
+            "chatDisplay": true,
+            "actionType": "action",
+            "cost": [
+              {
+                "scalable": false,
+                "key": "stress",
+                "value": 1,
+                "step": null,
+                "consumeOnSuccess": false,
+                "itemId": null
+              }
+            ],
+            "uses": {
+              "value": null,
+              "max": "1",
+              "recovery": "shortRest",
+              "consumeOnSuccess": false
+            },
+            "effects": [
+              {
+                "_id": "gEDGcbsgWY2D2nOo",
+                "onSave": false
+              }
+            ],
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "name": "Mark Stress",
+            "img": "icons/skills/movement/arrow-upward-yellow.webp",
+            "range": "",
+            "baseAction": false,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "triggers": []
+          }
+        },
+        "attribution": {
+          "source": "Daggerheart SRD",
+          "page": 122,
+          "artist": ""
+        },
+        "resource": null,
+        "inVault": false,
+        "vaultActive": false,
+        "loadoutIgnore": false,
+        "domainTouched": null
+      },
+      "sort": 3400000,
+      "ownership": {
+        "default": 0,
+        "1XySCPpaFX8RnFhs": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.7.1",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "effects": [
+        {
+          "name": "Deft Maneuvers",
+          "img": "icons/skills/movement/arrow-upward-yellow.webp",
+          "origin": "Compendium.daggerheart.domains.Item.dc4rAXlv95srZUct",
+          "transfer": true,
+          "_id": "gEDGcbsgWY2D2nOo",
+          "type": "base",
+          "system": {
+            "rangeDependence": {
+              "enabled": false,
+              "type": "withinRange",
+              "target": "hostile",
+              "range": "melee"
+            },
+            "changes": [
+              {
+                "key": "system.bonuses.roll.attack.bonus",
+                "value": 1,
+                "priority": null,
+                "type": "add"
+              }
+            ]
+          },
+          "disabled": true,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "description": "<p>If you end this movement within Melee range of an adversary and immediately make an attack against them, gain a +1 bonus to the attack roll.</p>",
+          "tint": "#ffffff",
+          "statuses": [],
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "14.363",
+            "systemId": "daggerheart",
+            "systemVersion": "1.7.1",
+            "lastModifiedBy": null,
+            "createdTime": null,
+            "modifiedTime": null
+          },
+          "start": {
+            "combat": null,
+            "round": null,
+            "time": 0,
+            "turn": null,
+            "combatant": null,
+            "initiative": null
+          },
+          "showIcon": 1,
+          "folder": null,
+          "_key": "!actors.items.effects!WdtTZytPZBaHmQpx.vnf09McBpQ8XSDT4.gEDGcbsgWY2D2nOo"
+        }
+      ],
+      "_id": "vnf09McBpQ8XSDT4",
+      "folder": null,
+      "_key": "!actors.items!WdtTZytPZBaHmQpx.vnf09McBpQ8XSDT4"
+    },
+    {
+      "name": "Untouchable",
+      "type": "domainCard",
+      "img": "systems/daggerheart/assets/icons/domains/domain-card/bone.png",
+      "system": {
+        "description": "<p class=\"Body-Foundation\">Gain a bonus to your Evasion equal to half your Agility.</p>",
+        "domain": "bone",
+        "recallCost": 1,
+        "level": 1,
+        "type": "ability",
+        "attribution": {
+          "source": "Daggerheart SRD",
+          "page": 122,
+          "artist": ""
+        },
+        "resource": null,
+        "actions": {},
+        "inVault": false,
+        "vaultActive": false,
+        "loadoutIgnore": false,
+        "domainTouched": null
+      },
+      "sort": 3400000,
+      "ownership": {
+        "default": 0,
+        "1XySCPpaFX8RnFhs": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.7.1",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "effects": [
+        {
+          "name": "Untouchable",
+          "type": "base",
+          "system": {
+            "rangeDependence": {
+              "enabled": false,
+              "type": "withinRange",
+              "target": "hostile",
+              "range": "melee"
+            },
+            "changes": [
+              {
+                "key": "system.evasion",
+                "value": "ceil(@system.traits.agility.value / 2)",
+                "priority": 21,
+                "type": "add"
+              }
+            ]
+          },
+          "_id": "H8hazlQe4Wj4JFO6",
+          "img": "icons/skills/movement/feet-winged-boots-glowing-yellow.webp",
+          "disabled": false,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "description": "<p class=\"Body-Foundation\">Gain a bonus to your Evasion equal to half your Agility.</p>",
+          "origin": null,
+          "tint": "#ffffff",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "14.363",
+            "systemId": "daggerheart",
+            "systemVersion": "1.7.1",
+            "lastModifiedBy": null,
+            "createdTime": null,
+            "modifiedTime": null
+          },
+          "start": {
+            "combat": null,
+            "round": null,
+            "time": 0,
+            "turn": null,
+            "combatant": null,
+            "initiative": null
+          },
+          "showIcon": 1,
+          "folder": null,
+          "_key": "!actors.items.effects!WdtTZytPZBaHmQpx.79MGH4WwWNjaPgKJ.H8hazlQe4Wj4JFO6"
+        }
+      ],
+      "_id": "79MGH4WwWNjaPgKJ",
+      "folder": null,
+      "_key": "!actors.items!WdtTZytPZBaHmQpx.79MGH4WwWNjaPgKJ"
+    },
+    {
+      "name": "Tactical Ballistic Vest",
+      "type": "armor",
+      "img": "modules/daggerheart-extra-content/assets/modern/TacticalBallisticVest.webp",
+      "system": {
+        "tier": 1,
+        "baseScore": 4,
+        "baseThresholds": {
+          "major": 8,
+          "severe": 17
+        },
+        "description": "<p><strong>Heavy: -1 to Evasion.</strong></p><p>A rugged vest reinforced with ceramic or steel plates. Standard issue for SWAT units and frontline military personnel, this armor is designed to stop high-velocity rounds but its bulk makes the wearer a slightly easier target.</p><p>{{{2200}}} {{{Armors}}}</p>",
+        "attribution": {},
+        "actions": {},
+        "attached": [],
+        "equipped": true,
+        "armorFeatures": [
+          {
+            "value": "heavy",
+            "effectIds": [
+              "ZpdITIbLYWwF089T"
+            ],
+            "actionIds": []
+          }
+        ],
+        "marks": {
+          "value": 0
+        }
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "1XySCPpaFX8RnFhs": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.7.1",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "effects": [
+        {
+          "name": "Heavy",
+          "description": "-1 to Evasion",
+          "img": "icons/commodities/metal/ingot-worn-iron.webp",
+          "_id": "ZpdITIbLYWwF089T",
+          "type": "base",
+          "system": {
+            "rangeDependence": {
+              "enabled": false,
+              "type": "withinRange",
+              "target": "hostile",
+              "range": "melee"
+            },
+            "changes": [
+              {
+                "key": "system.evasion",
+                "value": -1,
+                "type": "add"
+              }
+            ]
+          },
+          "disabled": false,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "14.363",
+            "systemId": "daggerheart",
+            "systemVersion": "1.7.1",
+            "lastModifiedBy": null,
+            "createdTime": null,
+            "modifiedTime": null
+          },
+          "start": {
+            "combat": null,
+            "time": 0,
+            "combatant": null,
+            "initiative": null,
+            "round": null,
+            "turn": null
+          },
+          "showIcon": 1,
+          "folder": null,
+          "_key": "!actors.items.effects!WdtTZytPZBaHmQpx.UHgRjwpptBju1Htu.ZpdITIbLYWwF089T"
+        }
+      ],
+      "_id": "UHgRjwpptBju1Htu",
+      "folder": null,
+      "_key": "!actors.items!WdtTZytPZBaHmQpx.UHgRjwpptBju1Htu"
+    },
+    {
+      "name": "9mm Service Pistol",
+      "type": "weapon",
+      "img": "modules/daggerheart-extra-content/assets/modern/pistol.webp",
+      "system": {
+        "tier": 1,
+        "burden": "oneHanded",
+        "description": "<p><strong>Quick: When you make an attack, you can mark a Stress to target another creature within range.</strong></p><p>A standard-issue sidearm for police and military forces. Reliable and easy to handle in high-pressure situations.</p><p>Maximum Effective Range: This weapon is native to Close range. You may target enemies at Far range by taking Disadvantage on the Action Roll.</p><p><br />{{{550}}} {{{Firearms}}}</p>",
+        "attack": {
+          "range": "close",
+          "roll": {
+            "trait": "finesse",
+            "type": "attack",
+            "difficulty": null,
+            "bonus": null,
+            "advState": "neutral",
+            "diceRolling": {
+              "multiplier": "prof",
+              "flatMultiplier": 1,
+              "dice": "d6",
+              "compare": null,
+              "treshold": null
+            },
+            "useDefault": false
+          },
+          "damage": {
+            "parts": [
+              {
+                "type": [
+                  "physical"
+                ],
+                "value": {
+                  "multiplier": "prof",
+                  "dice": "d10",
+                  "flatMultiplier": 1,
+                  "bonus": 2,
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
+                  }
+                },
+                "applyTo": "hitPoints",
+                "resultBased": false,
+                "valueAlt": {
+                  "multiplier": "prof",
+                  "flatMultiplier": 1,
+                  "dice": "d6",
+                  "bonus": null,
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
+                  }
+                },
+                "base": false
+              }
+            ],
+            "includeBase": false,
+            "direct": false
+          },
+          "type": "attack",
+          "_id": "KZOIq1UCrDaTpheD",
+          "systemPath": "attack",
+          "baseAction": true,
+          "description": "",
+          "chatDisplay": false,
+          "originItem": {
+            "type": "itemCollection"
+          },
+          "actionType": "action",
+          "triggers": [],
+          "cost": [],
+          "uses": {
+            "value": null,
+            "max": null,
+            "recovery": null,
+            "consumeOnSuccess": false
+          },
+          "target": {
+            "type": "any",
+            "amount": null
+          },
+          "effects": [],
+          "save": {
+            "trait": null,
+            "difficulty": null,
+            "damageMod": "none"
+          },
+          "name": "9mm Service Pistol",
+          "img": "modules/daggerheart-extra-content/assets/modern/pistol.webp"
+        },
+        "actions": {
+          "i0r5dhGWwwfNE4g8": {
+            "type": "effect",
+            "_id": "i0r5dhGWwwfNE4g8",
+            "systemPath": "actions",
+            "baseAction": false,
+            "description": "",
+            "chatDisplay": true,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "actionType": "action",
+            "triggers": [],
+            "cost": [
+              {
+                "scalable": false,
+                "key": "stress",
+                "value": 1,
+                "itemId": null,
+                "step": null,
+                "consumeOnSuccess": false
+              }
+            ],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "effects": [],
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "name": "Mark a Stress",
+            "range": ""
+          }
+        },
+        "attribution": {},
+        "attached": [],
+        "equipped": true,
+        "secondary": false,
+        "weaponFeatures": [
+          {
+            "value": "quick",
+            "actionIds": [],
+            "effectIds": []
+          }
+        ],
+        "rules": {
+          "attack": {
+            "roll": {
+              "trait": null
+            }
+          }
+        }
+      },
+      "sort": 1000000,
+      "ownership": {
+        "default": 0,
+        "zWDd1mciIe4rp82O": 3,
+        "1XySCPpaFX8RnFhs": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.7.1",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "effects": [],
+      "_id": "DkOaSfIl1seDYQbH",
+      "folder": null,
+      "_key": "!actors.items!WdtTZytPZBaHmQpx.DkOaSfIl1seDYQbH"
+    },
+    {
+      "name": "Tactical Combat Blade",
+      "type": "weapon",
+      "img": "icons/weapons/daggers/dagger-straight-blue.webp",
+      "system": {
+        "description": "<p>A professional-grade, full-tang military knife forged from high-carbon stainless steel with a non-reflective matte finish. It features an ergonomic, slip-resistant grip and a partially serrated edge, designed for both lethal efficiency in close-quarters combat and rugged utility for cutting through dense materials or performing emergency field repairs. {{{250}}} {{{Melee}}}<br /><br /><strong>Tactical Tool:</strong> This blade is designed for more than just killing. You gain Advantage on Finesse rolls made to cut through tough materials (like paracord, thick vines, or seatbelts).</p>",
+        "actions": {},
+        "attached": [],
+        "tier": 1,
+        "equipped": true,
+        "secondary": true,
+        "burden": "oneHanded",
+        "weaponFeatures": [
+          {
+            "value": "tacticalTool",
+            "actionIds": [],
+            "effectIds": []
+          }
+        ],
+        "attack": {
+          "name": "Attack",
+          "img": "icons/skills/melee/blood-slash-foam-red.webp",
+          "_id": "ZSdAawliPNsoA7nP",
+          "baseAction": true,
+          "systemPath": "attack",
+          "type": "attack",
+          "range": "melee",
+          "target": {
+            "type": "any",
+            "amount": 1
+          },
+          "roll": {
+            "trait": "finesse",
+            "type": "attack",
+            "difficulty": null,
+            "bonus": null,
+            "advState": "neutral",
+            "diceRolling": {
+              "multiplier": "prof",
+              "flatMultiplier": 1,
+              "dice": "d6",
+              "compare": null,
+              "treshold": null
+            },
+            "useDefault": false
+          },
+          "damage": {
+            "parts": [
+              {
+                "value": {
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
+                  },
+                  "dice": "d10",
+                  "bonus": 3,
+                  "multiplier": "prof",
+                  "flatMultiplier": 1
+                },
+                "type": [
+                  "physical"
+                ],
+                "applyTo": "hitPoints",
+                "resultBased": false,
+                "valueAlt": {
+                  "multiplier": "prof",
+                  "flatMultiplier": 1,
+                  "dice": "d6",
+                  "bonus": null,
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
+                  }
+                },
+                "base": false
+              }
+            ],
+            "includeBase": false,
+            "direct": false
+          },
+          "description": "",
+          "chatDisplay": false,
+          "actionType": "action",
+          "cost": [],
+          "uses": {
+            "value": null,
+            "max": null,
+            "recovery": null,
+            "consumeOnSuccess": false
+          },
+          "effects": [],
+          "save": {
+            "trait": null,
+            "difficulty": null,
+            "damageMod": "none"
+          },
+          "originItem": {
+            "type": "itemCollection"
+          },
+          "triggers": []
+        },
+        "rules": {
+          "attack": {
+            "roll": {
+              "trait": null
+            }
+          }
+        },
+        "attribution": {
+          "source": "Daggerheart SRD",
+          "page": 45,
+          "artist": ""
+        }
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "1XySCPpaFX8RnFhs": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.7.1",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "effects": [],
+      "_id": "ODr5r4M38JlCHFPL",
+      "folder": null,
+      "_key": "!actors.items!WdtTZytPZBaHmQpx.ODr5r4M38JlCHFPL"
+    },
+    {
+      "name": "Dog Tags",
+      "type": "loot",
+      "img": "modules/daggerheart-extra-content/assets/classes/soldier/dog-tags.webp",
+      "system": {
+        "attribution": {},
+        "description": "<p>Two metal plates engraved with your name, blood type, and service number; one is noticeably dented from a previous engagement.</p>",
+        "quantity": 1,
+        "actions": {}
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "ex4Lb2ZDnUxamrLl": 3,
+        "1XySCPpaFX8RnFhs": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.7.1",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "effects": [],
+      "_id": "wQddfEXMpt3JCVp9",
+      "folder": null,
+      "_key": "!actors.items!WdtTZytPZBaHmQpx.wQddfEXMpt3JCVp9"
+    },
+    {
+      "name": "Basic Supplies",
+      "type": "loot",
+      "img": "icons/containers/bags/pack-leather-red.webp",
+      "system": {
+        "attribution": {},
+        "description": "<ol><li><p data-path-to-node=\"1,0,0\"><strong data-path-to-node=\"1,0,0\" data-index-in-node=\"0\">MRE (Meal, Ready-to-Eat):</strong> A self-contained, high-calorie individual field ration designed to provide a full meal for a soldier when traditional food service is unavailable.</p></li><li><p data-path-to-node=\"1,1,0\"><strong data-path-to-node=\"1,1,0\" data-index-in-node=\"0\">Entrenching Tool (E-Tool):</strong> A heavy-duty, collapsible shovel used for digging defensive fighting positions, clearing debris, or creating drainage around a campsite.</p></li><li><p data-path-to-node=\"1,2,0\"><strong data-path-to-node=\"1,2,0\" data-index-in-node=\"0\">Tactical Flashlight and Glowsticks:</strong> A dual-purpose lighting kit featuring a high-intensity flashlight for direct visibility and chemical light sticks for marking cleared areas or signaling in low-light environments.</p></li><li><p data-path-to-node=\"1,3,0\"><strong data-path-to-node=\"1,3,0\" data-index-in-node=\"0\">Multi-tool:</strong> A compact, folding device that combines several essential tools—such as pliers, wire cutters, knife blades, and screwdrivers—into a single pocket-sized unit for field repairs.</p></li><li><p data-path-to-node=\"1,4,0\"><strong data-path-to-node=\"1,4,0\" data-index-in-node=\"0\">Paracord (30 Meters):</strong> A 30-meters length of lightweight, high-strength nylon cord used for securing equipment, constructing shelters, or even being stripped for its inner threads to perform delicate repairs.</p></li><li><p data-path-to-node=\"1,5,0\"><strong data-path-to-node=\"1,5,0\" data-index-in-node=\"0\">Comms Headset:</strong> A radio-integrated earpiece and microphone system that allows for clear, hands-free voice communication with distant teammates over various frequencies.</p></li><li><p data-path-to-node=\"1,6,0\"><strong data-path-to-node=\"1,6,0\" data-index-in-node=\"0\">Hydration Bladder:</strong> A flexible, heavy-duty water reservoir worn in a backpack, featuring a long drinking tube that allows for constant hydration without having to stop or reach for a bottle.</p></li></ol>",
+        "quantity": 1,
+        "actions": {}
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "1XySCPpaFX8RnFhs": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.7.1",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "effects": [],
+      "_id": "VwIVA1moBDWSAbtY",
+      "folder": null,
+      "_key": "!actors.items!WdtTZytPZBaHmQpx.VwIVA1moBDWSAbtY"
+    },
+    {
+      "name": "Modafinil \"Go-Pill\"",
+      "type": "consumable",
+      "img": "modules/daggerheart-extra-content/assets/modern/CombatMedicalGear.webp",
+      "system": {
+        "attribution": {},
+        "description": "<p>Swallow the tablet to clear 2-6 Stress, but you cannot Clear Stress during your next Rest.</p><p>A military-grade wakefulness agent used to suppress the need for sleep and maintain peak cognitive alertness. {{{Combat Medical Gear}}} {{{10}}}</p>",
+        "quantity": 1,
+        "actions": {
+          "kpP445xTN4Wvuoja": {
+            "type": "healing",
+            "_id": "kpP445xTN4Wvuoja",
+            "systemPath": "actions",
+            "baseAction": false,
+            "description": "",
+            "chatDisplay": true,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "actionType": "action",
+            "triggers": [],
+            "cost": [
+              {
+                "scalable": false,
+                "key": "quantity",
+                "value": 1,
+                "itemId": "6pyXa9pU4plxMqLF",
+                "step": null,
+                "consumeOnSuccess": false
+              }
+            ],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "damage": {
+              "parts": [
+                {
+                  "value": {
+                    "custom": {
+                      "enabled": true,
+                      "formula": "{1d6, 2}kh"
+                    },
+                    "multiplier": "prof",
+                    "flatMultiplier": 1,
+                    "dice": "d6",
+                    "bonus": null
+                  },
+                  "applyTo": "stress",
+                  "base": false,
+                  "resultBased": false,
+                  "valueAlt": {
+                    "multiplier": "prof",
+                    "flatMultiplier": 1,
+                    "dice": "d6",
+                    "bonus": null,
+                    "custom": {
+                      "enabled": false,
+                      "formula": ""
+                    }
+                  },
+                  "type": []
+                }
+              ],
+              "includeBase": false,
+              "direct": false
+            },
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "effects": [],
+            "roll": {
+              "type": null,
+              "trait": null,
+              "difficulty": null,
+              "bonus": null,
+              "advState": "neutral",
+              "diceRolling": {
+                "multiplier": "prof",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "compare": null,
+                "treshold": null
+              },
+              "useDefault": false
+            },
+            "name": "Spend Item",
+            "range": ""
+          }
+        },
+        "consumeOnUse": true,
+        "destroyOnEmpty": true
+      },
+      "effects": [],
+      "folder": "4oKvyXK8dTyBNzks",
+      "sort": 100000,
+      "ownership": {
+        "default": 0,
+        "ex4Lb2ZDnUxamrLl": 3,
+        "1XySCPpaFX8RnFhs": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Item.gjbGGyhb51RMv3uf",
+        "duplicateSource": "Item.wEwt2SvsgQ9a4HG3",
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "daggerheart",
+        "systemVersion": "1.7.1",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "6pyXa9pU4plxMqLF",
+      "_key": "!actors.items!WdtTZytPZBaHmQpx.6pyXa9pU4plxMqLF"
+    }
+  ],
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "dh-tagteam": {
+      "tagTeamUsed": false
+    }
+  },
+  "_stats": {
+    "compendiumSource": "Actor.WdtTZytPZBaHmQpx",
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.363",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.1",
+    "createdTime": 1771968430592,
+    "modifiedTime": 1771968430592,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!actors!WdtTZytPZBaHmQpx"
+}

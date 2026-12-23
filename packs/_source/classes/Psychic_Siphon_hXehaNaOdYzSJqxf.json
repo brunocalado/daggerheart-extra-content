@@ -1,0 +1,71 @@
+{
+  "name": "Psychic Siphon",
+  "type": "feature",
+  "img": "modules/daggerheart-extra-content/assets/classes/psychic-logo.webp",
+  "system": {
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "description": "<p>When a spell you cast causes one or more adversaries to mark HP, you can spend 3 Hope to choose one of those adversaries. That adversary must mark a number of Stress equal to the number of HP they marked from the spell. You then clear Stress equal to the amount the adversary marked from this feature.</p>",
+    "resource": null,
+    "actions": {
+      "d4o1OWx3WKR6NF3J": {
+        "type": "effect",
+        "_id": "d4o1OWx3WKR6NF3J",
+        "systemPath": "actions",
+        "description": "",
+        "chatDisplay": true,
+        "actionType": "action",
+        "cost": [
+          {
+            "scalable": false,
+            "key": "hope",
+            "value": 3,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend 3 Hope",
+        "img": "modules/daggerheart-extra-content/assets/classes/psychic-logo.webp",
+        "range": ""
+      }
+    },
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "effects": [],
+  "folder": "56tlZYGhjZgBTjsS",
+  "ownership": {
+    "default": 0,
+    "OpE6IaYASaFYVfna": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1762953463691,
+    "modifiedTime": 1772710877844,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "hXehaNaOdYzSJqxf",
+  "sort": 300000,
+  "_key": "!items!hXehaNaOdYzSJqxf"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Encrypted Satellite Phone",
+  "type": "loot",
+  "system": {
+    "description": "<p>A rugged, military-grade handheld transceiver that connects directly to orbital satellites. It ensures communication in remote areas where cellular networks are unavailable and uses high-level encryption to prevent eavesdropping.</p><p>Range: Global (requires open sky). Autonomy: 48 hours of active use / 1 week standby.</p>",
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "quantity": 1,
+    "actions": {}
+  },
+  "img": "modules/daggerheart-extra-content/assets/modern/TechnologicalAssets.webp",
+  "folder": "mUGe2E91P0veUY4B",
+  "_id": "LI8WC0vC8R1Ezbo2",
+  "effects": [],
+  "sort": 150000,
+  "ownership": {
+    "default": 0,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 2400,
+      "header": "Technological Assets"
+    }
+  },
+  "_stats": {
+    "compendiumSource": "Item.LI8WC0vC8R1Ezbo2",
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1771859100490,
+    "modifiedTime": 1773426489588,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!LI8WC0vC8R1Ezbo2"
+}

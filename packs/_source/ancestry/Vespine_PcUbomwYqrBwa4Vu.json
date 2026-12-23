@@ -1,0 +1,44 @@
+{
+  "folder": null,
+  "name": "Vespine",
+  "type": "ancestry",
+  "img": "modules/daggerheart-extra-content/assets/ancestry/Vespine.webp",
+  "system": {
+    "description": "<p>Vespines are insectoid humanoids resembling wasps or bees, complete with chitinous armor, antennae, and sometimes a stinger. They live in highly organized hive societies, valuing community and efficiency above all else.</p><p></p>",
+    "features": [
+      {
+        "type": "primary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.BftyaULYxvJgxhZm"
+      },
+      {
+        "type": "secondary",
+        "item": "Compendium.daggerheart-extra-content.ancestry.Item.KcFr8peArddMdlf1"
+      }
+    ],
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.7.2",
+    "createdTime": 1758283924339,
+    "modifiedTime": 1772710896931,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_id": "PcUbomwYqrBwa4Vu",
+  "sort": 200000,
+  "_key": "!items!PcUbomwYqrBwa4Vu"
+}

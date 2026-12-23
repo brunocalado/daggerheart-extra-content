@@ -1,0 +1,141 @@
+{
+  "name": "Sawed-Off Shotgun",
+  "type": "weapon",
+  "system": {
+    "tier": 1,
+    "burden": "oneHanded",
+    "description": "<p><strong>Brutal: On a successful attack, you may roll an additional damage die and drop the lowest result.</strong></p><p>A modified shotgun with a shortened barrel, made for maximum devastation and portability at point-blank range. </p><p>Maximum Effective Range: This weapon is native to Very Close range. You may target enemies at Close range by taking Disadvantage on the Action Roll.</p>",
+    "attack": {
+      "range": "veryClose",
+      "roll": {
+        "trait": "strength",
+        "type": "attack",
+        "difficulty": null,
+        "bonus": null,
+        "advState": "neutral",
+        "diceRolling": {
+          "multiplier": "prof",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "compare": null,
+          "treshold": null
+        },
+        "useDefault": false
+      },
+      "damage": {
+        "parts": [
+          {
+            "type": [
+              "physical"
+            ],
+            "value": {
+              "multiplier": "prof",
+              "dice": "d12",
+              "flatMultiplier": 1,
+              "bonus": 8,
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              }
+            },
+            "applyTo": "hitPoints",
+            "resultBased": false,
+            "valueAlt": {
+              "multiplier": "prof",
+              "flatMultiplier": 1,
+              "dice": "d6",
+              "bonus": null,
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              }
+            },
+            "base": false
+          }
+        ],
+        "includeBase": false,
+        "direct": false
+      },
+      "type": "attack",
+      "_id": "Uks5dVdpzXp80RSQ",
+      "systemPath": "attack",
+      "baseAction": true,
+      "description": "",
+      "chatDisplay": false,
+      "originItem": {
+        "type": "itemCollection"
+      },
+      "actionType": "action",
+      "triggers": [],
+      "cost": [],
+      "uses": {
+        "value": null,
+        "max": null,
+        "recovery": null,
+        "consumeOnSuccess": false
+      },
+      "target": {
+        "type": "any",
+        "amount": null
+      },
+      "effects": [],
+      "save": {
+        "trait": null,
+        "difficulty": null,
+        "damageMod": "none"
+      },
+      "name": "Sawed-Off Shotgun",
+      "img": "modules/daggerheart-extra-content/assets/modern/shotgun.webp"
+    },
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    },
+    "actions": {},
+    "attached": [],
+    "equipped": false,
+    "secondary": false,
+    "weaponFeatures": [
+      {
+        "value": "brutal",
+        "actionIds": [],
+        "effectIds": []
+      }
+    ],
+    "rules": {
+      "attack": {
+        "roll": {
+          "trait": null
+        }
+      }
+    }
+  },
+  "img": "modules/daggerheart-extra-content/assets/modern/shotgun.webp",
+  "folder": "gnUqmF5Gz5R4IpgL",
+  "_id": "pF7v75CM9eh13urw",
+  "effects": [],
+  "sort": 900000,
+  "ownership": {
+    "default": 0,
+    "zWDd1mciIe4rp82O": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 800,
+      "header": "Firearms"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1770058136851,
+    "modifiedTime": 1773426490284,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!pF7v75CM9eh13urw"
+}

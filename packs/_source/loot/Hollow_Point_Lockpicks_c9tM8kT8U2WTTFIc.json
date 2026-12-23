@@ -1,0 +1,80 @@
+{
+  "folder": "mkto9iJajEmr9ZeV",
+  "name": "Hollow-Point Lockpicks",
+  "type": "loot",
+  "_id": "c9tM8kT8U2WTTFIc",
+  "img": "icons/tools/hand/lockpicks-steel-grey.webp",
+  "system": {
+    "description": "<p>Description: This set of lockpicks, forged from a shimmering, non-euclidean alloy, seems to hum with a subtle magical resonance. The picks themselves are not enchanted, but their unique molecular structure allows them to interact with and disrupt magical wards and mechanisms as though they were mundane. Each pick feels unnaturally light and precise in your hand.</p><p>You must have: @UUID[Compendium.daggerheart.domains.Item.HdgZUfWd7Hyj7nBW]{Pick and Pull}</p><p>Feature: You may use your Pick and Pull ability on magical locks and traps by marking 1 Stress.</p><p><br /> </p>",
+    "quantity": 1,
+    "actions": {
+      "NdOf7Y09A5gjSSby": {
+        "type": "effect",
+        "_id": "NdOf7Y09A5gjSSby",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "stress",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Mark 1 Stress",
+        "range": ""
+      }
+    },
+    "attribution": {
+      "source": "Extra Content Module",
+      "page": null,
+      "artist": ""
+    }
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "YUtlcC1DVzkirPaJ": 3,
+    "1XySCPpaFX8RnFhs": 3
+  },
+  "flags": {
+    "daggerheart-store": {
+      "price": 90,
+      "tier": 2,
+      "header": "Domain Loot"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.9.1",
+    "createdTime": 1772827700238,
+    "modifiedTime": 1773599759639,
+    "lastModifiedBy": "1XySCPpaFX8RnFhs"
+  },
+  "_key": "!items!c9tM8kT8U2WTTFIc"
+}
