@@ -78,20 +78,26 @@
         "areas": []
       },
       "QpI0crO9Jf5lvmpC": {
-        "type": "damage",
+        "type": "effect",
         "_id": "QpI0crO9Jf5lvmpC",
         "systemPath": "actions",
-        "description": "",
+        "baseAction": false,
+        "description": "<p>Deal an extra 1d12 damage with the spell.</p><p>Remove the effect after the damage roll.</p>",
         "chatDisplay": true,
-        "actionType": "reaction",
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "areas": [],
         "cost": [
           {
-            "scalable": false,
             "key": "stress",
             "value": 1,
-            "itemId": null,
+            "scalable": false,
             "step": null,
             "consumeOnSuccess": false,
+            "itemId": null,
             "isTag": false
           }
         ],
@@ -101,46 +107,19 @@
           "recovery": null,
           "consumeOnSuccess": false
         },
-        "damage": {
-          "main": {
-            "value": {
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              },
-              "multiplier": "flat",
-              "flatMultiplier": 1,
-              "dice": "d12",
-              "bonus": null
-            },
-            "applyTo": "hitPoints",
-            "type": [
-              "magical"
-            ],
-            "base": false,
-            "resultBased": false,
-            "valueAlt": null,
-            "includeBase": false,
-            "direct": false,
-            "itemId": null,
-            "fullRestore": false
-          },
-          "resources": {}
-        },
+        "effects": [
+          {
+            "_id": "euy3l7xzAnw1kHAr",
+            "onSave": false
+          }
+        ],
         "target": {
-          "type": "any",
+          "type": "self",
           "amount": null
         },
-        "effects": [],
+        "range": "self",
         "name": "Focus the Pain",
-        "img": "modules/daggerheart-extra-content/assets/classes/psychic-maelstrom.webp",
-        "range": "",
-        "baseAction": false,
-        "originItem": {
-          "type": "itemCollection"
-        },
-        "triggers": [],
-        "areas": []
+        "img": "modules/daggerheart-extra-content/assets/classes/psychic-maelstrom.webp"
       }
     },
     "gmNotes": "",
@@ -150,7 +129,68 @@
     "pools": [],
     "variables": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Focus the Pain",
+      "img": "modules/daggerheart-extra-content/assets/classes/psychic-maelstrom.webp",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "description": "<p>Deal an extra 1d12 damage with the spell.</p>",
+      "system": {
+        "conditionals": [],
+        "changes": [
+          {
+            "type": "bonus",
+            "phase": "initial",
+            "priority": 20,
+            "affects": "damage",
+            "damageType": null,
+            "value": {
+              "multiplier": "flat",
+              "flatMultiplier": "1",
+              "dice": "d12",
+              "bonus": "0"
+            },
+            "identifier": null
+          }
+        ],
+        "duration": {
+          "description": ""
+        },
+        "rangeDependence": null,
+        "stacking": null,
+        "targetDispositions": []
+      },
+      "_id": "euy3l7xzAnw1kHAr",
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "daggerheart",
+        "systemVersion": "2.14.1",
+        "createdTime": 1798037124836,
+        "modifiedTime": 1798037124836,
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!15vvzLlkZSwIAsUe.euy3l7xzAnw1kHAr"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0,
@@ -165,7 +205,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1763128800086,
-    "modifiedTime": 1798035681150,
+    "modifiedTime": 1798037125030,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!15vvzLlkZSwIAsUe"

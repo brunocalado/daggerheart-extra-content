@@ -9,17 +9,23 @@
     "resource": null,
     "actions": {
       "trG8kJfYwNmUAVwH": {
-        "type": "damage",
+        "type": "effect",
         "_id": "trG8kJfYwNmUAVwH",
         "systemPath": "actions",
-        "description": "",
+        "baseAction": false,
+        "description": "<p>Deal an extra d8 damage per tier with the spell.</p><p>Remove the effect after the damage roll.</p>",
         "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
         "actionType": "action",
+        "triggers": [],
+        "areas": [],
         "cost": [
           {
-            "scalable": false,
             "key": "stress",
             "value": 1,
+            "scalable": false,
             "step": null,
             "consumeOnSuccess": false,
             "itemId": null,
@@ -32,46 +38,19 @@
           "recovery": null,
           "consumeOnSuccess": false
         },
-        "damage": {
-          "main": {
-            "value": {
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              },
-              "multiplier": "tier",
-              "dice": "d8",
-              "bonus": null,
-              "flatMultiplier": 1
-            },
-            "applyTo": "hitPoints",
-            "type": [
-              "physical"
-            ],
-            "base": false,
-            "resultBased": false,
-            "valueAlt": null,
-            "includeBase": false,
-            "direct": false,
-            "itemId": null,
-            "fullRestore": false
-          },
-          "resources": {}
-        },
+        "effects": [
+          {
+            "_id": "ZPojnGI1iSk8dNg0",
+            "onSave": false
+          }
+        ],
         "target": {
-          "type": "any",
+          "type": "self",
           "amount": null
         },
-        "effects": [],
-        "name": "Spellstrike",
-        "img": "modules/daggerheart-extra-content/assets/classes/magus-logo.webp",
-        "range": "",
-        "baseAction": false,
-        "originItem": {
-          "type": "itemCollection"
-        },
-        "triggers": [],
-        "areas": []
+        "range": "self",
+        "name": "Mark a Stress",
+        "img": "modules/daggerheart-extra-content/assets/classes/magus-logo.webp"
       }
     },
     "attribution": {
@@ -99,11 +78,18 @@
         "rangeDependence": null,
         "changes": [
           {
-            "key": "system.bonuses.damage.dice",
-            "value": "@tierd8",
-            "priority": null,
-            "type": "add",
-            "phase": "initial"
+            "type": "bonus",
+            "phase": "initial",
+            "priority": 20,
+            "affects": "damage",
+            "damageType": null,
+            "value": {
+              "multiplier": "tier",
+              "flatMultiplier": "1",
+              "dice": "d8",
+              "bonus": "0"
+            },
+            "identifier": null
           }
         ],
         "conditionals": [],
@@ -113,14 +99,14 @@
         "stacking": null,
         "targetDispositions": []
       },
-      "disabled": true,
+      "disabled": false,
       "duration": {
         "value": null,
         "units": "seconds",
         "expiry": null,
         "expired": false
       },
-      "description": "",
+      "description": "<p>Deal an extra d8 damage per tier with the spell.</p>",
       "tint": "#ffffff",
       "statuses": [],
       "sort": 0,
@@ -133,7 +119,7 @@
         "systemId": "daggerheart",
         "systemVersion": "2.14.1",
         "createdTime": 1762807672005,
-        "modifiedTime": 1798035679636,
+        "modifiedTime": 1798037124338,
         "lastModifiedBy": "hf70GuynyltazAFd"
       },
       "start": null,
@@ -156,7 +142,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1762776638752,
-    "modifiedTime": 1798035678855,
+    "modifiedTime": 1798037124546,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!xGemeGMXhosaM22K"

@@ -9,12 +9,18 @@
     "resource": null,
     "actions": {
       "bgcnBwKYbRPHlOUh": {
-        "type": "damage",
+        "type": "effect",
         "_id": "bgcnBwKYbRPHlOUh",
         "systemPath": "actions",
-        "description": "",
+        "baseAction": false,
+        "description": "<p>Deal an extra 1d8 physical damage on a successful melee weapon attack.</p><p>Remove the effect after the damage roll.</p>",
         "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
         "actionType": "action",
+        "triggers": [],
+        "areas": [],
         "cost": [
           {
             "key": "hope",
@@ -32,46 +38,19 @@
           "recovery": null,
           "consumeOnSuccess": false
         },
-        "damage": {
-          "main": {
-            "value": {
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              },
-              "multiplier": "flat",
-              "flatMultiplier": 1,
-              "dice": "d8",
-              "bonus": null
-            },
-            "applyTo": "hitPoints",
-            "type": [
-              "physical"
-            ],
-            "base": false,
-            "resultBased": false,
-            "valueAlt": null,
-            "includeBase": false,
-            "direct": false,
-            "itemId": null,
-            "fullRestore": false
-          },
-          "resources": {}
-        },
+        "effects": [
+          {
+            "_id": "9d1JdHn1n5oE6zxv",
+            "onSave": false
+          }
+        ],
         "target": {
-          "type": "any",
+          "type": "self",
           "amount": null
         },
-        "effects": [],
-        "name": "Damage",
-        "img": "icons/creatures/mammals/spirit-deer-herd-blue.webp",
-        "range": "",
-        "baseAction": false,
-        "originItem": {
-          "type": "itemCollection"
-        },
-        "triggers": [],
-        "areas": []
+        "range": "self",
+        "name": "Spend a Hope",
+        "img": "icons/creatures/mammals/spirit-deer-herd-blue.webp"
       }
     },
     "attribution": {
@@ -87,7 +66,68 @@
     "pools": [],
     "variables": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Hooved Charge",
+      "img": "icons/creatures/mammals/spirit-deer-herd-blue.webp",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "description": "<p>Deal an extra 1d8 physical damage on a successful melee weapon attack.</p>",
+      "system": {
+        "conditionals": [],
+        "changes": [
+          {
+            "type": "bonus",
+            "phase": "initial",
+            "priority": 20,
+            "affects": "damage",
+            "damageType": "physical",
+            "value": {
+              "multiplier": "flat",
+              "flatMultiplier": "1",
+              "dice": "d8",
+              "bonus": "0"
+            },
+            "identifier": null
+          }
+        ],
+        "duration": {
+          "description": ""
+        },
+        "rangeDependence": null,
+        "stacking": null,
+        "targetDispositions": []
+      },
+      "_id": "9d1JdHn1n5oE6zxv",
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "daggerheart",
+        "systemVersion": "2.14.1",
+        "createdTime": 1798037123798,
+        "modifiedTime": 1798037123798,
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!tqFNjj9e4AvBb9YM.9d1JdHn1n5oE6zxv"
+    }
+  ],
   "sort": 2800000,
   "ownership": {
     "default": 0,
@@ -102,7 +142,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1758234176999,
-    "modifiedTime": 1798035675705,
+    "modifiedTime": 1798037124086,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!tqFNjj9e4AvBb9YM"

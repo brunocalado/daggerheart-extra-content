@@ -82,18 +82,24 @@
         "rangeDependence": null,
         "changes": [
           {
-            "key": "system.bonuses.damage.bonus",
-            "value": "@system.levelData.level.current",
-            "priority": null,
-            "type": "add",
-            "phase": "initial"
+            "type": "bonus",
+            "phase": "initial",
+            "priority": 20,
+            "affects": "damage",
+            "damageType": null,
+            "value": {
+              "multiplier": "flat",
+              "flatMultiplier": "0",
+              "dice": "d6",
+              "bonus": "@system.levelData.level.current"
+            },
+            "identifier": null
           }
         ],
         "conditionals": [
           {
-            "type": "damageType",
-            "damageType": "physical",
-            "role": "origin"
+            "type": "duality",
+            "dualityType": "hope"
           }
         ],
         "duration": {
@@ -111,7 +117,7 @@
         "expiry": null,
         "expired": false
       },
-      "description": "<p>You ignore burden when equipping weapons. When you deal physical damage, you gain a bonus to your damage roll equal to your level.</p>",
+      "description": "<p>On a roll with Hope, deal additional damage equal to your level.</p>",
       "origin": null,
       "tint": "#ffffff",
       "transfer": true,
@@ -126,7 +132,7 @@
         "systemId": "daggerheart",
         "systemVersion": "2.14.1",
         "createdTime": 1762781395039,
-        "modifiedTime": 1798035679395,
+        "modifiedTime": 1798037127084,
         "lastModifiedBy": "hf70GuynyltazAFd"
       },
       "start": null,

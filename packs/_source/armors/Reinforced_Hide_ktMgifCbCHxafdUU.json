@@ -37,9 +37,8 @@
         "changes": [
           {
             "key": "system.bonuses.roll.bonus",
-            "value": "+1",
-            "priority": null,
             "type": "add",
+            "value": 1,
             "phase": "initial"
           }
         ],
@@ -49,7 +48,9 @@
             "actionTypes": [
               "reaction"
             ],
-            "traits": []
+            "traits": [
+              "strength"
+            ]
           }
         ],
         "duration": {
@@ -83,7 +84,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035666686,
-        "modifiedTime": 1798035666686
+        "modifiedTime": 1798037126757
       },
       "start": null,
       "showIcon": 1,

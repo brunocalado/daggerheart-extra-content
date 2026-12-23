@@ -26,9 +26,8 @@
         "changes": [
           {
             "key": "system.bonuses.roll.bonus",
-            "value": "+1",
-            "priority": null,
             "type": "add",
+            "value": 1,
             "phase": "initial"
           }
         ],
@@ -38,7 +37,9 @@
             "actionTypes": [
               "reaction"
             ],
-            "traits": []
+            "traits": [
+              "agility"
+            ]
           }
         ],
         "duration": {
@@ -49,7 +50,7 @@
       },
       "_id": "HWyrYBU788cTS94N",
       "img": "icons/equipment/finger/ring-band-engraved-scrolls-silver.webp",
-      "disabled": true,
+      "disabled": false,
       "duration": {
         "value": null,
         "units": "seconds",
@@ -72,7 +73,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035669659,
-        "modifiedTime": 1798035669659
+        "modifiedTime": 1798037126647
       },
       "start": null,
       "showIcon": 1,

@@ -4,8 +4,11 @@
 - [Breaking][Changed] Sawed-Off Shotgun now uses the system's Powerful, and Anti-Materiel Rifle and Modern PDW use the new Armor-Piercing. Use the refresh button on the sheet to update copies already in your world.
 - [Added] Attribution on every item and adversary, and a "Modern" campaign frame to filter modern items.
 - [Added] Rapid Fire, Snap Shot, Fire-and-Forget, Suppressive Fire, Staggering, Stun and Patient Hunter now spend their cost, apply their conditions or offer their bonus.
+- [Added] Gritstone Charm and Ring of Swift Reflexes apply on their own when their condition is met; Reinforced Hide and Dance of Storms are offered in the roll.
+- [Added] Actions for the Hope cost of Flow and Nothing Shakes Me.
 - [Changed] The code license is now GPLv3 instead of MIT.
 - [Changed] M26 Taser, Pepper Spray, M32 Grenade Launcher and RPG-7 have Stun and Splash as features.
+- [Changed] Stone Wings, Hooved Charge, Potent Stinger, Spellstrike, Focus the Pain and Maelstrom's Fury add their dice to the attack's damage roll instead of rolling separate damage.
 - [Fixed] Full damage of Legendary Pistol (Devastation Shot), Legendary Scythe (Mortal Edge), Gargoyle (Ambush) and Dissonant Resonance (Psychic Backlash). Use the refresh button on the sheet to update copies already in your world.
 - [Fixed] The Quaggoth Pack shows and uses its own horde damage (1d4+1) and size.
 - [Fixed] Links in the Scar house rules.

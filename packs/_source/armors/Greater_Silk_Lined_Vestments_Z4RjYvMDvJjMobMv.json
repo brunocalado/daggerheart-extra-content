@@ -38,13 +38,18 @@
           "recovery": null,
           "consumeOnSuccess": false
         },
-        "effects": [],
+        "effects": [
+          {
+            "_id": "kb27V6DsdI22Hx8n",
+            "onSave": false
+          }
+        ],
         "target": {
-          "type": "any",
+          "type": "self",
           "amount": null
         },
         "name": "Spend a Hope",
-        "range": "",
+        "range": "self",
         "areas": []
       }
     },
@@ -136,14 +141,15 @@
         ],
         "conditionals": [],
         "duration": {
-          "description": ""
+          "description": "",
+          "type": "scene"
         },
         "stacking": null,
         "targetDispositions": []
       },
       "_id": "kb27V6DsdI22Hx8n",
       "img": "icons/equipment/chest/breastplate-banded-leather-purple.webp",
-      "disabled": true,
+      "disabled": false,
       "duration": {
         "value": null,
         "units": "seconds",
@@ -153,7 +159,7 @@
       "description": "<p><span style=\"box-sizing:border-box;margin:0px 0px 0.5rem;scrollbar-width:thin;scrollbar-color:rgb(93, 20, 43) rgba(0, 0, 0, 0);font-family:Inter, sans-serif, sans-serif;color:rgb(239, 230, 216);font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.565);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"><strong style=\"box-sizing:border-box;scrollbar-width:thin;scrollbar-color:rgb(93, 20, 43) rgba(0, 0, 0, 0)\">Flow: You have +1 Evasion. At the start of a combat scene, you may spend 1 Hope to increase this bonus to +2 for the rest of the scene.</strong></span></p>",
       "origin": null,
       "tint": "#ffffff",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "flags": {},
@@ -166,7 +172,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035666642,
-        "modifiedTime": 1798036261313
+        "modifiedTime": 1798037127730
       },
       "start": null,
       "showIcon": 1,
@@ -193,7 +199,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1772827690122,
-    "modifiedTime": 1798035664760,
+    "modifiedTime": 1798037127858,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "Z4RjYvMDvJjMobMv",

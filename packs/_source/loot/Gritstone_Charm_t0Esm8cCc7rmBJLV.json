@@ -25,11 +25,18 @@
         "rangeDependence": null,
         "changes": [
           {
-            "key": "system.bonuses.damage.bonus",
-            "value": "+2",
-            "priority": null,
-            "type": "add",
-            "phase": "initial"
+            "type": "bonus",
+            "phase": "initial",
+            "priority": 20,
+            "affects": "damage",
+            "damageType": null,
+            "value": {
+              "multiplier": "flat",
+              "flatMultiplier": "0",
+              "dice": "d6",
+              "bonus": "2"
+            },
+            "identifier": null
           }
         ],
         "conditionals": [
@@ -37,6 +44,12 @@
             "type": "damageType",
             "damageType": "physical",
             "role": "origin"
+          },
+          {
+            "type": "dataCompare",
+            "key": "system.resources.hitPoints.value",
+            "comparator": "greaterEquals",
+            "value": "@system.resources.hitPoints.max / 2"
           }
         ],
         "duration": {
@@ -47,7 +60,7 @@
       },
       "_id": "x2gKUS0GYcMGovVP",
       "img": "icons/equipment/neck/necklace-simple-bone-skull.webp",
-      "disabled": true,
+      "disabled": false,
       "duration": {
         "value": null,
         "units": "seconds",
@@ -70,7 +83,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035669689,
-        "modifiedTime": 1798035669689
+        "modifiedTime": 1798037126322
       },
       "start": null,
       "showIcon": 1,

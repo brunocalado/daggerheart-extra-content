@@ -9,7 +9,52 @@
     },
     "description": "<p>You gain +1 permanently to your Evasion. Additionally, when you are Vulnerable, you may spend 1 Hope to immediately clear the condition and gain +2 to your next roll.</p><p></p>",
     "resource": null,
-    "actions": {},
+    "actions": {
+      "MEDYQwFfdivzfO4B": {
+        "type": "effect",
+        "_id": "MEDYQwFfdivzfO4B",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "<p>Clear Vulnerable and gain +2 to your next roll.</p><p>Remove the effect after that roll.</p>",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "areas": [],
+        "cost": [
+          {
+            "key": "hope",
+            "value": 1,
+            "scalable": false,
+            "step": null,
+            "consumeOnSuccess": false,
+            "itemId": null,
+            "isTag": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [
+          {
+            "_id": "9RiFzvRB7QR9sjrC",
+            "onSave": false
+          }
+        ],
+        "target": {
+          "type": "self",
+          "amount": null
+        },
+        "range": "self",
+        "name": "Spend a Hope",
+        "img": "icons/skills/social/intimidation-impressing.webp"
+      }
+    },
     "featureForm": "passive",
     "gmNotes": "",
     "granter": null,
@@ -69,6 +114,58 @@
         "exportSource": null
       },
       "_key": "!items.effects!XAYgHiS3iJ0ZO5eA.dEROzm7i1JKxg3oG"
+    },
+    {
+      "name": "Nothing Shakes Me (next roll)",
+      "img": "icons/skills/social/intimidation-impressing.webp",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "description": "<p>+2 to your next roll.</p>",
+      "system": {
+        "changes": [
+          {
+            "key": "system.bonuses.roll.bonus",
+            "type": "add",
+            "value": 2,
+            "phase": "initial"
+          }
+        ],
+        "conditionals": [],
+        "duration": {
+          "description": ""
+        },
+        "rangeDependence": null,
+        "stacking": null,
+        "targetDispositions": []
+      },
+      "_id": "9RiFzvRB7QR9sjrC",
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "daggerheart",
+        "systemVersion": "2.14.1",
+        "createdTime": 1798037128015,
+        "modifiedTime": 1798037128015,
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!XAYgHiS3iJ0ZO5eA.9RiFzvRB7QR9sjrC"
     }
   ],
   "folder": "2F9mVWME7eIIP41a",
@@ -85,7 +182,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1777318152937,
-    "modifiedTime": 1798036441215,
+    "modifiedTime": 1798037128075,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "XAYgHiS3iJ0ZO5eA",

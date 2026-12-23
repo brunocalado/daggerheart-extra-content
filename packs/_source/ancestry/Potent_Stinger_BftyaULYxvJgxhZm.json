@@ -7,12 +7,18 @@
     "resource": null,
     "actions": {
       "CrjncYG26H0YNYlg": {
-        "type": "damage",
+        "type": "effect",
         "_id": "CrjncYG26H0YNYlg",
         "systemPath": "actions",
-        "description": "",
+        "baseAction": false,
+        "description": "<p>Deal an extra 2d6 physical damage on a successful attack against a target within Melee range.</p><p>Remove the effect after the damage roll.</p>",
         "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
         "actionType": "action",
+        "triggers": [],
+        "areas": [],
         "cost": [],
         "uses": {
           "value": 0,
@@ -20,46 +26,53 @@
           "recovery": "longRest",
           "consumeOnSuccess": false
         },
-        "damage": {
-          "main": {
-            "value": {
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              },
-              "multiplier": "flat",
-              "flatMultiplier": 2,
-              "dice": "d6",
-              "bonus": null
-            },
-            "applyTo": "hitPoints",
-            "type": [
-              "physical"
-            ],
-            "base": false,
-            "resultBased": false,
-            "valueAlt": null,
-            "includeBase": false,
-            "direct": false,
-            "itemId": null,
-            "fullRestore": false
-          },
-          "resources": {}
+        "effects": [
+          {
+            "_id": "lahzb71sqhdWVRbn",
+            "onSave": false
+          }
+        ],
+        "target": {
+          "type": "self",
+          "amount": null
         },
+        "range": "self",
+        "name": "Leave the Stinger",
+        "img": "icons/creatures/invertebrates/wasp-swarm-attack.webp"
+      },
+      "rSSKl8dadc5eWbSF": {
+        "type": "effect",
+        "_id": "rSSKl8dadc5eWbSF",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "<p>The target becomes temporarily Poisoned and Vulnerable.</p>",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "areas": [],
+        "cost": [],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [
+          {
+            "_id": "PICEJZptsck1LEHX",
+            "onSave": false
+          }
+        ],
         "target": {
           "type": "any",
           "amount": null
         },
-        "effects": [],
-        "name": "Damage",
-        "img": "icons/creatures/invertebrates/wasp-swarm-attack.webp",
         "range": "",
-        "baseAction": false,
-        "originItem": {
-          "type": "itemCollection"
-        },
-        "triggers": [],
-        "areas": []
+        "name": "Poisoned",
+        "img": "icons/skills/toxins/symbol-poison-drop-skull-green.webp"
       }
     },
     "attribution": {
@@ -75,7 +88,115 @@
     "pools": [],
     "variables": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Potent Stinger",
+      "img": "icons/creatures/invertebrates/wasp-swarm-attack.webp",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "description": "<p>Deal an extra 2d6 physical damage on a successful attack against a target within Melee range.</p>",
+      "system": {
+        "conditionals": [],
+        "changes": [
+          {
+            "type": "bonus",
+            "phase": "initial",
+            "priority": 20,
+            "affects": "damage",
+            "damageType": "physical",
+            "value": {
+              "multiplier": "flat",
+              "flatMultiplier": "2",
+              "dice": "d6",
+              "bonus": "0"
+            },
+            "identifier": null
+          }
+        ],
+        "duration": {
+          "description": ""
+        },
+        "rangeDependence": null,
+        "stacking": null,
+        "targetDispositions": []
+      },
+      "_id": "lahzb71sqhdWVRbn",
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "daggerheart",
+        "systemVersion": "2.14.1",
+        "createdTime": 1798037125678,
+        "modifiedTime": 1798037125678,
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!BftyaULYxvJgxhZm.lahzb71sqhdWVRbn"
+    },
+    {
+      "name": "Poisoned (Potent Stinger)",
+      "img": "icons/skills/toxins/symbol-poison-drop-skull-green.webp",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "statuses": [
+        "vulnerable"
+      ],
+      "description": "<p>While Poisoned by the stinger, the target is also Vulnerable.</p>",
+      "_id": "PICEJZptsck1LEHX",
+      "system": {
+        "conditionals": [],
+        "changes": [],
+        "duration": {
+          "description": ""
+        },
+        "rangeDependence": null,
+        "stacking": null,
+        "targetDispositions": []
+      },
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "origin": null,
+      "tint": "#ffffff",
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "daggerheart",
+        "systemVersion": "2.14.1",
+        "createdTime": 1798037125982,
+        "modifiedTime": 1798037125982,
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!BftyaULYxvJgxhZm.PICEJZptsck1LEHX"
+    }
+  ],
   "folder": "DqGfWyZ6bkVLOqcw",
   "ownership": {
     "default": 0,
@@ -90,7 +211,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1758284095673,
-    "modifiedTime": 1798035675686,
+    "modifiedTime": 1798037126139,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "BftyaULYxvJgxhZm",

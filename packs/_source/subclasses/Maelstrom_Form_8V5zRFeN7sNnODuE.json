@@ -54,20 +54,26 @@
         "areas": []
       },
       "a2LYh4DJJ5YE3ptT": {
-        "type": "damage",
+        "type": "effect",
         "_id": "a2LYh4DJJ5YE3ptT",
         "systemPath": "actions",
-        "description": "",
+        "baseAction": false,
+        "description": "<p>Deal an extra 1d12 magic damage with the spell.</p><p>Remove the effect after the damage roll.</p>",
         "chatDisplay": true,
-        "actionType": "reaction",
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "areas": [],
         "cost": [
           {
-            "scalable": false,
             "key": "stress",
             "value": 1,
-            "itemId": null,
+            "scalable": false,
             "step": null,
             "consumeOnSuccess": false,
+            "itemId": null,
             "isTag": false
           }
         ],
@@ -77,46 +83,19 @@
           "recovery": null,
           "consumeOnSuccess": false
         },
-        "damage": {
-          "main": {
-            "value": {
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              },
-              "multiplier": "flat",
-              "flatMultiplier": 1,
-              "dice": "d12",
-              "bonus": null
-            },
-            "applyTo": "hitPoints",
-            "type": [
-              "magical"
-            ],
-            "base": false,
-            "resultBased": false,
-            "valueAlt": null,
-            "includeBase": false,
-            "direct": false,
-            "itemId": null,
-            "fullRestore": false
-          },
-          "resources": {}
-        },
+        "effects": [
+          {
+            "_id": "aaRZMUoae3r5KvrR",
+            "onSave": false
+          }
+        ],
         "target": {
-          "type": "any",
+          "type": "self",
           "amount": null
         },
-        "effects": [],
+        "range": "self",
         "name": "Maelstrom's Fury",
-        "img": "modules/daggerheart-extra-content/assets/classes/psychic-maelstrom.webp",
-        "range": "",
-        "baseAction": false,
-        "originItem": {
-          "type": "itemCollection"
-        },
-        "triggers": [],
-        "areas": []
+        "img": "modules/daggerheart-extra-content/assets/classes/psychic-maelstrom.webp"
       },
       "EF070quYyGXNzyiQ": {
         "type": "effect",
@@ -165,7 +144,68 @@
     "pools": [],
     "variables": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Maelstrom's Fury",
+      "img": "modules/daggerheart-extra-content/assets/classes/psychic-maelstrom.webp",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "description": "<p>Deal an extra 1d12 magic damage with the spell.</p>",
+      "system": {
+        "conditionals": [],
+        "changes": [
+          {
+            "type": "bonus",
+            "phase": "initial",
+            "priority": 20,
+            "affects": "damage",
+            "damageType": "magical",
+            "value": {
+              "multiplier": "flat",
+              "flatMultiplier": "1",
+              "dice": "d12",
+              "bonus": "0"
+            },
+            "identifier": null
+          }
+        ],
+        "duration": {
+          "description": ""
+        },
+        "rangeDependence": null,
+        "stacking": null,
+        "targetDispositions": []
+      },
+      "_id": "aaRZMUoae3r5KvrR",
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "daggerheart",
+        "systemVersion": "2.14.1",
+        "createdTime": 1798037125362,
+        "modifiedTime": 1798037125362,
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!8V5zRFeN7sNnODuE.aaRZMUoae3r5KvrR"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0,
@@ -180,7 +220,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1763131624951,
-    "modifiedTime": 1798035681155,
+    "modifiedTime": 1798037125498,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!8V5zRFeN7sNnODuE"
