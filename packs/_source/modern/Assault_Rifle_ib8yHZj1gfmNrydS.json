@@ -4,7 +4,7 @@
   "system": {
     "tier": 1,
     "burden": "twoHanded",
-    "description": "<p><strong>Reliable: Gain a +1 bonus to attack rolls.</strong></p><p>A versatile rifle capable of sustained fire, used by modern infantry worldwide for its balance of power and range. </p><p>Maximum Effective Range: This weapon’s optimal range is Far. You may target enemies at Very Far range, but the Action Roll is made with Disadvantage.</p>",
+    "description": "<p>A versatile rifle capable of sustained fire, used by modern infantry worldwide for its balance of power and range. </p><p>Maximum Effective Range: This weapon’s optimal range is Far. You may target enemies at Very Far range, but the Action Roll is made with Disadvantage.</p>",
     "attack": {
       "range": "far",
       "roll": {
@@ -109,9 +109,10 @@
     "itemFeatures": {
       "reliable": {
         "value": "reliable",
-        "actionIds": [],
-        "effectIds": [],
-        "config": {}
+        "effectIds": [
+          "BqEzrc6O5rruQDNJ"
+        ],
+        "actionIds": []
       }
     },
     "gmNotes": "",
@@ -121,7 +122,72 @@
   "img": "modules/daggerheart-extra-content/assets/modern/rifle.webp",
   "folder": "gnUqmF5Gz5R4IpgL",
   "_id": "ib8yHZj1gfmNrydS",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Reliable",
+      "description": "+1 to attack rolls",
+      "img": "icons/skills/melee/strike-sword-slashing-red.webp",
+      "system": {
+        "conditionals": [
+          {
+            "type": "weaponRestriction",
+            "weaponType": "sameWeapon"
+          },
+          {
+            "type": "actionType",
+            "actionTypes": [
+              "attack"
+            ],
+            "traits": []
+          }
+        ],
+        "changes": [
+          {
+            "key": "system.bonuses.roll.bonus",
+            "type": "add",
+            "value": 1,
+            "phase": "initial"
+          }
+        ],
+        "duration": {
+          "description": ""
+        },
+        "rangeDependence": null,
+        "stacking": null,
+        "targetDispositions": []
+      },
+      "_id": "BqEzrc6O5rruQDNJ",
+      "type": "base",
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "daggerheart",
+        "systemVersion": "2.14.1",
+        "createdTime": 1798036888127,
+        "modifiedTime": 1798036888127,
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!ib8yHZj1gfmNrydS.BqEzrc6O5rruQDNJ"
+    }
+  ],
   "sort": 800000,
   "ownership": {
     "default": 0,
@@ -141,7 +207,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1770058136851,
-    "modifiedTime": 1798036436404,
+    "modifiedTime": 1798036888606,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!ib8yHZj1gfmNrydS"

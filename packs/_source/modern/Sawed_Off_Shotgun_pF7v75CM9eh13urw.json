@@ -4,7 +4,7 @@
   "system": {
     "tier": 1,
     "burden": "oneHanded",
-    "description": "<p><strong>Brutal: On a successful attack, you may roll an additional damage die and drop the lowest result.</strong></p><p>A modified shotgun with a shortened barrel, made for maximum devastation and portability at point-blank range. </p><p>Maximum Effective Range: This weapon is native to Very Close range. You may target enemies at Close range by taking Disadvantage on the Action Roll.</p>",
+    "description": "<p>A modified shotgun with a shortened barrel, made for maximum devastation and portability at point-blank range. </p><p>Maximum Effective Range: This weapon is native to Very Close range. You may target enemies at Close range by taking Disadvantage on the Action Roll.</p>",
     "attack": {
       "range": "veryClose",
       "roll": {
@@ -107,11 +107,10 @@
       }
     },
     "itemFeatures": {
-      "brutal": {
-        "value": "brutal",
-        "actionIds": [],
+      "powerful": {
+        "value": "powerful",
         "effectIds": [],
-        "config": {}
+        "actionIds": []
       }
     },
     "gmNotes": "",
@@ -141,7 +140,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1770058136851,
-    "modifiedTime": 1798036436406,
+    "modifiedTime": 1798036890283,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!pF7v75CM9eh13urw"

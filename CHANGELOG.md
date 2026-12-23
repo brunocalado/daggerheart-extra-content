@@ -1,6 +1,7 @@
 # Unreleased
 
 - [Breaking][Changed] Requires Daggerheart 2.14.1 or later.
+- [Breaking][Changed] Sawed-Off Shotgun now uses the system's Powerful, and Anti-Materiel Rifle and Modern PDW use the new Armor-Piercing. Use the refresh button on the sheet to update copies already in your world.
 - [Added] Attribution on every item and adversary, and a "Modern" campaign frame to filter modern items.
 - [Changed] The code license is now GPLv3 instead of MIT.
 - [Fixed] Full damage of Legendary Pistol (Devastation Shot), Legendary Scythe (Mortal Edge), Gargoyle (Ambush) and Dissonant Resonance (Psychic Backlash). Use the refresh button on the sheet to update copies already in your world.
@@ -11,6 +12,7 @@
 - [Fixed] Hovering Blades recovers on a long rest and its bonus follows your tier.
 - [Fixed] Behir's Bite and Swallow applies the Restrained condition; wrong creature names in 13 adversaries.
 - [Fixed] The Browser Settings button of the Compendium Browser failed while this module was active.
+- [Fixed] Reliable, Deadly, Brutal and Piercing work again on the system's own weapons while this module is active.
 
 # 1.7.2
 

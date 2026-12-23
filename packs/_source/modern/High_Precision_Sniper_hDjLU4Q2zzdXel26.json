@@ -4,7 +4,7 @@
   "system": {
     "tier": 1,
     "burden": "twoHanded",
-    "description": "<p><strong>Deadly: When you deal Severe damage, the target must mark an additional Hit Point.</strong></p><p>A bolt-action rifle engineered for extreme accuracy. A single shot from this weapon is often final.  </p>",
+    "description": "<p>A bolt-action rifle engineered for extreme accuracy. A single shot from this weapon is often final.  </p>",
     "attack": {
       "range": "veryFar",
       "roll": {
@@ -96,7 +96,36 @@
       "srd": false,
       "campaignFrame": "Modern"
     },
-    "actions": {},
+    "actions": {
+      "GuXMJyOXTCasVhxg": {
+        "type": "effect",
+        "chatDisplay": true,
+        "name": "Deadly",
+        "description": "When you deal Severe damage, the target must mark an additional HP.",
+        "img": "icons/skills/melee/strike-sword-dagger-runes-red.webp",
+        "_id": "GuXMJyOXTCasVhxg",
+        "effects": [],
+        "systemPath": "actions",
+        "baseAction": false,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "areas": [],
+        "cost": [],
+        "uses": {
+          "value": null,
+          "max": null,
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "target": {
+          "type": "any",
+          "amount": null
+        }
+      }
+    },
     "equipped": false,
     "secondary": false,
     "rules": {
@@ -109,9 +138,10 @@
     "itemFeatures": {
       "deadly": {
         "value": "deadly",
-        "actionIds": [],
         "effectIds": [],
-        "config": {}
+        "actionIds": [
+          "GuXMJyOXTCasVhxg"
+        ]
       }
     },
     "gmNotes": "",
@@ -141,7 +171,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1770058136851,
-    "modifiedTime": 1798036436403,
+    "modifiedTime": 1798036889435,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!hDjLU4Q2zzdXel26"
