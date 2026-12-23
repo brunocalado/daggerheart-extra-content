@@ -2,7 +2,7 @@
   "id": "daggerheart-extra-content",
   "title": "Daggerheart - Extra Content",
   "description": "Homebrew for Daggerheart",
-  "version": "1.7.2",
+  "version": "1.8.0",
   "compatibility": {
     "minimum": "14.364",
     "verified": "14.371",

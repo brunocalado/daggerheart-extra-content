@@ -1,4 +1,4 @@
-# Unreleased
+# 1.8.0
 
 - [Breaking][Changed] Requires Daggerheart 2.14.1 or later.
 - [Breaking][Changed] Sawed-Off Shotgun now uses the system's Powerful, and Anti-Materiel Rifle and Modern PDW use the new Armor-Piercing. Use the refresh button on the sheet to update copies already in your world.
