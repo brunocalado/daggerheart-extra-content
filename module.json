@@ -5,7 +5,8 @@
   "version": "1.7.2",
   "compatibility": {
     "minimum": "14.364",
-    "verified": "14.371"
+    "verified": "14.371",
+    "maximum": "14"
   },
   "relationships": {
     "systems": [
