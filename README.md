@@ -83,7 +83,7 @@ You can read the full list of changes in the [Changelog](CHANGELOG.md).
 
 # License
 
-Code license available at [LICENSE](LICENSE).
+The code is licensed under the [GNU GPLv3](LICENSE).
 
 The images for Ancestries and Adversaries are AI-generated, so they are under the [public domain](https://creativecommons.org/publicdomain/zero/1.0/).
 

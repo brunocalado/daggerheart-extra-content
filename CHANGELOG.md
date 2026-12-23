@@ -1,3 +1,7 @@
+# Unreleased
+
+- [Changed] The code license is now GPLv3 instead of MIT.
+
 # 1.7.2
 
 - More domain loot
