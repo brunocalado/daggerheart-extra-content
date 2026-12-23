@@ -304,14 +304,14 @@
       "type": "feature",
       "img": "icons/weapons/daggers/dagger-crooked-ice-blue.webp",
       "system": {
-        "description": "<p>When the Gray Slaad succeeds on a standard attack that has advantage, they deal 1d8+8 physical damage instead of their standard damage.</p>",
+        "description": "<p>When the @Lookup[@name] succeeds on a standard attack that has advantage, they deal 1d8+8 physical damage instead of their standard damage.</p>",
         "resource": null,
         "actions": {
           "6G5Dasl1pP8pfYkZ": {
             "type": "attack",
             "_id": "6G5Dasl1pP8pfYkZ",
             "systemPath": "actions",
-            "description": "<p>When the Gray Slaad succeeds on a standard attack that has advantage, they deal 1d8+8 physical damage instead of their standard damage.</p>",
+            "description": "<p>When the @Lookup[@name] succeeds on a standard attack that has advantage, they deal 1d8+8 physical damage instead of their standard damage.</p>",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [],
@@ -406,7 +406,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035527090,
-        "modifiedTime": 1798035647418
+        "modifiedTime": 1798036272363
       },
       "_id": "iBBdRLWzz4rt0uRZ",
       "ownership": {
@@ -419,14 +419,14 @@
       "type": "feature",
       "img": "icons/magic/perception/silhouette-stealth-shadow.webp",
       "system": {
-        "description": "<p>Become <em>Hidden</em> until after the Gray Slaad’s next attack. Attacks made while Hidden from this feature have advantage.</p>",
+        "description": "<p>Become <em>Hidden</em> until after the @Lookup[@name]’s next attack. Attacks made while Hidden from this feature have advantage.</p>",
         "resource": null,
         "actions": {
           "s0X44RPg5hA8lVax": {
             "type": "effect",
             "_id": "s0X44RPg5hA8lVax",
             "systemPath": "actions",
-            "description": "<p>Become <em>Hidden</em> until after the Gray Slaad’s next attack. Attacks made while Hidden from this feature have advantage.</p>",
+            "description": "<p>Become <em>Hidden</em> until after the @Lookup[@name]’s next attack. Attacks made while Hidden from this feature have advantage.</p>",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [],
@@ -536,7 +536,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035527091,
-        "modifiedTime": 1798035647418
+        "modifiedTime": 1798036272606
       },
       "_id": "eeqt9LAaOgZW0scI",
       "ownership": {
@@ -549,14 +549,14 @@
       "type": "feature",
       "img": "icons/skills/melee/shield-damaged-broken-gold.webp",
       "system": {
-        "description": "<p>When the Gray Slaad makes a successful attack, the target must mark an Armor Slot without receiving its benefits (they can still use armor to reduce the damage). If they can’t mark an Armor Slot, they must mark an additional HP.</p>",
+        "description": "<p>When the @Lookup[@name] makes a successful attack, the target must mark an Armor Slot without receiving its benefits (they can still use armor to reduce the damage). If they can’t mark an Armor Slot, they must mark an additional HP.</p>",
         "resource": null,
         "actions": {
           "nU4xpjruOvskcmiA": {
             "type": "damage",
             "_id": "nU4xpjruOvskcmiA",
             "systemPath": "actions",
-            "description": "<p>When the Gray Slaad makes a successful attack, the target must mark an Armor Slot without receiving its benefits (they can still use armor to reduce the damage). If they can’t mark an Armor Slot, they must mark an additional HP.</p>",
+            "description": "<p>When the @Lookup[@name] makes a successful attack, the target must mark an Armor Slot without receiving its benefits (they can still use armor to reduce the damage). If they can’t mark an Armor Slot, they must mark an additional HP.</p>",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [],
@@ -628,7 +628,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035527093,
-        "modifiedTime": 1798035647419
+        "modifiedTime": 1798036272790
       },
       "_id": "HiMP2J8xgJrFSNvO",
       "ownership": {

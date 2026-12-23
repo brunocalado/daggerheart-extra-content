@@ -19,7 +19,7 @@
         "uses": {
           "value": 0,
           "max": "4",
-          "recovery": "shortRest",
+          "recovery": "longRest",
           "consumeOnSuccess": false
         },
         "damage": {
@@ -27,8 +27,8 @@
             "resultBased": false,
             "value": {
               "custom": {
-                "enabled": false,
-                "formula": ""
+                "enabled": true,
+                "formula": "@profd8 + 3*@tier"
               },
               "multiplier": "prof",
               "dice": "d8",
@@ -166,7 +166,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1762779117114,
-    "modifiedTime": 1798035681163,
+    "modifiedTime": 1798036263464,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!ThjRka7o73hN3p0B"

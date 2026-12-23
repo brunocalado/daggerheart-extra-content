@@ -306,7 +306,7 @@
             "type": "damage",
             "_id": "H1nUSOudbtha1lnC",
             "systemPath": "actions",
-            "description": "<p>On a successful attack within Melee range against the Red Slaad, the attacker must mark an Armor Slot without receiving its benefits (they can still use armor to reduce the damage). If they can’t mark an Armor Slot, they must mark an additional HP.</p>",
+            "description": "<p>On a successful attack within Melee range against the @Lookup[@name], the attacker must mark an Armor Slot without receiving its benefits (they can still use armor to reduce the damage). If they can’t mark an Armor Slot, they must mark an additional HP.</p>",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [],
@@ -378,7 +378,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035529101,
-        "modifiedTime": 1798035648806
+        "modifiedTime": 1798036273780
       },
       "_id": "fVZclkK3ju2abeQI",
       "ownership": {
@@ -391,14 +391,14 @@
       "type": "feature",
       "img": "icons/skills/melee/blood-slash-foam-red.webp",
       "system": {
-        "description": "<p><strong>Mark a Stress</strong> to make an attack against all targets within Very Close range. Targets the Red Slaad succeeds against take <strong>1d6+1</strong> physical damage.</p>",
+        "description": "<p><strong>Mark a Stress</strong> to make an attack against all targets within Very Close range. Targets the @Lookup[@name] succeeds against take <strong>1d6+1</strong> physical damage.</p>",
         "resource": null,
         "actions": {
           "2UzeQYL5HeyF3zwh": {
             "type": "attack",
             "_id": "2UzeQYL5HeyF3zwh",
             "systemPath": "actions",
-            "description": "<p><strong>Mark a Stress</strong> to make an attack against all targets within Very Close range. Targets the Red Slaad succeeds against take <strong>1d6+1</strong> physical damage.</p>",
+            "description": "<p><strong>Mark a Stress</strong> to make an attack against all targets within Very Close range. Targets the @Lookup[@name] succeeds against take <strong>1d6+1</strong> physical damage.</p>",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [
@@ -501,7 +501,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035529135,
-        "modifiedTime": 1798035648806
+        "modifiedTime": 1798036274015
       },
       "_id": "N2t3mDgE3JjcYvKJ",
       "ownership": {
@@ -514,14 +514,14 @@
       "type": "feature",
       "img": "icons/magic/death/skull-energy-light-purple.webp",
       "system": {
-        "description": "<p>Targets who mark HP from the Red Slaad’s attacks must also mark a Stress.</p>",
+        "description": "<p>Targets who mark HP from the @Lookup[@name]’s attacks must also mark a Stress.</p>",
         "resource": null,
         "actions": {
           "JUw16Jag9uTfBmKZ": {
             "type": "damage",
             "_id": "JUw16Jag9uTfBmKZ",
             "systemPath": "actions",
-            "description": "<p>Targets who mark HP from the Red Slaad’s attacks must also mark a Stress.</p>",
+            "description": "<p>Targets who mark HP from the @Lookup[@name]’s attacks must also mark a Stress.</p>",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [],
@@ -593,7 +593,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035529136,
-        "modifiedTime": 1798035648808
+        "modifiedTime": 1798036274175
       },
       "_id": "JkTWfjVweGfPf0wl",
       "ownership": {

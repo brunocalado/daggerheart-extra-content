@@ -4,7 +4,7 @@
   "system": {
     "tier": 1,
     "burden": "oneHanded",
-    "description": "<p><strong>Piercing: This weapon's causes direct damage.</strong></p><p>A high-tech Personal Defense Weapon firing small-caliber, high-velocity rounds designed to defeat body armor while remaining compact. </p><p>Maximum Effective Range: This weapon is native to Close range. You may target enemies at Far range by taking Disadvantage on the Action Roll.</p>",
+    "description": "<p><strong>Piercing: This weapon causes direct damage.</strong></p><p>A high-tech Personal Defense Weapon firing small-caliber, high-velocity rounds designed to defeat body armor while remaining compact. </p><p>Maximum Effective Range: This weapon is native to Close range. You may target enemies at Far range by taking Disadvantage on the Action Roll.</p>",
     "attack": {
       "range": "close",
       "roll": {
@@ -138,7 +138,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1770063830500,
-    "modifiedTime": 1798035672341,
+    "modifiedTime": 1798036275870,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "xi2wck9nCiCgsNY2",

@@ -236,7 +236,7 @@
       "name": "Flight",
       "type": "feature",
       "system": {
-        "description": "<p>Flight - Passive: The Sentinel can fly. While flying, it gains a +1 bonus to its Difficulty against attacks originating from the ground.</p><p></p>",
+        "description": "<p>Flight - Passive: The @Lookup[@name] can fly. While flying, it gains a +1 bonus to its Difficulty against attacks originating from the ground.</p><p></p>",
         "resource": null,
         "actions": {},
         "attribution": {
@@ -322,7 +322,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035450995,
-        "modifiedTime": 1798035648428
+        "modifiedTime": 1798036273297
       },
       "_key": "!actors.items!GZeCYbWDzYS2iCF9.5bpe7Py3iZfds61Z"
     },

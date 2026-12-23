@@ -91,7 +91,7 @@
       },
       "_id": "bk6M2cTkwynSfXop",
       "img": "icons/equipment/chest/breastplate-banded-leather-purple.webp",
-      "disabled": true,
+      "disabled": false,
       "duration": {
         "value": null,
         "units": "seconds",
@@ -114,7 +114,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035666443,
-        "modifiedTime": 1798035666443
+        "modifiedTime": 1798036260972
       },
       "start": null,
       "showIcon": 1,
@@ -129,7 +129,7 @@
         "changes": [
           {
             "key": "system.evasion",
-            "value": "+2",
+            "value": "+1",
             "priority": null,
             "type": "add",
             "phase": "initial"
@@ -167,7 +167,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035666444,
-        "modifiedTime": 1798035666444
+        "modifiedTime": 1798036260972
       },
       "start": null,
       "showIcon": 1,

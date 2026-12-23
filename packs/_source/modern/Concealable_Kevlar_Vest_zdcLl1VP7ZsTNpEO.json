@@ -21,13 +21,10 @@
       "max": 3
     },
     "itemFeatures": {
-      "veryheavy": {
-        "value": "veryheavy",
-        "effectIds": [
-          "t3J3qGuUIZ2bVp3z"
-        ],
-        "actionIds": [],
-        "config": {}
+      "concealable": {
+        "value": "concealable",
+        "effectIds": [],
+        "actionIds": []
       }
     },
     "gmNotes": "",
@@ -37,66 +34,7 @@
   "img": "modules/daggerheart-extra-content/assets/modern/ConcealableKevlarVest.webp",
   "folder": "A2GX12WQxsrqdcjQ",
   "_id": "zdcLl1VP7ZsTNpEO",
-  "effects": [
-    {
-      "name": "Very Heavy",
-      "description": "-2 to Evasion; -1 to Agility",
-      "img": "icons/commodities/metal/ingot-stamped-steel.webp",
-      "_id": "t3J3qGuUIZ2bVp3z",
-      "type": "base",
-      "system": {
-        "rangeDependence": null,
-        "changes": [
-          {
-            "key": "system.evasion",
-            "value": -2,
-            "type": "add",
-            "phase": "initial"
-          },
-          {
-            "key": "system.traits.agility.value",
-            "value": -1,
-            "type": "add",
-            "phase": "initial"
-          }
-        ],
-        "conditionals": [],
-        "duration": {
-          "description": ""
-        },
-        "stacking": null,
-        "targetDispositions": []
-      },
-      "disabled": false,
-      "duration": {
-        "value": null,
-        "units": "seconds",
-        "expiry": null,
-        "expired": false
-      },
-      "origin": null,
-      "tint": "#ffffff",
-      "transfer": true,
-      "statuses": [],
-      "sort": 0,
-      "flags": {},
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "14.371",
-        "systemId": "daggerheart",
-        "systemVersion": "2.14.1",
-        "lastModifiedBy": "hf70GuynyltazAFd",
-        "createdTime": 1798035673438,
-        "modifiedTime": 1798035673438
-      },
-      "start": null,
-      "showIcon": 1,
-      "folder": null,
-      "_key": "!items.effects!zdcLl1VP7ZsTNpEO.t3J3qGuUIZ2bVp3z"
-    }
-  ],
+  "effects": [],
   "sort": 0,
   "ownership": {
     "default": 0,
@@ -116,7 +54,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1771859335365,
-    "modifiedTime": 1798035672343,
+    "modifiedTime": 1798036259863,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!zdcLl1VP7ZsTNpEO"

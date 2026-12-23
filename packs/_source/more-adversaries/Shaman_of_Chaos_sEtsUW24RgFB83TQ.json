@@ -487,7 +487,7 @@
       "name": "Momentum",
       "type": "feature",
       "system": {
-        "description": "<p>When the Elemental makes a successful attack against a PC, you gain a Fear.</p>",
+        "description": "<p>When the @Lookup[@name] makes a successful attack against a PC, you gain a Fear.</p>",
         "resource": null,
         "actions": {},
         "attribution": {
@@ -513,7 +513,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035653033,
-        "modifiedTime": 1798035653033
+        "modifiedTime": 1798036275127
       },
       "sort": 0,
       "ownership": {

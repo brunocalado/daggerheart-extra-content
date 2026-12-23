@@ -485,7 +485,7 @@
       "type": "feature",
       "img": "icons/magic/acid/dissolve-drip-droplet-smoke.webp",
       "system": {
-        "description": "<p>When the Behir swallows a creature they are bathed in their acidic digestive juices, taking <strong>1d10</strong> physical damage.</p><p><br></p><p>If the Behir takes severe damage they spit up any swallowed creatures. This splash covers the ground within Very Close range with stomach acid, and all creatures other than the Burrower who move through it take <strong>1d6</strong> physical damage.</p>",
+        "description": "<p>When the Behir swallows a creature they are bathed in their acidic digestive juices, taking <strong>1d10</strong> physical damage.</p><p><br></p><p>If the Behir takes severe damage they spit up any swallowed creatures. This splash covers the ground within Very Close range with stomach acid, and all creatures other than the @Lookup[@name] who move through it take <strong>1d6</strong> physical damage.</p>",
         "resource": null,
         "actions": {
           "XbtTzOBvlTaxOKTy": {
@@ -547,7 +547,7 @@
             "type": "damage",
             "_id": "xpcp1ECTWF20kxve",
             "systemPath": "actions",
-            "description": "<p>If the Behir takes severe damage they spit up any swallowed creatures. This splash covers the ground within Very Close range with stomach acid, and all creatures other than the Burrower who move through it take <strong>1d6</strong> physical damage.</p>",
+            "description": "<p>If the Behir takes severe damage they spit up any swallowed creatures. This splash covers the ground within Very Close range with stomach acid, and all creatures other than the @Lookup[@name] who move through it take <strong>1d6</strong> physical damage.</p>",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [],
@@ -622,7 +622,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035650038,
-        "modifiedTime": 1798035650038
+        "modifiedTime": 1798036274584
       },
       "_id": "NmGfUjl6Vn7YKfhi",
       "ownership": {
@@ -767,7 +767,7 @@
           "description": "<p>You are <em>Restrained</em> until you break free with a successful Strength Roll.</p>",
           "tint": "#ffffff",
           "statuses": [
-            "restrain"
+            "restrained"
           ],
           "sort": 0,
           "flags": {},
@@ -780,7 +780,7 @@
             "systemVersion": "2.14.1",
             "lastModifiedBy": "hf70GuynyltazAFd",
             "createdTime": 1798035650329,
-            "modifiedTime": 1798035650329
+            "modifiedTime": 1798036259016
           },
           "showIcon": 2,
           "start": null,

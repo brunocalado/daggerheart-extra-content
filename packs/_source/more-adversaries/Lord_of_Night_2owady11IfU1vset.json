@@ -364,7 +364,7 @@
                   "value": {
                     "custom": {
                       "enabled": true,
-                      "formula": ""
+                      "formula": "1"
                     },
                     "multiplier": "flat",
                     "flatMultiplier": 1,
@@ -484,7 +484,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035525875,
-        "modifiedTime": 1798035646913
+        "modifiedTime": 1798036262177
       },
       "ownership": {
         "default": 0
@@ -598,7 +598,7 @@
       "name": "Your Life Is Mine",
       "type": "feature",
       "system": {
-        "description": "<p>Countdown (Loop 2d6). When Strahd has marked 6 or more of their HP, activate the countdown. When it triggers, deal <strong>2d10+6</strong> direct magic damage to a target within Close range. The Lord of Night then <strong>clears a number of Stress or HP</strong> equal to the number of HP marked by the target from this attack.</p>",
+        "description": "<p>Countdown (Loop 2d6). When the @Lookup[@name] has marked 6 or more of their HP, activate the countdown. When it triggers, deal <strong>2d10+6</strong> direct magic damage to a target within Close range. The Lord of Night then <strong>clears a number of Stress or HP</strong> equal to the number of HP marked by the target from this attack.</p>",
         "resource": null,
         "actions": {
           "Gd70IsPckAFOw0ha": {
@@ -711,7 +711,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035525878,
-        "modifiedTime": 1798035646914
+        "modifiedTime": 1798036270623
       },
       "ownership": {
         "default": 0
@@ -729,7 +729,7 @@
             "type": "damage",
             "_id": "Rf2ZL3EjCzudonRb",
             "systemPath": "actions",
-            "description": "<p>When the Vampire makes a successful attack, all PCs within Far range lose a Hope and you gain a Fear.</p><p>@Template[type:emanation|range:f]</p>",
+            "description": "<p>When the @Lookup[@name] makes a successful attack, all PCs within Far range lose a Hope and you gain a Fear.</p><p>@Template[type:emanation|range:f]</p>",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [],
@@ -746,7 +746,7 @@
                   "value": {
                     "custom": {
                       "enabled": true,
-                      "formula": ""
+                      "formula": "1"
                     },
                     "multiplier": "flat",
                     "flatMultiplier": 1,
@@ -802,7 +802,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035525880,
-        "modifiedTime": 1798035646915
+        "modifiedTime": 1798036270946
       },
       "_id": "UQOAi1T32CwwsXRs",
       "ownership": {
@@ -821,7 +821,7 @@
             "type": "attack",
             "_id": "lOgkZTR1hybc6bnJ",
             "systemPath": "actions",
-            "description": "<p>A creature who moves into Melee range of the Vampire must make an Instinct Reaction Roll. On a failure, you gain <strong>[[/r 1d4]]</strong> Fear.</p>",
+            "description": "<p>A creature who moves into Melee range of the @Lookup[@name] must make an Instinct Reaction Roll. On a failure, you gain <strong>[[/r 1d4]]</strong> Fear.</p>",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [],
@@ -895,7 +895,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035525881,
-        "modifiedTime": 1798035646915
+        "modifiedTime": 1798036271347
       },
       "_id": "6vcPaLUxl1zf4Zot",
       "ownership": {
@@ -914,7 +914,7 @@
             "type": "attack",
             "_id": "DA8qT2omBcG4oryX",
             "systemPath": "actions",
-            "description": "<p>When the Vampire is spotlighted, roll a <strong>d8</strong>. On a result of 6 or higher, all targets within Very Close range must mark a HP.</p><p>@Template[type:emanation|range:vc]</p>",
+            "description": "<p>When the @Lookup[@name] is spotlighted, roll a <strong>d8</strong>. On a result of 6 or higher, all targets within Very Close range must mark a HP.</p><p>@Template[type:emanation|range:vc]</p>",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [],
@@ -1008,7 +1008,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035525881,
-        "modifiedTime": 1798035646916
+        "modifiedTime": 1798036271738
       },
       "_id": "082RKzvync0e16h1",
       "ownership": {
@@ -1099,14 +1099,14 @@
       "name": "Feed on Followers",
       "type": "feature",
       "system": {
-        "description": "<p>When Lord of Night  is within Melee range of an ally, they can cause the ally to mark a HP. The Vampire then clears a HP.</p>",
+        "description": "<p>When Lord of Night  is within Melee range of an ally, they can cause the ally to mark a HP. The @Lookup[@name] then clears a HP.</p>",
         "resource": null,
         "actions": {
           "tM6TBTtmCXTnIzen": {
             "type": "healing",
             "_id": "tM6TBTtmCXTnIzen",
             "systemPath": "actions",
-            "description": "<p>When the Vampire is within Melee range of an ally, they can cause the ally to mark a HP. The Vampire then clears a HP.</p>",
+            "description": "<p>When the @Lookup[@name] is within Melee range of an ally, they can cause the ally to mark a HP. The @Lookup[@name] then clears a HP.</p>",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [],
@@ -1194,7 +1194,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035525891,
-        "modifiedTime": 1798035646916
+        "modifiedTime": 1798036272017
       },
       "_id": "B0PMsLJqP5ztPzDg",
       "ownership": {

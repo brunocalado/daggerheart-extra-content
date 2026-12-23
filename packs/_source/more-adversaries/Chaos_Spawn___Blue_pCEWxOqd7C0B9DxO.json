@@ -600,7 +600,7 @@
       "type": "feature",
       "img": "icons/skills/melee/strike-weapons-orange.webp",
       "system": {
-        "description": "<p>When the Red Slaad makes a successful attack against a PC, you gain a Fear.</p>",
+        "description": "<p>When the @Lookup[@name] makes a successful attack against a PC, you gain a Fear.</p>",
         "resource": null,
         "actions": {},
         "attribution": {
@@ -626,7 +626,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035652542,
-        "modifiedTime": 1798035652542
+        "modifiedTime": 1798036274975
       },
       "_id": "hxlwW1MJpwBFmoff",
       "ownership": {

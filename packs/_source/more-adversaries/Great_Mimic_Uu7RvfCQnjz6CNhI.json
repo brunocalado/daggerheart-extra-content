@@ -500,7 +500,7 @@
       "name": "Momentum",
       "type": "feature",
       "system": {
-        "description": "<p>When the Elemental makes a successful attack against a PC, you gain a Fear.</p>",
+        "description": "<p>When the @Lookup[@name] makes a successful attack against a PC, you gain a Fear.</p>",
         "resource": null,
         "actions": {},
         "attribution": {
@@ -526,7 +526,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035649713,
-        "modifiedTime": 1798035649713
+        "modifiedTime": 1798036274302
       },
       "sort": 0,
       "ownership": {
@@ -580,7 +580,7 @@
       "name": "Relentless (3)",
       "type": "feature",
       "system": {
-        "description": "<p>The Dragon can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>",
+        "description": "<p>The @Lookup[@name] can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>",
         "resource": null,
         "actions": {},
         "attribution": {
@@ -612,7 +612,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035649714,
-        "modifiedTime": 1798035649714
+        "modifiedTime": 1798036274452
       },
       "_id": "T7d8PKqeKkj0dDO7",
       "_key": "!actors.items!Uu7RvfCQnjz6CNhI.T7d8PKqeKkj0dDO7"

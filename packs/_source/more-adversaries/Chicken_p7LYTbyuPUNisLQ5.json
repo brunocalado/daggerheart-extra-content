@@ -308,7 +308,7 @@
       "type": "feature",
       "img": "icons/magic/symbols/runes-carved-stone-yellow.webp",
       "system": {
-        "description": "<p>The Rat is defeated when they take any damage. For every 3 damage a PC deals to the Rat, defeat an additional Minion within range the attack would succeed against.</p>",
+        "description": "<p>The @Lookup[@name] is defeated when they take any damage. For every 3 damage a PC deals to the @Lookup[@name], defeat an additional Minion within range the attack would succeed against.</p>",
         "resource": null,
         "actions": {},
         "attribution": {
@@ -339,7 +339,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035652410,
-        "modifiedTime": 1798035652410
+        "modifiedTime": 1798036274868
       },
       "_id": "pniHar6IVZMnPoRx",
       "_key": "!actors.items!p7LYTbyuPUNisLQ5.pniHar6IVZMnPoRx"
@@ -356,7 +356,7 @@
             "type": "attack",
             "_id": "q8chow47nQLR9qeF",
             "systemPath": "actions",
-            "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all Giant Rats within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 1 physical damage each. Combine this damage.</p>",
+            "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all @Lookup[@name]s within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 1 physical damage each. Combine this damage.</p>",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [
@@ -444,7 +444,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035652410,
-        "modifiedTime": 1798035652410
+        "modifiedTime": 1798036274916
       },
       "_id": "XkTnQzGRf6hw6mm2",
       "_key": "!actors.items!p7LYTbyuPUNisLQ5.XkTnQzGRf6hw6mm2"

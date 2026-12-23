@@ -236,7 +236,7 @@
       "name": "Ignition - Action",
       "type": "feature",
       "system": {
-        "description": "<p>Ignition - Action: You can have the Boomfiend hiss like a burning fuse and place a token on this stat block. The next time the Creeper takes the spotlight, you can spend this token to have the Boomfiend explode.</p><p></p><p>All creatures within Very Close range must succeed on an Agility Reaction Roll. Targets who fail take 1d20+3 magic damage. Targets who succeed take half damage.</p>",
+        "description": "<p>Ignition - Action: You can have the Boomfiend hiss like a burning fuse and place a token on this stat block. The next time the @Lookup[@name] takes the spotlight, you can spend this token to have the Boomfiend explode.</p><p></p><p>All creatures within Very Close range must succeed on an Agility Reaction Roll. Targets who fail take 1d20+3 magic damage. Targets who succeed take half damage.</p>",
         "resource": {
           "type": "simple",
           "value": 0,
@@ -372,7 +372,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035653195,
-        "modifiedTime": 1798035653195
+        "modifiedTime": 1798036275291
       },
       "_key": "!actors.items!sKqhR4Gzsc953DBq.JbfALUWs7sm3A8a7"
     },

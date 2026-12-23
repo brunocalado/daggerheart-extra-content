@@ -424,14 +424,14 @@
       "type": "feature",
       "img": "icons/magic/unholy/projectile-bolts-salvo-pink.webp",
       "system": {
-        "description": "<p>Make an attack against up to three targets within Very Close range. <strong>Mark a Stress</strong> to deal <strong>2d6+3</strong> magic damage to targets the Hexer succeeded against.</p>",
+        "description": "<p>Make an attack against up to three targets within Very Close range. <strong>Mark a Stress</strong> to deal <strong>2d6+3</strong> magic damage to targets the @Lookup[@name] succeeded against.</p>",
         "resource": null,
         "actions": {
           "HmvmqoMli6oC2y2a": {
             "type": "attack",
             "_id": "HmvmqoMli6oC2y2a",
             "systemPath": "actions",
-            "description": "<p>Make an attack against up to three targets within Very Close range. <strong>Mark a Stress</strong> to deal <strong>2d6+3</strong> magic damage to targets the Hexer succeeded against.</p>",
+            "description": "<p>Make an attack against up to three targets within Very Close range. <strong>Mark a Stress</strong> to deal <strong>2d6+3</strong> magic damage to targets the @Lookup[@name] succeeded against.</p>",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [],
@@ -526,7 +526,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035527316,
-        "modifiedTime": 1798035647634
+        "modifiedTime": 1798036273024
       },
       "_id": "KBnon2YIm8ugD4zY",
       "ownership": {
@@ -618,7 +618,7 @@
       "type": "feature",
       "img": "icons/skills/melee/strike-weapons-orange.webp",
       "system": {
-        "description": "<p>When the Green Slaad makes a successful attack against a PC, you gain a Fear.</p>",
+        "description": "<p>When the @Lookup[@name] makes a successful attack against a PC, you gain a Fear.</p>",
         "resource": null,
         "actions": {},
         "attribution": {
@@ -644,7 +644,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035527317,
-        "modifiedTime": 1798035647638
+        "modifiedTime": 1798036273144
       },
       "_id": "0PVdyBg1h98C1cvz",
       "ownership": {

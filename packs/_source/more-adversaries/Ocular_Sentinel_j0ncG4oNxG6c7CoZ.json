@@ -306,7 +306,7 @@
       "name": "Relentless (3)",
       "type": "feature",
       "system": {
-        "description": "<p>The Molten Scourge can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>",
+        "description": "<p>The @Lookup[@name] can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>",
         "resource": null,
         "actions": {},
         "attribution": {
@@ -332,7 +332,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035651815,
-        "modifiedTime": 1798035651815
+        "modifiedTime": 1798036274714
       },
       "sort": 0,
       "_id": "9QUf6eNDIIYYat62",

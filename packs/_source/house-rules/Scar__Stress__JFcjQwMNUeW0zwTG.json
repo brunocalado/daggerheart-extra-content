@@ -4,7 +4,7 @@
   "type": "feature",
   "img": "icons/skills/wounds/injury-pain-body-orange.webp",
   "system": {
-    "description": "<p>@UUID[Compendium.daggerheart-extra-content.useful-journals.JournalEntry.39fmNJ0qCd7XcCtd.JournalEntryPage.Fq64nm1YpDOa8l1q]{Scar Alternative}</p>",
+    "description": "<p>@UUID[Compendium.daggerheart-extra-content.journals-houserules.JournalEntry.3geH5hukWql2d6xH.JournalEntryPage.Fq64nm1YpDOa8l1q]{Scar Alternative}</p>",
     "resource": null,
     "actions": {},
     "attribution": {
@@ -86,7 +86,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1759085552439,
-    "modifiedTime": 1798035677762,
+    "modifiedTime": 1798036258170,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "JFcjQwMNUeW0zwTG",
