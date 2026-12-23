@@ -9,7 +9,7 @@
       "srd": false,
       "campaignFrame": "Modern"
     },
-    "description": "<p>A shoulder-fired anti-tank rocket launcher. In a modern setting, the raw explosive power is enough to vaporize infantry and disable armored vehicles.</p><p>Capacity: 1 Use.</p><p><strong>Splash: On a success, deal damage to the target and all others within Very Close range.</strong></p>",
+    "description": "<p>A shoulder-fired anti-tank rocket launcher. In a modern setting, the raw explosive power is enough to vaporize infantry and disable armored vehicles.</p><p>Capacity: 1 Use.</p>",
     "actions": {},
     "tier": 1,
     "equipped": false,
@@ -106,7 +106,13 @@
         }
       }
     },
-    "itemFeatures": {},
+    "itemFeatures": {
+      "splash": {
+        "value": "splash",
+        "effectIds": [],
+        "actionIds": []
+      }
+    },
     "gmNotes": "",
     "resource": null,
     "quantity": 1
@@ -134,7 +140,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1771859328293,
-    "modifiedTime": 1798036436375,
+    "modifiedTime": 1798037042129,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!48HZ0VYoiVQLzS7E"

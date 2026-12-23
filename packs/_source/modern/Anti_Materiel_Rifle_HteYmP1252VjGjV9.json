@@ -4,7 +4,7 @@
   "system": {
     "tier": 1,
     "burden": "twoHanded",
-    "description": "<p><strong>Anti-Materiel Round:</strong> The target marks an amount of Stress equal to the number of Hit Points they mark from this attack.</p><p><strong><br></strong>A massive rifle designed to take out hardened targets and equipment. Its rounds can penetrate most standard barricades with ease.  </p>",
+    "description": "<p>A massive rifle designed to take out hardened targets and equipment. Its rounds can penetrate most standard barricades with ease.  </p>",
     "attack": {
       "range": "veryFar",
       "roll": {
@@ -146,7 +146,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1770058136851,
-    "modifiedTime": 1798036890908,
+    "modifiedTime": 1798037042597,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!HteYmP1252VjGjV9"

@@ -4,7 +4,7 @@
   "system": {
     "tier": 1,
     "burden": "twoHanded",
-    "description": "<p><strong>Snap Shot: If you fail an attack roll with this weapon, you may spend 1 Hope to immediately reroll the attack.</strong></p><p>A modern take on a classic design. Fast, reliable, and favored by wilderness scouts for its quick cycling and flat-shooting accuracy. </p><p>Maximum Effective Range: This weapon’s optimal range is Far. You may target enemies at Very Far range, but the Action Roll is made with Disadvantage.</p>",
+    "description": "<p>A modern take on a classic design. Fast, reliable, and favored by wilderness scouts for its quick cycling and flat-shooting accuracy. </p><p>Maximum Effective Range: This weapon’s optimal range is Far. You may target enemies at Very Far range, but the Action Roll is made with Disadvantage.</p>",
     "attack": {
       "range": "far",
       "roll": {
@@ -90,43 +90,43 @@
       "areas": []
     },
     "actions": {
-      "HHFD4ba1IDrntgeU": {
+      "fJYZip8THHHbmB1r": {
         "type": "effect",
-        "_id": "HHFD4ba1IDrntgeU",
+        "chatDisplay": true,
+        "name": "Snap Shot",
+        "description": "Spend a Hope to immediately reroll the failed attack.",
+        "img": "icons/skills/ranged/target-bullseye-arrow-blue.webp",
+        "cost": [
+          {
+            "key": "hope",
+            "value": 1,
+            "itemId": null,
+            "isTag": false,
+            "scalable": false,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "_id": "fJYZip8THHHbmB1r",
+        "effects": [],
         "systemPath": "actions",
         "baseAction": false,
-        "description": "",
-        "chatDisplay": true,
         "originItem": {
           "type": "itemCollection"
         },
         "actionType": "action",
         "triggers": [],
-        "cost": [
-          {
-            "itemId": null,
-            "key": "hope",
-            "value": 1,
-            "scalable": false,
-            "step": null,
-            "consumeOnSuccess": false,
-            "isTag": false
-          }
-        ],
+        "areas": [],
         "uses": {
           "value": null,
-          "max": "",
+          "max": null,
           "recovery": null,
           "consumeOnSuccess": false
         },
-        "effects": [],
         "target": {
           "type": "any",
           "amount": null
-        },
-        "name": "Spend a Hope",
-        "range": "",
-        "areas": []
+        }
       }
     },
     "attribution": {
@@ -148,9 +148,10 @@
     "itemFeatures": {
       "snapShot": {
         "value": "snapShot",
-        "actionIds": [],
         "effectIds": [],
-        "config": {}
+        "actionIds": [
+          "fJYZip8THHHbmB1r"
+        ]
       }
     },
     "gmNotes": "",
@@ -178,7 +179,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1770063828314,
-    "modifiedTime": 1798036436405,
+    "modifiedTime": 1798037045438,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "nZxzt5FoX4guQB0l",

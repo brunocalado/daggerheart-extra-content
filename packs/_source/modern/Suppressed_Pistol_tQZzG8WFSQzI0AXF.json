@@ -4,7 +4,7 @@
   "system": {
     "tier": 1,
     "burden": "oneHanded",
-    "description": "<p><strong>Infiltrator: Making an attack with this weapon while hidden does not automatically reveal your position to enemies beyond Close range.</strong></p><p>A handgun fitted with a high-quality suppressor to minimize noise and muzzle flash during covert operations. </p><p>Maximum Effective Range: This weapon is native to Close range. You may target enemies at Far range by taking Disadvantage on the Action Roll.</p>",
+    "description": "<p>A handgun fitted with a high-quality suppressor to minimize noise and muzzle flash during covert operations. </p><p>Maximum Effective Range: This weapon is native to Close range. You may target enemies at Far range by taking Disadvantage on the Action Roll.</p>",
     "attack": {
       "range": "close",
       "roll": {
@@ -141,7 +141,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1770058136851,
-    "modifiedTime": 1798036436408,
+    "modifiedTime": 1798037045703,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!tQZzG8WFSQzI0AXF"

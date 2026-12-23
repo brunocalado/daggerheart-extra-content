@@ -9,7 +9,7 @@
       "srd": false,
       "campaignFrame": "Modern"
     },
-    "description": "<p>A weapon that projects a stream of ignited flammable liquid. It is devastating in close quarters and causes intense psychological and physical trauma.  </p><p><strong>Ablaze: If the target takes at least major damage, they are set on fire.</strong></p>",
+    "description": "<p>A weapon that projects a stream of ignited flammable liquid. It is devastating in close quarters and causes intense psychological and physical trauma.  </p>",
     "actions": {},
     "tier": 1,
     "equipped": false,
@@ -139,7 +139,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1771859601207,
-    "modifiedTime": 1798036436391,
+    "modifiedTime": 1798037043410,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "QTZzQ3974giBfIQW",

@@ -4,7 +4,7 @@
   "type": "weapon",
   "img": "icons/weapons/daggers/dagger-straight-blue.webp",
   "system": {
-    "description": "<p>A professional-grade, full-tang military knife forged from high-carbon stainless steel with a non-reflective matte finish. It features an ergonomic, slip-resistant grip and a partially serrated edge, designed for both lethal efficiency in close-quarters combat and rugged utility for cutting through dense materials or performing emergency field repairs.  <br><br><strong>Tactical Tool:</strong> This blade is designed for more than just killing. You gain Advantage on Finesse rolls made to cut through tough materials (like paracord, thick vines, or seatbelts).</p>",
+    "description": "<p>A professional-grade, full-tang military knife forged from high-carbon stainless steel with a non-reflective matte finish. It features an ergonomic, slip-resistant grip and a partially serrated edge, designed for both lethal efficiency in close-quarters combat and rugged utility for cutting through dense materials or performing emergency field repairs.</p>",
     "actions": {},
     "tier": 1,
     "equipped": false,
@@ -135,7 +135,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1771957907570,
-    "modifiedTime": 1798036436399,
+    "modifiedTime": 1798037045082,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "ownership": {

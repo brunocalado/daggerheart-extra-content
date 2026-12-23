@@ -7,7 +7,7 @@
       "major": 10,
       "severe": 22
     },
-    "description": "<p><strong>Very Heavy: -2 to Evasion; -1 to Agility. Blast Padding: When you mark an Armor Slot to reduce damage from an explosion or area-of-effect attack, you reduce the severity by two thresholds instead of one.</strong></p><p>A massive, full-body suit designed for Explosive Ordnance Disposal. While it provides unparalleled protection against shrapnel and overpressure, the weight and restricted visibility make it extremely difficult to move or react quickly.<br> </p>",
+    "description": "<p>A massive, full-body suit designed for Explosive Ordnance Disposal. While it provides unparalleled protection against shrapnel and overpressure, the weight and restricted visibility make it extremely difficult to move or react quickly.<br> </p>",
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
@@ -123,7 +123,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1771859335365,
-    "modifiedTime": 1798036436395,
+    "modifiedTime": 1798037044365,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!VhYU2uvjyOrIeWbl"

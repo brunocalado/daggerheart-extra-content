@@ -1199,7 +1199,7 @@
           "major": 8,
           "severe": 17
         },
-        "description": "<p><strong>Heavy: -1 to Evasion.</strong></p><p>A rugged vest reinforced with ceramic or steel plates. Standard issue for SWAT units and frontline military personnel, this armor is designed to stop high-velocity rounds but its bulk makes the wearer a slightly easier target.</p><p>{{{2200}}} {{{Armors}}}</p>",
+        "description": "<p>A rugged vest reinforced with ceramic or steel plates. Standard issue for SWAT units and frontline military personnel, this armor is designed to stop high-velocity rounds but its bulk makes the wearer a slightly easier target.</p>",
         "attribution": {
           "srd": false
         },
@@ -1312,7 +1312,7 @@
       "system": {
         "tier": 1,
         "burden": "oneHanded",
-        "description": "<p><strong>Quick: When you make an attack, you can mark a Stress to target another creature within range.</strong></p><p>A standard-issue sidearm for police and military forces. Reliable and easy to handle in high-pressure situations.</p><p>Maximum Effective Range: This weapon is native to Close range. You may target enemies at Far range by taking Disadvantage on the Action Roll.</p><p><br>{{{550}}} {{{Firearms}}}</p>",
+        "description": "<p>A standard-issue sidearm for police and military forces. Reliable and easy to handle in high-pressure situations.</p><p>Maximum Effective Range: This weapon is native to Close range. You may target enemies at Far range by taking Disadvantage on the Action Roll.</p><p><br> </p>",
         "attack": {
           "range": "close",
           "roll": {
@@ -1398,43 +1398,43 @@
           "areas": []
         },
         "actions": {
-          "i0r5dhGWwwfNE4g8": {
+          "GDaEE6jeofbDh05A": {
             "type": "effect",
-            "_id": "i0r5dhGWwwfNE4g8",
+            "chatDisplay": true,
+            "name": "Rapid Fire",
+            "description": "Mark a Stress to target another creature within range.",
+            "img": "icons/skills/ranged/bullets-triple-ball-yellow.webp",
+            "cost": [
+              {
+                "key": "stress",
+                "value": 1,
+                "itemId": null,
+                "isTag": false,
+                "scalable": false,
+                "step": null,
+                "consumeOnSuccess": false
+              }
+            ],
+            "_id": "GDaEE6jeofbDh05A",
+            "effects": [],
             "systemPath": "actions",
             "baseAction": false,
-            "description": "",
-            "chatDisplay": true,
             "originItem": {
               "type": "itemCollection"
             },
             "actionType": "action",
             "triggers": [],
-            "cost": [
-              {
-                "scalable": false,
-                "key": "stress",
-                "value": 1,
-                "itemId": null,
-                "step": null,
-                "consumeOnSuccess": false,
-                "isTag": false
-              }
-            ],
+            "areas": [],
             "uses": {
               "value": null,
-              "max": "",
+              "max": null,
               "recovery": null,
               "consumeOnSuccess": false
             },
-            "effects": [],
             "target": {
               "type": "any",
               "amount": null
-            },
-            "name": "Mark a Stress",
-            "range": "",
-            "areas": []
+            }
           }
         },
         "attribution": {
@@ -1450,11 +1450,12 @@
           }
         },
         "itemFeatures": {
-          "quick": {
-            "value": "quick",
-            "actionIds": [],
+          "rapidFire": {
+            "value": "rapidFire",
             "effectIds": [],
-            "config": {}
+            "actionIds": [
+              "GDaEE6jeofbDh05A"
+            ]
           }
         },
         "gmNotes": "",
@@ -1477,7 +1478,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035660145,
-        "modifiedTime": 1798035660145
+        "modifiedTime": 1798037039329
       },
       "effects": [],
       "_id": "GyrUb0iTtB4wv0XX",
@@ -1489,7 +1490,7 @@
       "type": "weapon",
       "img": "icons/weapons/daggers/dagger-straight-blue.webp",
       "system": {
-        "description": "<p>A professional-grade, full-tang military knife forged from high-carbon stainless steel with a non-reflective matte finish. It features an ergonomic, slip-resistant grip and a partially serrated edge, designed for both lethal efficiency in close-quarters combat and rugged utility for cutting through dense materials or performing emergency field repairs. {{{250}}} {{{Melee}}}<br><br><strong>Tactical Tool:</strong> This blade is designed for more than just killing. You gain Advantage on Finesse rolls made to cut through tough materials (like paracord, thick vines, or seatbelts).</p>",
+        "description": "<p>A professional-grade, full-tang military knife forged from high-carbon stainless steel with a non-reflective matte finish. It features an ergonomic, slip-resistant grip and a partially serrated edge, designed for both lethal efficiency in close-quarters combat and rugged utility for cutting through dense materials or performing emergency field repairs.</p>",
         "actions": {},
         "tier": 1,
         "equipped": true,
@@ -1634,7 +1635,7 @@
         "attribution": {
           "srd": false
         },
-        "description": "<p>Swallow the tablet to clear 2-6 Stress, but you cannot Clear Stress during your next Rest.</p><p>A military-grade wakefulness agent used to suppress the need for sleep and maintain peak cognitive alertness. {{{Combat Medical Gear}}} {{{10}}}</p>",
+        "description": "<p>Swallow the tablet to clear 2-6 Stress, but you cannot Clear Stress during your next Rest.</p><p>A military-grade wakefulness agent used to suppress the need for sleep and maintain peak cognitive alertness.  </p>",
         "quantity": 1,
         "actions": {
           "kpP445xTN4Wvuoja": {

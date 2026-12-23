@@ -4,7 +4,7 @@
   "system": {
     "tier": 1,
     "burden": "twoHanded",
-    "description": "<p><strong>Patient Hunter: If you do not move during your spotlight, gain a +2 bonus to your attack roll.</strong></p><p>A rifle designed for tracking game, offering quick follow-up shots while allowing the shooter to remain focused on the target. </p><p>Maximum Effective Range: This weapon’s optimal range is Far. You may target enemies at Very Far range, but the Action Roll is made with Disadvantage.</p>",
+    "description": "<p>A rifle designed for tracking game, offering quick follow-up shots while allowing the shooter to remain focused on the target. </p><p>Maximum Effective Range: This weapon’s optimal range is Far. You may target enemies at Very Far range, but the Action Roll is made with Disadvantage.</p>",
     "attack": {
       "range": "far",
       "roll": {
@@ -109,9 +109,10 @@
     "itemFeatures": {
       "patientHunter": {
         "value": "patientHunter",
-        "actionIds": [],
-        "effectIds": [],
-        "config": {}
+        "effectIds": [
+          "T247avqueqSIDYSJ"
+        ],
+        "actionIds": []
       }
     },
     "gmNotes": "",
@@ -124,19 +125,15 @@
   "effects": [
     {
       "name": "Patient Hunter",
-      "type": "base",
+      "description": "",
+      "img": "icons/skills/ranged/target-bullseye-arrow-green.webp",
+      "disabled": true,
       "system": {
-        "rangeDependence": null,
-        "changes": [
-          {
-            "key": "system.bonuses.roll.bonus",
-            "value": 2,
-            "priority": null,
-            "type": "add",
-            "phase": "initial"
-          }
-        ],
         "conditionals": [
+          {
+            "type": "weaponRestriction",
+            "weaponType": "sameWeapon"
+          },
           {
             "type": "actionType",
             "actionTypes": [
@@ -145,43 +142,50 @@
             "traits": []
           }
         ],
+        "changes": [
+          {
+            "key": "system.bonuses.roll.bonus",
+            "type": "add",
+            "value": 2,
+            "phase": "initial"
+          }
+        ],
         "duration": {
           "description": ""
         },
+        "rangeDependence": null,
         "stacking": null,
         "targetDispositions": []
       },
-      "_id": "lJdcCtE4T1QJIg9I",
-      "img": "modules/daggerheart-extra-content/assets/modern/rifle.webp",
-      "disabled": false,
+      "_id": "T247avqueqSIDYSJ",
+      "type": "base",
+      "start": null,
       "duration": {
         "value": null,
         "units": "seconds",
         "expiry": null,
         "expired": false
       },
-      "description": "<p>Patient Hunter: If you do not move during your spotlight, gain a +2 bonus to your attack roll.</p><p></p>",
       "origin": null,
       "tint": "#ffffff",
       "transfer": true,
       "statuses": [],
+      "showIcon": 1,
+      "folder": null,
       "sort": 0,
       "flags": {},
       "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
         "coreVersion": "14.371",
         "systemId": "daggerheart",
         "systemVersion": "2.14.1",
-        "createdTime": 1770129960506,
-        "modifiedTime": 1798035673335,
-        "lastModifiedBy": "hf70GuynyltazAFd"
+        "createdTime": 1798037031693,
+        "modifiedTime": 1798037031693,
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
       },
-      "start": null,
-      "showIcon": 1,
-      "folder": null,
-      "_key": "!items.effects!R5rfs9zqlOVKrKzH.lJdcCtE4T1QJIg9I"
+      "_key": "!items.effects!R5rfs9zqlOVKrKzH.T247avqueqSIDYSJ"
     }
   ],
   "sort": 500000,
@@ -203,7 +207,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1770058136851,
-    "modifiedTime": 1798036436391,
+    "modifiedTime": 1798037043725,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!R5rfs9zqlOVKrKzH"

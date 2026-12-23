@@ -4,7 +4,7 @@
   "system": {
     "tier": 1,
     "burden": "twoHanded",
-    "description": "<p><strong>Staggering:</strong> When you deal Major or Severe damage, the target becomes Vulnerable.</p><p>Chambered in a full-power rifle caliber, this weapon is designed for maximum kinetic impact, capable of stopping a charging target in its tracks.</p><p>Maximum Effective Range: This weapon’s optimal range is Far. You may target enemies at Very Far range, but the Action Roll is made with Disadvantage.</p>",
+    "description": "<p>Chambered in a full-power rifle caliber, this weapon is designed for maximum kinetic impact, capable of stopping a charging target in its tracks.</p><p>Maximum Effective Range: This weapon’s optimal range is Far. You may target enemies at Very Far range, but the Action Roll is made with Disadvantage.</p>",
     "attack": {
       "range": "far",
       "roll": {
@@ -96,7 +96,41 @@
       "srd": false,
       "campaignFrame": "Modern"
     },
-    "actions": {},
+    "actions": {
+      "KRVe5D70qcQ6IpLb": {
+        "type": "effect",
+        "chatDisplay": true,
+        "name": "Staggering",
+        "description": "The target becomes Vulnerable.",
+        "img": "icons/magic/sonic/explosion-impact-shock-wave.webp",
+        "effects": [
+          {
+            "_id": "4pLmCsxwb9x7ux6U",
+            "onSave": false
+          }
+        ],
+        "_id": "KRVe5D70qcQ6IpLb",
+        "systemPath": "actions",
+        "baseAction": false,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "areas": [],
+        "cost": [],
+        "uses": {
+          "value": null,
+          "max": null,
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "target": {
+          "type": "any",
+          "amount": null
+        }
+      }
+    },
     "equipped": false,
     "secondary": false,
     "rules": {
@@ -109,9 +143,12 @@
     "itemFeatures": {
       "staggering": {
         "value": "staggering",
-        "actionIds": [],
-        "effectIds": [],
-        "config": {}
+        "effectIds": [
+          "4pLmCsxwb9x7ux6U"
+        ],
+        "actionIds": [
+          "KRVe5D70qcQ6IpLb"
+        ]
       }
     },
     "gmNotes": "",
@@ -120,7 +157,55 @@
   },
   "img": "modules/daggerheart-extra-content/assets/modern/rifle.webp",
   "folder": "gnUqmF5Gz5R4IpgL",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Staggered",
+      "description": "",
+      "img": "icons/magic/sonic/explosion-impact-shock-wave.webp",
+      "statuses": [
+        "vulnerable"
+      ],
+      "transfer": false,
+      "_id": "4pLmCsxwb9x7ux6U",
+      "type": "base",
+      "system": {
+        "conditionals": [],
+        "changes": [],
+        "duration": {
+          "description": ""
+        },
+        "rangeDependence": null,
+        "stacking": null,
+        "targetDispositions": []
+      },
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "origin": null,
+      "tint": "#ffffff",
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "daggerheart",
+        "systemVersion": "2.14.1",
+        "createdTime": 1798037031060,
+        "modifiedTime": 1798037031060,
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!MMDLDvlAix1zPCSR.4pLmCsxwb9x7ux6U"
+    }
+  ],
   "ownership": {
     "default": 0,
     "zWDd1mciIe4rp82O": 3
@@ -139,7 +224,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1770063826932,
-    "modifiedTime": 1798036436390,
+    "modifiedTime": 1798037042860,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "MMDLDvlAix1zPCSR",

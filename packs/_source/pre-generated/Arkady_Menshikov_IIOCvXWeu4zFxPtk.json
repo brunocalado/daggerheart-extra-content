@@ -1276,7 +1276,7 @@
           "major": 8,
           "severe": 17
         },
-        "description": "<p><strong>Heavy: -1 to Evasion.</strong></p><p>A rugged vest reinforced with ceramic or steel plates. Standard issue for SWAT units and frontline military personnel, this armor is designed to stop high-velocity rounds but its bulk makes the wearer a slightly easier target.</p><p>{{{2200}}} {{{Armors}}}</p>",
+        "description": "<p>A rugged vest reinforced with ceramic or steel plates. Standard issue for SWAT units and frontline military personnel, this armor is designed to stop high-velocity rounds but its bulk makes the wearer a slightly easier target.</p>",
         "attribution": {
           "srd": false
         },
@@ -1389,7 +1389,7 @@
       "system": {
         "tier": 1,
         "burden": "oneHanded",
-        "description": "<p><strong>Quick: When you make an attack, you can mark a Stress to target another creature within range.</strong></p><p>A standard-issue sidearm for police and military forces. Reliable and easy to handle in high-pressure situations.</p><p>Maximum Effective Range: This weapon is native to Close range. You may target enemies at Far range by taking Disadvantage on the Action Roll.</p><p><br>{{{550}}} {{{Firearms}}}</p>",
+        "description": "<p>A standard-issue sidearm for police and military forces. Reliable and easy to handle in high-pressure situations.</p><p>Maximum Effective Range: This weapon is native to Close range. You may target enemies at Far range by taking Disadvantage on the Action Roll.</p><p><br> </p>",
         "attack": {
           "range": "close",
           "roll": {
@@ -1475,43 +1475,43 @@
           "areas": []
         },
         "actions": {
-          "i0r5dhGWwwfNE4g8": {
+          "FwmRnm3iv5i9aNcu": {
             "type": "effect",
-            "_id": "i0r5dhGWwwfNE4g8",
+            "chatDisplay": true,
+            "name": "Rapid Fire",
+            "description": "Mark a Stress to target another creature within range.",
+            "img": "icons/skills/ranged/bullets-triple-ball-yellow.webp",
+            "cost": [
+              {
+                "key": "stress",
+                "value": 1,
+                "itemId": null,
+                "isTag": false,
+                "scalable": false,
+                "step": null,
+                "consumeOnSuccess": false
+              }
+            ],
+            "_id": "FwmRnm3iv5i9aNcu",
+            "effects": [],
             "systemPath": "actions",
             "baseAction": false,
-            "description": "",
-            "chatDisplay": true,
             "originItem": {
               "type": "itemCollection"
             },
             "actionType": "action",
             "triggers": [],
-            "cost": [
-              {
-                "scalable": false,
-                "key": "stress",
-                "value": 1,
-                "itemId": null,
-                "step": null,
-                "consumeOnSuccess": false,
-                "isTag": false
-              }
-            ],
+            "areas": [],
             "uses": {
               "value": null,
-              "max": "",
+              "max": null,
               "recovery": null,
               "consumeOnSuccess": false
             },
-            "effects": [],
             "target": {
               "type": "any",
               "amount": null
-            },
-            "name": "Mark a Stress",
-            "range": "",
-            "areas": []
+            }
           }
         },
         "attribution": {
@@ -1527,11 +1527,12 @@
           }
         },
         "itemFeatures": {
-          "quick": {
-            "value": "quick",
-            "actionIds": [],
+          "rapidFire": {
+            "value": "rapidFire",
             "effectIds": [],
-            "config": {}
+            "actionIds": [
+              "FwmRnm3iv5i9aNcu"
+            ]
           }
         },
         "gmNotes": "",
@@ -1554,7 +1555,7 @@
         "systemVersion": "2.14.1",
         "lastModifiedBy": "hf70GuynyltazAFd",
         "createdTime": 1798035656032,
-        "modifiedTime": 1798035656032
+        "modifiedTime": 1798037036006
       },
       "effects": [],
       "_id": "sus82nvwpZuxP10F",
@@ -1566,7 +1567,7 @@
       "type": "weapon",
       "img": "icons/weapons/daggers/dagger-straight-blue.webp",
       "system": {
-        "description": "<p>A professional-grade, full-tang military knife forged from high-carbon stainless steel with a non-reflective matte finish. It features an ergonomic, slip-resistant grip and a partially serrated edge, designed for both lethal efficiency in close-quarters combat and rugged utility for cutting through dense materials or performing emergency field repairs. {{{250}}} {{{Melee}}}<br><br><strong>Tactical Tool:</strong> This blade is designed for more than just killing. You gain Advantage on Finesse rolls made to cut through tough materials (like paracord, thick vines, or seatbelts).</p>",
+        "description": "<p>A professional-grade, full-tang military knife forged from high-carbon stainless steel with a non-reflective matte finish. It features an ergonomic, slip-resistant grip and a partially serrated edge, designed for both lethal efficiency in close-quarters combat and rugged utility for cutting through dense materials or performing emergency field repairs.</p>",
         "actions": {},
         "tier": 1,
         "equipped": true,
@@ -1786,7 +1787,7 @@
         "attribution": {
           "srd": false
         },
-        "description": "<p>Inject into a large muscle group to heal 2-4 Hit Point.</p><p>A pre-filled syringe containing a mix of potent analgesics and tranexamic acid to stabilize trauma and mask extreme pain. {{{150}}} {{{Combat Medical Gear}}}</p>",
+        "description": "<p>Inject into a large muscle group to heal 2-4 Hit Point.</p><p>A pre-filled syringe containing a mix of potent analgesics and tranexamic acid to stabilize trauma and mask extreme pain.  </p>",
         "quantity": 1,
         "actions": {
           "kpP445xTN4Wvuoja": {

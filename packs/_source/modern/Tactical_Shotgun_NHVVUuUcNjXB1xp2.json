@@ -4,7 +4,7 @@
   "system": {
     "tier": 1,
     "burden": "twoHanded",
-    "description": "<p><strong>Scattershot: When you make an attack, target all creatures in front of you within range.</strong></p><p>A pump-action shotgun designed for close-quarters breach and clear operations. It clears rooms with devastating efficiency.  </p>",
+    "description": "<p>A pump-action shotgun designed for close-quarters breach and clear operations. It clears rooms with devastating efficiency.  </p>",
     "attack": {
       "range": "veryClose",
       "roll": {
@@ -141,7 +141,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1770058136851,
-    "modifiedTime": 1798036436390,
+    "modifiedTime": 1798037043125,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!NHVVUuUcNjXB1xp2"

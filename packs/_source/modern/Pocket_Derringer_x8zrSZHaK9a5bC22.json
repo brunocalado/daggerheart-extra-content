@@ -4,7 +4,7 @@
   "system": {
     "tier": 1,
     "burden": "oneHanded",
-    "description": "<p><strong>Hidden Ace: You gain advantage to any roll made to hide or conceal this weapon on your person.</strong></p><p>A tiny, two-shot pistol that fits in the palm of a hand. It lacks range and power but is almost impossible to detect during a search. </p><p>Maximum Effective Range: This weapon is native to Very Close range. You may target enemies at Close range by taking Disadvantage on the Action Roll.</p>",
+    "description": "<p>A tiny, two-shot pistol that fits in the palm of a hand. It lacks range and power but is almost impossible to detect during a search. </p><p>Maximum Effective Range: This weapon is native to Very Close range. You may target enemies at Close range by taking Disadvantage on the Action Roll.</p>",
     "attack": {
       "range": "veryClose",
       "roll": {
@@ -139,7 +139,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1770063831609,
-    "modifiedTime": 1798036436410,
+    "modifiedTime": 1798037046056,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_id": "x8zrSZHaK9a5bC22",

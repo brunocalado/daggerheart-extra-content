@@ -32,7 +32,15 @@ export const WEAPON_FEATURES = {
   },
   fireAndForget: {
     label: "Fire-and-Forget",
-    description: "Mark 1 Stress to automatically succeed on the attack roll (Success with Hope)."
+    description: "Mark 1 Stress to automatically succeed on the attack roll (Success with Hope).",
+    actions: [{
+      type: "effect",
+      chatDisplay: true,
+      name: "Fire-and-Forget",
+      description: "Mark a Stress to automatically succeed on the attack roll (Success with Hope).",
+      img: "icons/weapons/artillery/missile-rocket-launch-orange.webp",
+      cost: [{ key: "stress", value: 1 }]
+    }]
   },
   hiddenAce: {
     label: "Hidden Ace",
@@ -44,11 +52,34 @@ export const WEAPON_FEATURES = {
   },
   patientHunter: {
     label: "Patient Hunter",
-    description: "If you do not move during your spotlight, gain a +2 bonus to your attack roll."
+    description: "If you do not move during your spotlight, gain a +2 bonus to your attack roll.",
+    effects: [{
+      name: "Patient Hunter",
+      description: "",
+      img: "icons/skills/ranged/target-bullseye-arrow-green.webp",
+      // Only the player knows whether they moved. A disabled effect whose conditionals pass is
+      // offered in the roll dialog, unticked.
+      disabled: true,
+      system: {
+        conditionals: [
+          { type: "weaponRestriction", weaponType: "sameWeapon" },
+          { type: "actionType", actionTypes: ["attack"] }
+        ],
+        changes: [{ key: "system.bonuses.roll.bonus", type: "add", value: 2 }]
+      }
+    }]
   },
   rapidFire: {
     label: "Rapid Fire",
-    description: "When you make an attack, you can mark a Stress to target another creature within range."
+    description: "When you make an attack, you can mark a Stress to target another creature within range.",
+    actions: [{
+      type: "effect",
+      chatDisplay: true,
+      name: "Rapid Fire",
+      description: "Mark a Stress to target another creature within range.",
+      img: "icons/skills/ranged/bullets-triple-ball-yellow.webp",
+      cost: [{ key: "stress", value: 1 }]
+    }]
   },
   scattershot: {
     label: "Scattershot",
@@ -56,7 +87,15 @@ export const WEAPON_FEATURES = {
   },
   snapShot: {
     label: "Snap Shot",
-    description: "If you fail an attack roll with this weapon, you may spend 1 Hope to immediately reroll the attack."
+    description: "If you fail an attack roll with this weapon, you may spend 1 Hope to immediately reroll the attack.",
+    actions: [{
+      type: "effect",
+      chatDisplay: true,
+      name: "Snap Shot",
+      description: "Spend a Hope to immediately reroll the failed attack.",
+      img: "icons/skills/ranged/target-bullseye-arrow-blue.webp",
+      cost: [{ key: "hope", value: 1 }]
+    }]
   },
   splash: {
     label: "Splash",
@@ -64,7 +103,20 @@ export const WEAPON_FEATURES = {
   },
   staggering: {
     label: "Staggering",
-    description: "When you deal Major or Severe damage, the target becomes Vulnerable."
+    description: "When you deal Major or Severe damage, the target becomes Vulnerable.",
+    actions: [{
+      type: "effect",
+      chatDisplay: true,
+      name: "Staggering",
+      description: "The target becomes Vulnerable.",
+      img: "icons/magic/sonic/explosion-impact-shock-wave.webp",
+      effects: [{
+        name: "Staggered",
+        description: "",
+        img: "icons/magic/sonic/explosion-impact-shock-wave.webp",
+        statuses: ["vulnerable"]
+      }]
+    }]
   },
   stoppingPower: {
     label: "Stopping Power",
@@ -72,11 +124,38 @@ export const WEAPON_FEATURES = {
   },
   stun: {
     label: "Stun",
-    description: "On a success, the target becomes temporarily Vulnerable and Restrained."
+    description: "On a success, the target becomes temporarily Vulnerable and Restrained.",
+    actions: [{
+      type: "effect",
+      chatDisplay: true,
+      name: "Stun",
+      description: "The target becomes temporarily Vulnerable and Restrained.",
+      img: "icons/magic/control/hypnosis-mesmerism-swirl.webp",
+      effects: [{
+        name: "Stunned",
+        description: "",
+        img: "icons/magic/control/hypnosis-mesmerism-swirl.webp",
+        statuses: ["vulnerable", "restrained"]
+      }]
+    }]
   },
   suppressiveFire: {
     label: "Suppressive Fire",
-    description: "On a successful attack, instead of dealing damage, you may mark 1 Stress to make the target and all enemies within Close range of them Restrained."
+    description: "On a successful attack, instead of dealing damage, you may mark 1 Stress to make the target and all enemies within Close range of them Restrained.",
+    actions: [{
+      type: "effect",
+      chatDisplay: true,
+      name: "Suppressive Fire",
+      description: "Mark a Stress to make the target and all enemies within Close range of them Restrained instead of dealing damage.",
+      img: "icons/containers/ammunition/bullets-belt.webp",
+      cost: [{ key: "stress", value: 1 }],
+      effects: [{
+        name: "Suppressed",
+        description: "",
+        img: "icons/magic/control/debuff-chains-shackle-movement-red.webp",
+        statuses: ["restrained"]
+      }]
+    }]
   },
   tacticalTool: {
     label: "Tactical Tool",

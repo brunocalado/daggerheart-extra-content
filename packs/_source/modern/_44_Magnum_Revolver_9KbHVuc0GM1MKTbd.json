@@ -4,7 +4,7 @@
   "system": {
     "tier": 1,
     "burden": "oneHanded",
-    "description": "<p><strong>Stopping Power: When you deal Major or Severe damage, you may push the target back to the edge of Very Close range.</strong></p><p>A powerful six-shot revolver known for its massive kinetic impact and heavy steel frame. </p><p>Maximum Effective Range: This weapon is native to Close range. You may target enemies at Far range by taking Disadvantage on the Action Roll.</p>",
+    "description": "<p>A powerful six-shot revolver known for its massive kinetic impact and heavy steel frame. </p><p>Maximum Effective Range: This weapon is native to Close range. You may target enemies at Far range by taking Disadvantage on the Action Roll.</p>",
     "attack": {
       "range": "close",
       "roll": {
@@ -141,7 +141,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1770058136851,
-    "modifiedTime": 1798036436377,
+    "modifiedTime": 1798037042441,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!9KbHVuc0GM1MKTbd"

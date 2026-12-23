@@ -9,7 +9,7 @@
       "srd": false,
       "campaignFrame": "Modern"
     },
-    "description": "<p>A small pressurized canister. While it deals almost no physical damage, the chemical irritation incapacitates the target's vision and breathing.</p><p>The target must spend an action to make a successful Strength Roll (Difficulty 15) to end Vulnerable and Restrained conditions.</p><p>Capacity: 1 Uses.</p><p><strong>Stun: On a success, the target becomes temporarily Vulnerable and Restrained.</strong></p>",
+    "description": "<p>A small pressurized canister. While it deals almost no physical damage, the chemical irritation incapacitates the target's vision and breathing.</p><p>The target must spend an action to make a successful Strength Roll (Difficulty 15) to end Vulnerable and Restrained conditions.</p><p>Capacity: 1 Uses.</p>",
     "actions": {
       "zhhDA0xTELIc0jRx": {
         "type": "attack",
@@ -62,6 +62,39 @@
         "name": "Strength Reaction Roll",
         "range": "",
         "areas": []
+      },
+      "8cbNHSzE407B9T4U": {
+        "type": "effect",
+        "chatDisplay": true,
+        "name": "Stun",
+        "description": "The target becomes temporarily Vulnerable and Restrained.",
+        "img": "icons/magic/control/hypnosis-mesmerism-swirl.webp",
+        "effects": [
+          {
+            "_id": "ACqA7u5GWnSYnaJq",
+            "onSave": false
+          }
+        ],
+        "_id": "8cbNHSzE407B9T4U",
+        "systemPath": "actions",
+        "baseAction": false,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "areas": [],
+        "cost": [],
+        "uses": {
+          "value": null,
+          "max": null,
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "target": {
+          "type": "any",
+          "amount": null
+        }
       }
     },
     "tier": 1,
@@ -159,7 +192,17 @@
         }
       }
     },
-    "itemFeatures": {},
+    "itemFeatures": {
+      "stun": {
+        "value": "stun",
+        "effectIds": [
+          "ACqA7u5GWnSYnaJq"
+        ],
+        "actionIds": [
+          "8cbNHSzE407B9T4U"
+        ]
+      }
+    },
     "gmNotes": "",
     "resource": null,
     "quantity": 1
@@ -167,7 +210,56 @@
   "img": "modules/daggerheart-extra-content/assets/modern/PepperSpray.webp",
   "folder": "eu2WFlG2k22SvfVE",
   "_id": "uljmy0FvvQtHegma",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Stunned",
+      "description": "",
+      "img": "icons/magic/control/hypnosis-mesmerism-swirl.webp",
+      "statuses": [
+        "vulnerable",
+        "restrained"
+      ],
+      "transfer": false,
+      "_id": "ACqA7u5GWnSYnaJq",
+      "type": "base",
+      "system": {
+        "conditionals": [],
+        "changes": [],
+        "duration": {
+          "description": ""
+        },
+        "rangeDependence": null,
+        "stacking": null,
+        "targetDispositions": []
+      },
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "origin": null,
+      "tint": "#ffffff",
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "daggerheart",
+        "systemVersion": "2.14.1",
+        "createdTime": 1798037032238,
+        "modifiedTime": 1798037032238,
+        "lastModifiedBy": "hf70GuynyltazAFd",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!uljmy0FvvQtHegma.ACqA7u5GWnSYnaJq"
+    }
+  ],
   "sort": 600000,
   "ownership": {
     "default": 0,
@@ -187,7 +279,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1771859328293,
-    "modifiedTime": 1798036436409,
+    "modifiedTime": 1798037045848,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!uljmy0FvvQtHegma"

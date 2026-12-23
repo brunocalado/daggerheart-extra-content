@@ -4,7 +4,7 @@
   "system": {
     "tier": 1,
     "burden": "oneHanded",
-    "description": "<p><strong>Rapid Fire: When you make an attack, you can mark a Stress to target another creature within range.</strong></p><p>A small submachine gun favored by security details for its high rate of fire and concealable frame. </p><p>Maximum Effective Range: This weapon is native to Close range. You may target enemies at Far range by taking Disadvantage on the Action Roll.</p>",
+    "description": "<p>A small submachine gun favored by security details for its high rate of fire and concealable frame. </p><p>Maximum Effective Range: This weapon is native to Close range. You may target enemies at Far range by taking Disadvantage on the Action Roll.</p>",
     "attack": {
       "range": "close",
       "roll": {
@@ -90,43 +90,43 @@
       "areas": []
     },
     "actions": {
-      "YrpBXvKS7xcfYmGH": {
+      "EzTYk2x3PrhKrAT9": {
         "type": "effect",
-        "_id": "YrpBXvKS7xcfYmGH",
+        "chatDisplay": true,
+        "name": "Rapid Fire",
+        "description": "Mark a Stress to target another creature within range.",
+        "img": "icons/skills/ranged/bullets-triple-ball-yellow.webp",
+        "cost": [
+          {
+            "key": "stress",
+            "value": 1,
+            "itemId": null,
+            "isTag": false,
+            "scalable": false,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "_id": "EzTYk2x3PrhKrAT9",
+        "effects": [],
         "systemPath": "actions",
         "baseAction": false,
-        "description": "",
-        "chatDisplay": true,
         "originItem": {
           "type": "itemCollection"
         },
         "actionType": "action",
         "triggers": [],
-        "cost": [
-          {
-            "scalable": false,
-            "key": "stress",
-            "value": 1,
-            "itemId": null,
-            "step": null,
-            "consumeOnSuccess": false,
-            "isTag": false
-          }
-        ],
+        "areas": [],
         "uses": {
           "value": null,
-          "max": "",
+          "max": null,
           "recovery": null,
           "consumeOnSuccess": false
         },
-        "effects": [],
         "target": {
           "type": "any",
           "amount": null
-        },
-        "name": "Mark a Stress",
-        "range": "",
-        "areas": []
+        }
       }
     },
     "attribution": {
@@ -148,9 +148,10 @@
     "itemFeatures": {
       "rapidFire": {
         "value": "rapidFire",
-        "actionIds": [],
         "effectIds": [],
-        "config": {}
+        "actionIds": [
+          "EzTYk2x3PrhKrAT9"
+        ]
       }
     },
     "gmNotes": "",
@@ -180,7 +181,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1770058136851,
-    "modifiedTime": 1798036436399,
+    "modifiedTime": 1798037045189,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!ayFLNBiVQa6JVEvM"

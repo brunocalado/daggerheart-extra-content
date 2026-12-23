@@ -7,7 +7,7 @@
       "major": 6,
       "severe": 13
     },
-    "description": "<p><strong>Concealable: You have advantage on Finesse or Agility rolls made to hide this armor under normal clothing.</strong></p><p>A lightweight, high-strength synthetic fiber vest designed to be worn discreetly under a shirt or jacket. It is the standard choice for undercover officers and private security details who need protection without drawing attention.</p>",
+    "description": "<p>A lightweight, high-strength synthetic fiber vest designed to be worn discreetly under a shirt or jacket. It is the standard choice for undercover officers and private security details who need protection without drawing attention.</p>",
     "attribution": {
       "source": "Extra Content Module",
       "page": null,
@@ -55,7 +55,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.14.1",
     "createdTime": 1771859335365,
-    "modifiedTime": 1798036436420,
+    "modifiedTime": 1798037046281,
     "lastModifiedBy": "hf70GuynyltazAFd"
   },
   "_key": "!items!zdcLl1VP7ZsTNpEO"
